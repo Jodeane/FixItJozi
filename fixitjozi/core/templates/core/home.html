@@ -46,7 +46,7 @@
             <span class="material-icons-round">groups</span>
           </div>
           <div class="action-text">
-            <span class="action-title">Community Feed</span>
+            <span class="action-title">Community Reports</span>
           </div>
           <span class="material-icons-round action-arrow">arrow_forward</span>
         </a>
@@ -143,7 +143,6 @@
     font-size: 1rem;
     line-height: 1.8;
     max-width: 440px;
-    padding-left: 2px;
     border-left: 2px solid var(--border-accent);
     padding-left: 14px;
   }
@@ -154,7 +153,9 @@
     grid-template-columns: 1fr 1fr;
     gap: 14px;
   }
-  .action-card.community {
+
+  /* Report Issue spans full width — dominant primary action */
+  .action-card.primary {
     grid-column: 1 / -1;
   }
 
@@ -374,7 +375,7 @@
     .action-cards {
       grid-template-columns: 1fr;
     }
-    .action-card.community {
+    .action-card.primary {
       grid-column: 1;
     }
   }

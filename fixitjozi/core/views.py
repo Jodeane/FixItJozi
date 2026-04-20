@@ -27,9 +27,6 @@ def report(request):
         latitude = request.POST.get('latitude')
         longitude = request.POST.get('longitude')
         priority = request.POST.get('priority', 'low')
-
-        # Generate a reference number for this report (e.g. JHB00042)
-        # In production, use a sequential counter or UUID-based scheme.
         ref_number = "JHB" + ''.join(random.choices(string.digits, k=5))
 
         Report.objects.create(

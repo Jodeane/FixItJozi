@@ -9,7 +9,7 @@
     </p>
   </div>
 
-  <!-- REFERENCE NUMBER LOOKUP (Claude AI improvement: utility goal) -->
+  <!-- REFERENCE NUMBER LOOKUP -->
   <div class="lookup-card">
     <div class="lookup-icon-wrap">
       <span class="material-icons-round">search</span>
@@ -49,9 +49,9 @@
     </p>
   </div>
 
-  <!-- RESULT PANEL (shown after lookup) -->
+  <!-- RESULT PANEL -->
   <div class="result-panel" id="resultPanel" style="display: none">
-    <!-- NOT FOUND STATE -->
+    <!-- NOT FOUND -->
     <div class="result-not-found" id="resultNotFound" style="display: none">
       <span class="material-icons-round result-nf-icon">search_off</span>
       <h3>Reference not found</h3>
@@ -61,7 +61,7 @@
       </p>
     </div>
 
-    <!-- FOUND STATE -->
+    <!-- FOUND -->
     <div class="result-found" id="resultFound" style="display: none">
       <div class="result-found-header">
         <div class="result-ref-badge" id="resultRefBadge"></div>
@@ -98,10 +98,69 @@
           <span class="material-icons-round">timeline</span>
           Status Timeline
         </h3>
-        <div class="timeline" id="statusTimeline">
-          <!-- steps injected by JS -->
+        <div class="timeline" id="statusTimeline"></div>
+      </div>
+
+      <!-- ── RESOLVED CONFIRMATION ── -->
+      <div class="resolved-confirm" id="resolvedConfirm" style="display: none">
+        <!-- Default: ask the user -->
+        <div id="confirmAsk">
+          <div class="resolved-confirm-icon">
+            <span class="material-icons-round">help_outline</span>
+          </div>
+          <p class="resolved-confirm-q">Is this issue fixed?</p>
+          <p class="resolved-confirm-hint">
+            City records show this as resolved. Does that match what you're
+            seeing?
+          </p>
+          <div class="resolved-confirm-btns">
+            <button class="confirm-yes" onclick="confirmResolved(true)">
+              <span class="material-icons-round">check_circle</span>
+              Yes, it's fixed
+            </button>
+            <button class="confirm-no" onclick="confirmResolved(false)">
+              <span class="material-icons-round">cancel</span>
+              No, still a problem
+            </button>
+          </div>
+        </div>
+
+        <!-- Response: confirmed fixed -->
+        <div id="confirmFixed" style="display: none">
+          <div class="resolved-response resolved-response-yes">
+            <span class="material-icons-round resolved-response-icon"
+              >celebration</span
+            >
+            <div>
+              <p class="resolved-response-title">Great to hear!</p>
+              <p class="resolved-response-body">
+                Thanks for confirming. This report has been closed.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Response: still a problem -->
+        <div id="confirmStill" style="display: none">
+          <div class="resolved-response resolved-response-no">
+            <span class="material-icons-round resolved-response-icon"
+              >report_problem</span
+            >
+            <div>
+              <p class="resolved-response-title">Thanks for letting us know</p>
+              <p class="resolved-response-body">
+                We've flagged this report for re-inspection. A team will follow
+                up shortly.
+              </p>
+            </div>
+          </div>
+          <a href="/report/" class="reopen-btn">
+            <span class="material-icons-round">add_circle_outline</span>
+            Submit a new report for this issue
+          </a>
         </div>
       </div>
+      <!-- ── END RESOLVED CONFIRMATION ── -->
     </div>
   </div>
 </div>
@@ -143,7 +202,7 @@
   .lookup-icon-wrap {
     width: 56px;
     height: 56px;
-    background: var(--accent-soft);
+    background: var(--accent-glow);
     border: 1px solid var(--border-accent);
     border-radius: 16px;
     display: grid;
@@ -169,7 +228,6 @@
     max-width: 400px;
     margin: 0 auto 24px;
   }
-
   .lookup-form {
     display: flex;
     gap: 10px;
@@ -201,20 +259,19 @@
     font-weight: 600;
     letter-spacing: 0.04em;
     transition:
-      border-color var(--ease),
-      box-shadow var(--ease);
+      border-color 0.2s,
+      box-shadow 0.2s;
   }
   .lookup-input:focus {
     outline: none;
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px var(--accent-soft);
+    box-shadow: 0 0 0 3px var(--accent-glow);
   }
   .lookup-input::placeholder {
-    color: var(--text-dim);
+    color: var(--text-muted);
     font-weight: 400;
     letter-spacing: 0;
   }
-
   .lookup-btn {
     display: flex;
     align-items: center;
@@ -229,10 +286,10 @@
     font-weight: 700;
     font-size: 0.9rem;
     white-space: nowrap;
-    transition:
-      opacity var(--ease),
-      transform var(--ease);
     flex-shrink: 0;
+    transition:
+      opacity 0.2s,
+      transform 0.2s;
   }
   .lookup-btn:hover {
     opacity: 0.9;
@@ -242,7 +299,6 @@
   .lookup-btn .material-icons-round {
     font-size: 17px;
   }
-
   .lookup-no-ref {
     color: var(--text-muted);
     font-size: 0.82rem;
@@ -257,22 +313,31 @@
     text-decoration: underline;
   }
 
-  /* RESULT PANEL */
+  /* RESULT */
   .result-panel {
     animation: fadeUp 0.4s ease both;
   }
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
 
-  /* NOT FOUND */
   .result-not-found {
     background: var(--bg-card);
-    border: 1px solid rgba(232, 135, 58, 0.25);
+    border: 1px solid rgba(249, 115, 22, 0.25);
     border-radius: var(--radius);
     padding: 36px;
     text-align: center;
   }
   .result-nf-icon {
     font-size: 40px;
-    color: var(--orange);
+    color: var(--accent-hot);
     display: block;
     margin-bottom: 16px;
   }
@@ -289,7 +354,6 @@
     line-height: 1.65;
   }
 
-  /* FOUND */
   .result-found {
     background: var(--bg-card);
     border: 1px solid var(--border-accent);
@@ -310,7 +374,7 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    background: var(--accent-soft);
+    background: var(--accent-glow);
     border: 1px solid var(--border-accent);
     color: var(--accent);
     padding: 6px 14px;
@@ -325,7 +389,6 @@
     font-size: 0.82rem;
   }
 
-  /* Details rows */
   .result-details {
     display: flex;
     flex-direction: column;
@@ -365,6 +428,7 @@
   .timeline-section {
     border-top: 1px solid var(--border);
     padding-top: 24px;
+    margin-bottom: 0;
   }
   .timeline-heading {
     display: flex;
@@ -380,12 +444,12 @@
     font-size: 18px;
     color: var(--accent);
   }
-
   .timeline {
     display: flex;
     flex-direction: column;
     gap: 0;
   }
+
   .timeline-step {
     display: flex;
     align-items: flex-start;
@@ -402,7 +466,7 @@
     background: var(--border);
   }
   .timeline-step.done::after {
-    background: var(--green);
+    background: #34d399;
   }
   .timeline-step.active::after {
     background: linear-gradient(to bottom, var(--accent), var(--border));
@@ -423,18 +487,17 @@
     font-size: 18px;
     color: var(--text-dim);
   }
-
   .timeline-step.done .timeline-dot {
-    border-color: var(--green);
-    background: rgba(76, 175, 138, 0.12);
+    border-color: #34d399;
+    background: rgba(52, 211, 153, 0.1);
   }
   .timeline-step.done .timeline-dot .material-icons-round {
-    color: var(--green);
+    color: #34d399;
   }
   .timeline-step.active .timeline-dot {
     border-color: var(--accent);
-    background: var(--accent-soft);
-    box-shadow: 0 0 0 4px var(--accent-glow);
+    background: var(--accent-glow);
+    box-shadow: 0 0 0 4px rgba(250, 204, 21, 0.12);
   }
   .timeline-step.active .timeline-dot .material-icons-round {
     color: var(--accent);
@@ -460,7 +523,173 @@
     line-height: 1.5;
   }
 
-  /* Enter key hint */
+  /* ── RESOLVED CONFIRMATION ── */
+  .resolved-confirm {
+    margin-top: 24px;
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    animation: fadeUp 0.45s ease both;
+  }
+
+  /* Ask state */
+  #confirmAsk {
+    text-align: center;
+  }
+  .resolved-confirm-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(250, 204, 21, 0.1);
+    border: 1px solid rgba(250, 204, 21, 0.25);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 14px;
+    color: var(--accent);
+  }
+  .resolved-confirm-icon .material-icons-round {
+    font-size: 26px;
+  }
+  .resolved-confirm-q {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+  }
+  .resolved-confirm-hint {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+    max-width: 380px;
+    margin: 0 auto 22px;
+  }
+  .resolved-confirm-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .confirm-yes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(52, 211, 153, 0.12);
+    border: 1.5px solid rgba(52, 211, 153, 0.35);
+    color: #34d399;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition:
+      background 0.2s,
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .confirm-yes:hover {
+    background: rgba(52, 211, 153, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.2);
+  }
+  .confirm-yes .material-icons-round {
+    font-size: 18px;
+  }
+
+  .confirm-no {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(249, 115, 22, 0.1);
+    border: 1.5px solid rgba(249, 115, 22, 0.3);
+    color: #f97316;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition:
+      background 0.2s,
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .confirm-no:hover {
+    background: rgba(249, 115, 22, 0.18);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.2);
+  }
+  .confirm-no .material-icons-round {
+    font-size: 18px;
+  }
+
+  /* Response states */
+  .resolved-response {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 22px;
+    border-radius: var(--radius-sm);
+    animation: fadeUp 0.35s ease both;
+  }
+  .resolved-response-yes {
+    background: rgba(52, 211, 153, 0.08);
+    border: 1px solid rgba(52, 211, 153, 0.25);
+  }
+  .resolved-response-no {
+    background: rgba(249, 115, 22, 0.08);
+    border: 1px solid rgba(249, 115, 22, 0.25);
+    margin-bottom: 14px;
+  }
+  .resolved-response-icon {
+    font-size: 28px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .resolved-response-yes .resolved-response-icon {
+    color: #34d399;
+  }
+  .resolved-response-no .resolved-response-icon {
+    color: #f97316;
+  }
+  .resolved-response-title {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .resolved-response-body {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    line-height: 1.55;
+  }
+
+  .reopen-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: #0a0a0f;
+    padding: 12px 22px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .reopen-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(250, 204, 21, 0.35);
+  }
+  .reopen-btn .material-icons-round {
+    font-size: 18px;
+  }
+
   @media (max-width: 540px) {
     .lookup-form {
       flex-direction: column;
@@ -469,11 +698,18 @@
       width: 100%;
       justify-content: center;
     }
+    .resolved-confirm-btns {
+      flex-direction: column;
+    }
+    .confirm-yes,
+    .confirm-no {
+      width: 100%;
+      justify-content: center;
+    }
   }
 </style>
 
 <script>
-  // Simulated report database — in production this would be a Django API call
   const REPORTS_DB = {
     JHB12345: {
       ref: "JHB12345",
@@ -539,10 +775,8 @@
 
     if (!ref) {
       input.focus();
-      input.style.borderColor = "var(--orange)";
-      setTimeout(() => {
-        input.style.borderColor = "";
-      }, 1200);
+      input.style.borderColor = "var(--accent-hot)";
+      setTimeout(() => (input.style.borderColor = ""), 1200);
       return;
     }
 
@@ -550,7 +784,12 @@
     resultFound.style.display = "none";
     resultNotFound.style.display = "none";
 
-    // Simulate a short network delay for realism
+    // Reset confirmation state on every new lookup
+    document.getElementById("resolvedConfirm").style.display = "none";
+    document.getElementById("confirmAsk").style.display = "block";
+    document.getElementById("confirmFixed").style.display = "none";
+    document.getElementById("confirmStill").style.display = "none";
+
     setTimeout(() => {
       const report = REPORTS_DB[ref];
 
@@ -561,7 +800,6 @@
         return;
       }
 
-      // Populate found state
       document.getElementById("resultRefBadge").textContent =
         "🔍 " + report.ref;
       document.getElementById("resultDate").textContent =
@@ -582,12 +820,7 @@
         if (i < currentIndex) div.classList.add("done");
         if (i === currentIndex) div.classList.add("active");
 
-        const iconName =
-          i <= currentIndex
-            ? i < currentIndex
-              ? "check"
-              : step.icon
-            : step.icon;
+        const iconName = i < currentIndex ? "check" : step.icon;
 
         div.innerHTML = `
           <div class="timeline-dot">
@@ -596,17 +829,31 @@
           <div class="timeline-info">
             <div class="timeline-step-title">${step.title}</div>
             <div class="timeline-step-desc">${i <= currentIndex ? step.desc : ""}</div>
-          </div>
-        `;
+          </div>`;
         timeline.appendChild(div);
       });
 
       resultFound.style.display = "block";
+
+      // Show confirmation block only if resolved
+      if (report.status === "resolved") {
+        document.getElementById("resolvedConfirm").style.display = "block";
+      }
+
       resultPanel.scrollIntoView({ behavior: "smooth", block: "start" });
     }, 350);
   }
 
-  // Enter key support
+  function confirmResolved(isFixed) {
+    document.getElementById("confirmAsk").style.display = "none";
+    if (isFixed) {
+      document.getElementById("confirmFixed").style.display = "block";
+    } else {
+      document.getElementById("confirmStill").style.display = "block";
+    }
+  }
+
+  // Enter key
   document
     .getElementById("refInput")
     .addEventListener("keypress", function (e) {
@@ -616,7 +863,7 @@
       }
     });
 
-  // Auto-uppercase as user types
+  // Auto-uppercase
   document.getElementById("refInput").addEventListener("input", function () {
     const pos = this.selectionStart;
     this.value = this.value.toUpperCase();

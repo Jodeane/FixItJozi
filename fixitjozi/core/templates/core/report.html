@@ -1,186 +1,503 @@
 {% extends 'core/base.html' %} {% block content %}
 
 <div class="container">
-  <h2>Report Issue</h2>
+  <h2
+    style="
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 28px;
+    "
+  >
+    Report Issue
+  </h2>
 
-  <div style="display: flex; gap: 30px">
+  <div style="display: flex; gap: 28px; align-items: flex-start">
     <!-- LEFT: FORM -->
     <div class="card" style="flex: 1">
       <form method="POST" enctype="multipart/form-data">
         {% csrf_token %}
 
         <!-- CATEGORY -->
-        <label>Category</label>
-        <select id="category" name="category" required>
-          <option value="">Select Category</option>
-          <option value="electricity">Electricity</option>
-          <option value="gas">Gas</option>
-          <option value="parks">Parks</option>
-          <option value="roads">Roads</option>
-          <option value="traffic">Traffic Lights</option>
-          <option value="transport">Transport</option>
-          <option value="waste">Waste & Refuse</option>
-          <option value="water">Water & Sanitation</option>
-        </select>
-
-        <br /><br />
+        <label
+          style="
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+          "
+          >Category</label
+        >
+        <div class="select-wrapper" style="margin-bottom: 20px">
+          <select
+            id="category"
+            name="category"
+            required
+            style="padding: 13px 16px"
+          >
+            <option value="">Select Category</option>
+            <option value="electricity">Electricity</option>
+            <option value="gas">Gas</option>
+            <option value="parks">Parks</option>
+            <option value="roads">Roads</option>
+            <option value="traffic">Traffic Lights</option>
+            <option value="transport">Transport</option>
+            <option value="waste">Waste & Refuse</option>
+            <option value="water">Water & Sanitation</option>
+          </select>
+        </div>
 
         <!-- SUBCATEGORY -->
-        <label>Sub Category</label>
-        <select id="subcategory" name="subcategory" required>
-          <option>Select category first</option>
-        </select>
-
-        <br /><br />
+        <label
+          style="
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+          "
+          >Sub Category</label
+        >
+        <div class="select-wrapper" style="margin-bottom: 20px">
+          <select
+            id="subcategory"
+            name="subcategory"
+            required
+            style="padding: 13px 16px"
+          >
+            <option>Select category first</option>
+          </select>
+        </div>
 
         <!-- DESCRIPTION -->
-        <label>Description</label>
+        <label
+          style="
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+          "
+          >Description</label
+        >
         <textarea
           name="description"
-          placeholder="Describe the issue..."
+          id="description"
+          placeholder="Describe the issue in detail..."
+          rows="4"
+          style="width: 100%; resize: vertical; margin-bottom: 20px"
         ></textarea>
 
-        <br /><br />
-
-        <label>Priority Level</label>
-        <select name="priority" required>
-          <option value="">Select Priority</option>
-          <option value="low">Low</option>
-          <option value="medium">Medium</option>
-          <option value="high">High</option>
-        </select>
-
-        <br /><br />
-
-        <!-- VOICE RECORD -->
-        <label>Or Record Voice</label><br />
-        <button type="button">Start Recording</button>
-
-        <br /><br />
+        <!-- VOICE RECORD — Primary feature -->
+        <div
+          style="
+            border: 1px solid var(--border-accent);
+            border-radius: var(--radius-sm);
+            padding: 20px;
+            background: var(--accent-glow);
+            margin-bottom: 20px;
+            text-align: center;
+          "
+        >
+          <p
+            style="
+              font-size: 0.82rem;
+              color: var(--text-muted);
+              margin-bottom: 14px;
+              font-weight: 500;
+            "
+          >
+            Prefer to speak? Record your issue with your voice instead of
+            typing.
+          </p>
+          <button type="button" id="recordBtn" onclick="toggleRecording()">
+            <span class="material-icons-round" style="font-size: 20px"
+              >mic</span
+            >
+            Tap to Speak Your Issue
+          </button>
+          <div
+            id="recordStatus"
+            style="
+              margin-top: 10px;
+              font-size: 0.82rem;
+              color: var(--text-muted);
+              min-height: 20px;
+            "
+          ></div>
+        </div>
 
         <!-- PHOTO -->
-        <label>Upload Photo</label>
-        <input type="file" name="photo" />
-
-        <br /><br />
+        <label
+          style="
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+          "
+          >Upload Photo</label
+        >
+        <input
+          type="file"
+          name="photo"
+          accept="image/*"
+          style="margin-bottom: 24px; cursor: pointer"
+        />
 
         <!-- HIDDEN LOCATION -->
         <input type="hidden" id="latitude" name="latitude" />
         <input type="hidden" id="longitude" name="longitude" />
 
-        <button type="submit">Submit Report</button>
+        <button
+          type="submit"
+          style="width: 100%; padding: 15px; font-size: 1rem"
+        >
+          Submit Report
+        </button>
       </form>
     </div>
 
     <!-- RIGHT: MAP -->
-    <div style="flex: 1">
-      <!-- 🔍 SEARCH -->
-      <input
-        type="text"
-        id="searchBox"
-        placeholder="Search location..."
-        style="width: 70%"
-      />
-      <button type="button" onclick="searchLocation()">Search</button>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 12px">
+      <!-- USE MY LOCATION -->
+      <button
+        type="button"
+        onclick="useMyLocation()"
+        class="btn-secondary"
+        style="
+          border: 1px solid var(--border-accent);
+          color: var(--accent);
+          padding: 13px 20px;
+          font-size: 0.95rem;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          width: 100%;
+        "
+      >
+        Use My Current Location
+      </button>
 
-      <br /><br />
+      <!-- Location status -->
+      <div
+        id="locationStatus"
+        style="
+          font-size: 0.82rem;
+          color: var(--text-muted);
+          min-height: 18px;
+          padding-left: 4px;
+        "
+      ></div>
 
-      <!-- 🗺️ MAP -->
-      <div id="map" style="height: 400px; border-radius: 10px"></div>
+      <!-- SEARCH WITH AUTOCOMPLETE -->
+      <div style="position: relative">
+        <div style="display: flex; gap: 8px">
+          <div style="position: relative; flex: 1">
+            <input
+              type="text"
+              id="searchBox"
+              placeholder="Search location..."
+              autocomplete="off"
+            />
+          </div>
+          <button
+            type="button"
+            onclick="searchLocation()"
+            style="white-space: nowrap; padding: 13px 20px"
+          >
+            Search
+          </button>
+        </div>
+
+        <!-- Autocomplete dropdown -->
+        <ul
+          id="suggestions"
+          style="
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            position: absolute;
+            z-index: 9999;
+            background: var(--bg-card-2);
+            border: 1px solid var(--border-accent);
+            border-top: none;
+            border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+            width: 100%;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            display: none;
+            max-height: 220px;
+            overflow-y: auto;
+          "
+        ></ul>
+      </div>
+
+      <!-- Address display -->
+      <div
+        id="addressDisplay"
+        style="
+          font-size: 0.82rem;
+          color: var(--text-muted);
+          background: var(--bg-card-2);
+          border: 1px solid var(--border);
+          padding: 10px 14px;
+          border-radius: var(--radius-sm);
+          display: none;
+          line-height: 1.5;
+        "
+      ></div>
+
+      <!-- MAP -->
+      <div id="map" style="height: 500px; margin-top: 0"></div>
+
+      <p
+        style="font-size: 0.78rem; color: var(--text-muted); text-align: center"
+      >
+        Tap anywhere on the map to pin your issue location — location is
+        optional
+      </p>
     </div>
   </div>
 </div>
 
 <script>
-  // 🔴 GLOBAL VARIABLES
-  var map;
-  var marker;
+  var map, marker;
+  var mediaRecorder = null;
+  var audioChunks = [];
+  var isRecording = false;
+  var suggestTimeout = null;
 
-  // 🟦 LOAD MAP AFTER PAGE LOAD
   document.addEventListener("DOMContentLoaded", function () {
     map = L.map("map").setView([-26.2041, 28.0473], 13);
-
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: "© OpenStreetMap",
     }).addTo(map);
 
-    // 📍 AUTO GPS
-    if (navigator.geolocation) {
-      navigator.geolocation.getCurrentPosition(function (position) {
-        let lat = position.coords.latitude;
-        let lng = position.coords.longitude;
+    autoDetectLocation();
 
-        map.setView([lat, lng], 15);
-
-        marker = L.marker([lat, lng]).addTo(map);
-
-        document.getElementById("latitude").value = lat;
-        document.getElementById("longitude").value = lng;
-      });
-    }
-
-    // 📍 CLICK TO PIN
     map.on("click", function (e) {
-      if (marker) {
-        map.removeLayer(marker);
-      }
-
-      marker = L.marker(e.latlng).addTo(map);
-
-      document.getElementById("latitude").value = e.latlng.lat;
-      document.getElementById("longitude").value = e.latlng.lng;
+      placeMarker(e.latlng.lat, e.latlng.lng);
+      reverseGeocode(e.latlng.lat, e.latlng.lng);
     });
   });
 
-  // 🔍 SEARCH FUNCTION (FIXED)
-  function searchLocation() {
-    let query = document.getElementById("searchBox").value;
-
-    if (!query) {
-      alert("Please enter a location");
-      return;
+  function autoDetectLocation() {
+    if (navigator.geolocation) {
+      setLocationStatus("Detecting your location...");
+      navigator.geolocation.getCurrentPosition(
+        function (position) {
+          let lat = position.coords.latitude;
+          let lng = position.coords.longitude;
+          map.setView([lat, lng], 15);
+          placeMarker(lat, lng);
+          reverseGeocode(lat, lng);
+          setLocationStatus("Location detected automatically");
+        },
+        function () {
+          setLocationStatus("Couldn't auto-detect. Search or tap the map.");
+        },
+      );
     }
-
-    fetch(
-      `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}`,
-    )
-      .then((response) => response.json())
-      .then((data) => {
-        if (data && data.length > 0) {
-          let lat = parseFloat(data[0].lat);
-          let lon = parseFloat(data[0].lon);
-
-          map.setView([lat, lon], 15);
-
-          if (marker) {
-            map.removeLayer(marker);
-          }
-
-          marker = L.marker([lat, lon]).addTo(map);
-
-          document.getElementById("latitude").value = lat;
-          document.getElementById("longitude").value = lon;
-        } else {
-          alert("Location not found");
-        }
-      })
-      .catch((error) => {
-        console.error(error);
-        alert("Search failed");
-      });
   }
 
-  // 🟦 ENTER KEY SUPPORT
-  document
-    .getElementById("searchBox")
-    .addEventListener("keypress", function (e) {
-      if (e.key === "Enter") {
-        e.preventDefault();
-        searchLocation();
-      }
-    });
+  function useMyLocation() {
+    if (!navigator.geolocation) {
+      setLocationStatus("Geolocation not supported.");
+      return;
+    }
+    setLocationStatus("Getting your location...");
+    navigator.geolocation.getCurrentPosition(
+      function (position) {
+        let lat = position.coords.latitude;
+        let lng = position.coords.longitude;
+        map.setView([lat, lng], 16);
+        placeMarker(lat, lng);
+        reverseGeocode(lat, lng);
+        setLocationStatus("Using your current location");
+      },
+      function () {
+        setLocationStatus(
+          "Could not get location. Please search or tap the map.",
+        );
+      },
+    );
+  }
 
-  // 🟦 SUBCATEGORY LOGIC
+  function placeMarker(lat, lng) {
+    if (marker) map.removeLayer(marker);
+    marker = L.marker([lat, lng]).addTo(map);
+    document.getElementById("latitude").value = lat;
+    document.getElementById("longitude").value = lng;
+  }
+
+  function reverseGeocode(lat, lng) {
+    fetch(
+      `https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}`,
+    )
+      .then((r) => r.json())
+      .then((data) => {
+        if (data && data.display_name) showAddress(data.display_name);
+      })
+      .catch(() => {});
+  }
+
+  function showAddress(address) {
+    const el = document.getElementById("addressDisplay");
+    el.style.display = "block";
+    el.innerHTML = `<span class="material-icons-round" style="font-size:16px;vertical-align:middle;color:var(--accent);margin-right:6px;">place</span>${address}`;
+  }
+
+  function setLocationStatus(msg) {
+    document.getElementById("locationStatus").textContent = msg;
+  }
+
+  const searchBox = document.getElementById("searchBox");
+  const suggestionsList = document.getElementById("suggestions");
+
+  searchBox.addEventListener("input", function () {
+    clearTimeout(suggestTimeout);
+    const query = this.value.trim();
+    if (query.length < 3) {
+      hideSuggestions();
+      return;
+    }
+    suggestTimeout = setTimeout(() => fetchSuggestions(query), 300);
+  });
+
+  searchBox.addEventListener("keypress", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      hideSuggestions();
+      searchLocation();
+    }
+  });
+
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest("#searchBox") && !e.target.closest("#suggestions"))
+      hideSuggestions();
+  });
+
+  function fetchSuggestions(query) {
+    fetch(
+      `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}&limit=5&countrycodes=za`,
+    )
+      .then((r) => r.json())
+      .then((data) => {
+        suggestionsList.innerHTML = "";
+        if (!data || data.length === 0) {
+          hideSuggestions();
+          return;
+        }
+        data.forEach((item) => {
+          const li = document.createElement("li");
+          li.textContent = item.display_name;
+          li.style.cssText =
+            "padding: 11px 16px; cursor: pointer; border-bottom: 1px solid var(--border); font-size: 0.85rem; color: var(--text);";
+          li.addEventListener(
+            "mouseenter",
+            () => (li.style.background = "var(--accent-glow)"),
+          );
+          li.addEventListener(
+            "mouseleave",
+            () => (li.style.background = "transparent"),
+          );
+          li.addEventListener("click", () => {
+            searchBox.value = item.display_name;
+            hideSuggestions();
+            const lat = parseFloat(item.lat);
+            const lon = parseFloat(item.lon);
+            map.setView([lat, lon], 16);
+            placeMarker(lat, lon);
+            showAddress(item.display_name);
+            setLocationStatus("Location selected");
+          });
+          suggestionsList.appendChild(li);
+        });
+        suggestionsList.style.display = "block";
+      })
+      .catch(() => hideSuggestions());
+  }
+
+  function hideSuggestions() {
+    suggestionsList.style.display = "none";
+    suggestionsList.innerHTML = "";
+  }
+
+  function searchLocation() {
+    const query = searchBox.value.trim();
+    if (!query) {
+      setLocationStatus("Please enter a location to search.");
+      return;
+    }
+    setLocationStatus("Searching...");
+    fetch(
+      `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}&limit=1`,
+    )
+      .then((r) => r.json())
+      .then((data) => {
+        if (data && data.length > 0) {
+          const lat = parseFloat(data[0].lat);
+          const lon = parseFloat(data[0].lon);
+          map.setView([lat, lon], 16);
+          placeMarker(lat, lon);
+          showAddress(data[0].display_name);
+          setLocationStatus("Location found");
+        } else {
+          setLocationStatus("Location not found. Try a different search.");
+        }
+      })
+      .catch(() => setLocationStatus("Search failed. Please try again."));
+  }
+
+  async function toggleRecording() {
+    const btn = document.getElementById("recordBtn");
+    const status = document.getElementById("recordStatus");
+
+    if (!isRecording) {
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({
+          audio: true,
+        });
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = (e) => audioChunks.push(e.data);
+        mediaRecorder.onstop = () => {
+          const blob = new Blob(audioChunks, { type: "audio/webm" });
+          const url = URL.createObjectURL(blob);
+          status.innerHTML = `<span style="color:var(--accent);">Recording saved.</span> <audio controls src="${url}" style="vertical-align:middle;height:28px;margin-left:8px;"></audio>`;
+          stream.getTracks().forEach((t) => t.stop());
+        };
+        mediaRecorder.start();
+        isRecording = true;
+        btn.style.background = "var(--accent-hot)";
+        btn.innerHTML =
+          '<span class="material-icons-round" style="font-size:20px;">stop</span> Stop Recording';
+        status.innerHTML =
+          '<span style="color:var(--accent-hot);">Recording... tap Stop when done.</span>';
+      } catch (err) {
+        status.textContent =
+          "Microphone access denied. Please allow microphone use.";
+      }
+    } else {
+      mediaRecorder.stop();
+      isRecording = false;
+      btn.style.background = "var(--accent)";
+      btn.innerHTML =
+        '<span class="material-icons-round" style="font-size:20px;">mic</span> Tap to Speak Your Issue';
+    }
+  }
+
   const subcategories = {
     gas: ["Gas Leak", "Gas Shortage"],
     electricity: ["Power Outage", "Cable Theft"],
@@ -193,17 +510,16 @@
   };
 
   document.getElementById("category").addEventListener("change", function () {
-    let category = this.value;
-    let sub = document.getElementById("subcategory");
-
+    const sub = document.getElementById("subcategory");
     sub.innerHTML = "";
-
-    if (subcategories[category]) {
-      subcategories[category].forEach((item) => {
-        let option = document.createElement("option");
-        option.text = item;
-        sub.add(option);
+    if (subcategories[this.value]) {
+      subcategories[this.value].forEach((item) => {
+        const opt = document.createElement("option");
+        opt.text = item;
+        sub.add(opt);
       });
+    } else {
+      sub.innerHTML = "<option>Select category first</option>";
     }
   });
 </script>

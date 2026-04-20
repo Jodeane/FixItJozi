@@ -1,27 +1,123 @@
 {% extends 'core/base.html' %} {% block content %}
 
 <div class="community-wrap">
-  <!-- PAGE HEADER -->
   <div class="community-header">
     <div class="community-header-left">
-      <h1 class="page-title">Community Feed</h1>
+      <h1 class="page-title">Community Reports</h1>
     </div>
   </div>
 
-  <!-- FEED + SIDEBAR -->
   <div class="community-body">
-    <!-- FEED -->
     <div class="feed">
-      <!-- Issue Card 1 -->
+      <!-- ── POST COMPOSER ── -->
+      <div class="composer-card" id="composerCard">
+        <div
+          class="composer-trigger"
+          id="composerTrigger"
+          onclick="openComposer()"
+        >
+          <div class="composer-avatar">
+            <span class="material-icons-round">person</span>
+          </div>
+          <div class="composer-placeholder">
+            Share an issue with your community…
+          </div>
+          <button
+            class="composer-open-btn"
+            type="button"
+            onclick="openComposer()"
+          >
+            Post
+          </button>
+        </div>
+
+        <div class="composer-expanded" id="composerExpanded">
+          <form id="postForm" onsubmit="submitPost(event)">
+            <!-- Row 1: category + priority -->
+            <div class="composer-row">
+              <div class="composer-field">
+                <label class="composer-label">Category</label>
+                <select id="postCategory" required>
+                  <option value="">Select…</option>
+                  <option value="roads">Roads</option>
+                  <option value="electricity">Electricity</option>
+                  <option value="water">Water</option>
+                  <option value="waste">Waste</option>
+                  <option value="traffic">Traffic Lights</option>
+                  <option value="transport">Transport</option>
+                  <option value="parks">Parks</option>
+                  <option value="gas">Gas</option>
+                </select>
+              </div>
+              <div class="composer-field">
+                <label class="composer-label">Priority</label>
+                <select id="postPriority" required>
+                  <option value="">Select…</option>
+                  <option value="low">🟢 Low</option>
+                  <option value="medium">🟡 Medium</option>
+                  <option value="high">🔴 High</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Title -->
+            <div class="composer-field" style="margin-bottom: 14px">
+              <label class="composer-label">Title</label>
+              <input
+                type="text"
+                id="postTitle"
+                placeholder="Brief title of the issue…"
+                required
+                maxlength="100"
+              />
+            </div>
+
+            <!-- Description -->
+            <div class="composer-field" style="margin-bottom: 14px">
+              <label class="composer-label">Description</label>
+              <textarea
+                id="postDesc"
+                placeholder="Describe the issue — what, where, how long…"
+                rows="3"
+                required
+                maxlength="500"
+              ></textarea>
+              <div class="char-count"><span id="charCount">0</span>/500</div>
+            </div>
+
+            <!-- Location -->
+            <div class="composer-field" style="margin-bottom: 20px">
+              <label class="composer-label">Location (optional)</label>
+              <input
+                type="text"
+                id="postLocation"
+                placeholder="e.g. Freedom Drive, Rabie Ridge"
+              />
+            </div>
+
+            <!-- Actions -->
+            <div class="composer-actions">
+              <button
+                type="button"
+                class="composer-cancel"
+                onclick="closeComposer()"
+              >
+                Cancel
+              </button>
+              <button type="submit" class="composer-submit">
+                <span class="material-icons-round" style="font-size: 17px"
+                  >send</span
+                >
+                Post Issue
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <!-- ── END COMPOSER ── -->
+
       <div class="issue-card" data-category="roads">
         <div class="issue-card-left">
-          <!--
-            Claude AI improvement (upvote UX):
-            - Button is now min 48x48px (accessibility tap target)
-            - Icon toggles between outline (keyboard_arrow_up) and filled (expand_less) on vote
-            - .voted class adds filled yellow state with scale animation
-            - Click again to undo vote (counter decrements, icon reverts)
-          -->
           <button
             class="upvote-btn"
             onclick="upvote(this)"
@@ -39,7 +135,7 @@
               <span class="material-icons-round">directions_car</span> Roads
             </span>
             <span class="badge badge-orange">In Progress</span>
-            <span class="issue-time"> </span>
+            <span class="issue-time"></span>
           </div>
           <h3 class="issue-title">Pothole on Freedom Drive in Rabie Ridge</h3>
           <p class="issue-desc">
@@ -52,7 +148,6 @@
         </div>
       </div>
 
-      <!-- Issue Card 2 -->
       <div class="issue-card" data-category="waste">
         <div class="issue-card-left">
           <button
@@ -72,7 +167,7 @@
               <span class="material-icons-round">delete</span> Waste
             </span>
             <span class="badge badge-yellow">Logged</span>
-            <span class="issue-time"> </span>
+            <span class="issue-time"></span>
           </div>
           <h3 class="issue-title">
             Illegal dumping behind Ennerdale shopping centre
@@ -143,7 +238,6 @@
     margin: 0 auto;
     padding: clamp(32px, 5vh, 56px) clamp(20px, 5vw, 60px);
   }
-
   .community-header {
     display: flex;
     align-items: flex-start;
@@ -160,20 +254,201 @@
     color: var(--text);
     margin-bottom: 8px;
   }
-
   .community-body {
     display: grid;
     grid-template-columns: 1fr 300px;
     gap: 24px;
     align-items: start;
   }
-
   .feed {
     display: flex;
     flex-direction: column;
     gap: 16px;
   }
 
+  /* ── COMPOSER ── */
+  .composer-card {
+    background: #111118;
+    border: 1px solid rgba(250, 204, 21, 0.18);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.25s;
+  }
+  .composer-card.open {
+    border-color: rgba(250, 204, 21, 0.35);
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.06);
+  }
+
+  /* Collapsed trigger row */
+  .composer-trigger {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    cursor: pointer;
+  }
+  .composer-card.open .composer-trigger {
+    display: none;
+  }
+  .composer-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(250, 204, 21, 0.1);
+    border: 1px solid rgba(250, 204, 21, 0.2);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: var(--accent);
+  }
+  .composer-avatar .material-icons-round {
+    font-size: 18px;
+  }
+  .composer-placeholder {
+    flex: 1;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .composer-open-btn {
+    background: var(--accent);
+    color: #0a0a0f;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .composer-open-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(250, 204, 21, 0.3);
+  }
+
+  /* Expanded form */
+  .composer-expanded {
+    display: none;
+    padding: 20px 20px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    animation: slideDown 0.22s ease;
+  }
+  .composer-card.open .composer-expanded {
+    display: block;
+  }
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .composer-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .composer-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    position: relative;
+  }
+  .composer-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+  .composer-field select,
+  .composer-field input,
+  .composer-field textarea {
+    background: #16161f;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    padding: 11px 14px;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s;
+    width: 100%;
+    appearance: none;
+  }
+  .composer-field select:focus,
+  .composer-field input:focus,
+  .composer-field textarea:focus {
+    outline: none;
+    border-color: rgba(250, 204, 21, 0.4);
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.08);
+  }
+  .composer-field textarea {
+    resize: vertical;
+    min-height: 80px;
+    line-height: 1.55;
+  }
+  .char-count {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-align: right;
+    margin-top: 4px;
+  }
+
+  .composer-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+  }
+  .composer-cancel {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--text-muted);
+    padding: 10px 18px;
+    border-radius: 9px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .composer-cancel:hover {
+    background: rgba(255, 255, 255, 0.04);
+    transform: none;
+    box-shadow: none;
+  }
+  .composer-submit {
+    background: var(--accent);
+    color: #0a0a0f;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 9px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
+  }
+  .composer-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(250, 204, 21, 0.35);
+  }
+
+  /* ── ISSUE CARDS ── */
   .issue-card {
     display: flex;
     gap: 0;
@@ -189,8 +464,21 @@
     border-color: rgba(250, 204, 21, 0.18);
     transform: translateY(-2px);
   }
+  .issue-card.new-post {
+    border-color: rgba(250, 204, 21, 0.3);
+    animation: cardPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  @keyframes cardPop {
+    from {
+      opacity: 0;
+      transform: scale(0.97) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
 
-  /* ── UPVOTE BUTTON (Claude AI improvement) ── */
   .issue-card-left {
     display: flex;
     align-items: flex-start;
@@ -198,12 +486,7 @@
     padding: 18px 14px 0 14px;
     flex-shrink: 0;
   }
-
   .upvote-btn {
-    /*
-     * Minimum 48x48px tap target (WCAG 2.5.5 / Claude AI suggestion)
-     * Previously too small for mobile fingers — enlarged here.
-     */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -211,20 +494,18 @@
     background: #16161f;
     border: 1.5px solid rgba(255, 255, 255, 0.08);
     border-radius: 10px;
-    padding: 10px 12px; /* increased from 8px 10px */
+    padding: 10px 12px;
     cursor: pointer;
     color: #7a7a8c;
     font-family: var(--font-display);
     font-size: 0.8rem;
     font-weight: 700;
-    min-width: 48px; /* was 44px — now meets accessibility minimum */
-    min-height: 48px; /* explicit minimum height */
+    min-width: 48px;
+    min-height: 48px;
     transition: all 0.2s;
     position: relative;
     overflow: hidden;
   }
-
-  /* Ripple effect on click */
   .upvote-btn::after {
     content: "";
     position: absolute;
@@ -242,16 +523,12 @@
     opacity: 1;
     transform: scale(1);
   }
-
-  /* Icon: outline state (not voted) */
   .upvote-btn .upvote-icon {
-    font-size: 22px; /* slightly larger for easier scanning */
+    font-size: 22px;
     transition:
       transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
       color 0.2s;
   }
-
-  /* Hover state */
   .upvote-btn:hover {
     border-color: rgba(245, 197, 24, 0.35);
     color: var(--accent);
@@ -260,17 +537,8 @@
     box-shadow: none;
   }
   .upvote-btn:hover .upvote-icon {
-    transform: translateY(-2px); /* subtle upward nudge on hover */
+    transform: translateY(-2px);
   }
-
-  /*
-   * VOTED STATE (Claude AI improvement):
-   * - Icon changes to filled arrow_upward (clearly toggled)
-   * - Background becomes accent-tinted
-   * - Border becomes accent coloured
-   * - Counter is highlighted
-   * Clicking again reverts all (undo — Claude AI improvement)
-   */
   .upvote-btn.voted {
     border-color: var(--accent);
     color: var(--accent);
@@ -278,14 +546,12 @@
     box-shadow: 0 0 0 3px var(--accent-glow);
   }
   .upvote-btn.voted .upvote-icon {
-    /* Scale bounce animation confirms the vote was registered */
     animation: voteBounce 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
   }
   .upvote-btn.voted .upvote-count {
     color: var(--accent);
     font-size: 0.85rem;
   }
-
   @keyframes voteBounce {
     0% {
       transform: scale(1) translateY(0);
@@ -300,7 +566,6 @@
       transform: scale(1) translateY(0);
     }
   }
-
   .upvote-count {
     font-size: 0.8rem;
     color: #7a7a8c;
@@ -310,54 +575,6 @@
     line-height: 1;
   }
 
-  /* Undo tooltip (shown briefly on first vote) */
-  .undo-toast {
-    position: fixed;
-    bottom: 24px;
-    left: 50%;
-    transform: translateX(-50%) translateY(8px);
-    background: var(--bg-elevated);
-    border: 1px solid var(--border);
-    border-radius: 100px;
-    padding: 10px 20px;
-    font-size: 0.83rem;
-    color: var(--text-muted);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    z-index: 200;
-    opacity: 0;
-    transition:
-      opacity 0.25s ease,
-      transform 0.25s ease;
-    pointer-events: none;
-    white-space: nowrap;
-  }
-  .undo-toast.show {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
-  }
-  .undo-toast-btn {
-    background: none;
-    border: none;
-    color: var(--accent);
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.83rem;
-    cursor: pointer;
-    padding: 0;
-    min-width: unset;
-    min-height: unset;
-    pointer-events: all;
-  }
-  .undo-toast-btn:hover {
-    text-decoration: underline;
-    opacity: 1;
-    transform: none;
-    box-shadow: none;
-  }
-
-  /* Rest of existing community styles */
   .issue-card-body {
     flex: 1;
     padding: 20px 20px 20px 4px;
@@ -399,6 +616,23 @@
     background: rgba(249, 115, 22, 0.12);
     color: #f97316;
   }
+  .issue-cat-traffic {
+    background: rgba(168, 85, 247, 0.12);
+    color: #a855f7;
+  }
+  .issue-cat-transport {
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+  }
+  .issue-cat-parks {
+    background: rgba(52, 211, 153, 0.12);
+    color: #34d399;
+  }
+  .issue-cat-gas {
+    background: rgba(249, 115, 22, 0.12);
+    color: #f97316;
+  }
+
   .issue-time {
     display: inline-flex;
     align-items: center;
@@ -490,7 +724,7 @@
   }
   .area-bar {
     height: 100%;
-    background: var(--orange);
+    background: var(--accent);
     border-radius: 100px;
   }
   .area-count {
@@ -501,17 +735,99 @@
     text-align: right;
   }
 
-  @media (max-width: 960px) {
+  /* UNDO TOAST */
+  .undo-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(8px);
+    background: #16161f;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 100px;
+    padding: 10px 20px;
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 200;
+    opacity: 0;
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .undo-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  .undo-toast-btn {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.83rem;
+    cursor: pointer;
+    padding: 0;
+    min-width: unset;
+    min-height: unset;
+    pointer-events: all;
+  }
+  .undo-toast-btn:hover {
+    text-decoration: underline;
+    opacity: 1;
+    transform: none;
+    box-shadow: none;
+  }
+
+  /* SUCCESS TOAST */
+  .post-toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(8px);
+    background: rgba(52, 211, 153, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    border-radius: 100px;
+    padding: 11px 22px;
+    font-size: 0.85rem;
+    color: #34d399;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 201;
+    opacity: 0;
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+    pointer-events: none;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+  .post-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  .post-toast .material-icons-round {
+    font-size: 16px;
+  }
+
+  @media (max-width: 860px) {
     .community-body {
       grid-template-columns: 1fr;
     }
     .community-sidebar {
       position: static;
     }
+    .composer-row {
+      grid-template-columns: 1fr;
+    }
   }
 </style>
 
-<!-- Undo toast element -->
+<!-- UNDO TOAST -->
 <div class="undo-toast" id="undoToast">
   <span
     class="material-icons-round"
@@ -522,7 +838,124 @@
   <button class="undo-toast-btn" onclick="undoLastVote()">Undo</button>
 </div>
 
+<!-- POST SUCCESS TOAST -->
+<div class="post-toast" id="postToast">
+  <span class="material-icons-round">check_circle</span>
+  Issue posted to the community!
+</div>
+
 <script>
+  // ── COMPOSER ──────────────────────────────────
+  function openComposer() {
+    document.getElementById("composerCard").classList.add("open");
+    document.getElementById("postTitle").focus();
+  }
+
+  function closeComposer() {
+    document.getElementById("composerCard").classList.remove("open");
+    document.getElementById("postForm").reset();
+    document.getElementById("charCount").textContent = "0";
+  }
+
+  // char counter
+  document.getElementById("postDesc").addEventListener("input", function () {
+    document.getElementById("charCount").textContent = this.value.length;
+  });
+
+  // Category → icon/colour map
+  const catMeta = {
+    roads: { label: "Roads", icon: "directions_car", cls: "issue-cat-roads" },
+    electricity: {
+      label: "Electricity",
+      icon: "bolt",
+      cls: "issue-cat-electricity",
+    },
+    water: { label: "Water", icon: "water_drop", cls: "issue-cat-water" },
+    waste: { label: "Waste", icon: "delete", cls: "issue-cat-waste" },
+    traffic: { label: "Traffic", icon: "traffic", cls: "issue-cat-traffic" },
+    transport: {
+      label: "Transport",
+      icon: "directions_bus",
+      cls: "issue-cat-transport",
+    },
+    parks: { label: "Parks", icon: "park", cls: "issue-cat-parks" },
+    gas: { label: "Gas", icon: "local_fire_department", cls: "issue-cat-gas" },
+  };
+
+  const priorityBadge = {
+    low: '<span class="badge badge-green">Low</span>',
+    medium: '<span class="badge badge-yellow">Logged</span>',
+    high: '<span class="badge badge-orange">High Priority</span>',
+  };
+
+  function submitPost(e) {
+    e.preventDefault();
+
+    const cat = document.getElementById("postCategory").value;
+    const priority = document.getElementById("postPriority").value;
+    const title = document.getElementById("postTitle").value.trim();
+    const desc = document.getElementById("postDesc").value.trim();
+    const location = document.getElementById("postLocation").value.trim();
+
+    if (!cat || !priority || !title || !desc) return;
+
+    const meta = catMeta[cat];
+
+    const card = document.createElement("div");
+    card.className = "issue-card new-post";
+    card.dataset.category = cat;
+    card.innerHTML = `
+      <div class="issue-card-left">
+        <button class="upvote-btn" onclick="upvote(this)" aria-label="Upvote this issue">
+          <span class="material-icons-round upvote-icon">keyboard_arrow_up</span>
+          <span class="upvote-count">1</span>
+        </button>
+      </div>
+      <div class="issue-card-body">
+        <div class="issue-card-top">
+          <span class="issue-cat-badge ${meta.cls}">
+            <span class="material-icons-round">${meta.icon}</span> ${meta.label}
+          </span>
+          ${priorityBadge[priority]}
+          <span class="issue-time">Just now</span>
+        </div>
+        <h3 class="issue-title">${escapeHtml(title)}</h3>
+        <p class="issue-desc">${escapeHtml(desc)}</p>
+        <div class="issue-card-footer">
+          <div class="issue-location">
+            ${location ? `<span class="material-icons-round" style="font-size:13px;color:var(--accent)">place</span> ${escapeHtml(location)}` : ""}
+          </div>
+        </div>
+      </div>`;
+
+    // Insert right after the composer card
+    const composer = document.getElementById("composerCard");
+    composer.parentNode.insertBefore(card, composer.nextSibling);
+
+    closeComposer();
+    showPostToast();
+  }
+
+  function escapeHtml(str) {
+    return str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function showPostToast() {
+    const t = document.getElementById("postToast");
+    t.classList.add("show");
+    setTimeout(() => t.classList.remove("show"), 3500);
+  }
+
+  // Close composer on Escape
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeComposer();
+  });
+
+  // ── UPVOTE ────────────────────────────────────
   let lastVotedBtn = null;
   let undoTimer = null;
 
@@ -532,27 +965,18 @@
     let count = parseInt(countEl.textContent);
 
     if (btn.classList.contains("voted")) {
-      // ── UNDO: remove vote ──
       btn.classList.remove("voted");
       countEl.textContent = count - 1;
-      iconEl.textContent = "keyboard_arrow_up"; // revert to outline icon
+      iconEl.textContent = "keyboard_arrow_up";
       hideToast();
       lastVotedBtn = null;
     } else {
-      // ── VOTE ──
-      // If there was a previous unrelated vote pending in the toast, resolve it silently
-      if (lastVotedBtn && lastVotedBtn !== btn) {
-        hideToast();
-      }
-
+      if (lastVotedBtn && lastVotedBtn !== btn) hideToast();
       btn.classList.add("voted");
       countEl.textContent = count + 1;
-      iconEl.textContent = "arrow_upward"; // switch to filled/upward arrow
-
-      // Ripple feedback
+      iconEl.textContent = "arrow_upward";
       btn.classList.add("ripple");
       setTimeout(() => btn.classList.remove("ripple"), 350);
-
       lastVotedBtn = btn;
       showToast();
     }
@@ -562,18 +986,13 @@
     const toast = document.getElementById("undoToast");
     clearTimeout(undoTimer);
     toast.classList.add("show");
-    // Auto-hide after 4 seconds
     undoTimer = setTimeout(hideToast, 4000);
   }
-
   function hideToast() {
     document.getElementById("undoToast").classList.remove("show");
   }
-
   function undoLastVote() {
-    if (lastVotedBtn) {
-      upvote(lastVotedBtn); // calling upvote on a .voted btn reverses it
-    }
+    if (lastVotedBtn) upvote(lastVotedBtn);
     hideToast();
   }
 </script>

@@ -17,25 +17,180 @@
         Every report you submit helps the city respond faster.
       </p>
 
-      <!-- Trust indicators -->
       <div class="login-trust"></div>
     </div>
   </div>
 
-  <!-- RIGHT PANEL: Form -->
+  <!-- Form -->
   <div class="login-right">
     <div class="login-form-wrap">
-      <div class="login-form-header">
-        <h2 class="login-form-title">
-          Sign In <span class="login-or-sep">/</span> Create Account
-        </h2>
+      <!-- Tab Toggle -->
+      <div class="auth-tabs">
+        <button
+          type="button"
+          class="auth-tab active"
+          id="tab-signin"
+          onclick="switchTab('signin')"
+        >
+          <span class="material-icons-round">login</span>
+          Sign In
+        </button>
+        <button
+          type="button"
+          class="auth-tab"
+          id="tab-register"
+          onclick="switchTab('register')"
+        >
+          <span class="material-icons-round">person_add</span>
+          Create Account
+        </button>
+        <div class="auth-tab-indicator" id="tabIndicator"></div>
       </div>
 
-      <form method="POST" class="login-form">
+      <!-- SIGN IN FORM — Step 1: Phone -->
+      <div id="form-signin" class="login-form">
+        <input type="hidden" id="signin-phone-val" name="phone" />
+
+        <!-- Step 1 -->
+        <div id="otp-step-1">
+          <div class="form-field">
+            <label class="form-label">
+              <span class="material-icons-round">phone_android</span>
+              Phone Number <span class="form-required">*</span>
+            </label>
+            <div class="form-input-wrap">
+              <span class="form-input-prefix">+27</span>
+              <input
+                type="text"
+                id="signin-phone-input"
+                class="form-input form-input-prefixed"
+                placeholder="81 731 5449"
+                inputmode="tel"
+              />
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="send-otp-btn"
+            style="margin-top: 10px"
+            onclick="sendOtp()"
+          >
+            <span class="material-icons-round">sms</span>
+            Send OTP
+          </button>
+        </div>
+
+        <!-- Step 2: OTP entry (hidden until OTP sent) -->
+        <div id="otp-step-2" class="hidden">
+          <div class="otp-context">
+            <span class="material-icons-round">check_circle</span>
+            <span id="otp-sent-label">Code sent to +27 ··· ····</span>
+            <button
+              type="button"
+              class="otp-change-num"
+              onclick="changeNumber()"
+            >
+              Change
+            </button>
+          </div>
+          <!-- label is set dynamically in sendOtp() -->
+
+          <div class="form-field" style="margin-top: 18px">
+            <label class="form-label">
+              <span class="material-icons-round">pin</span>
+              Enter OTP <span class="form-required">*</span>
+            </label>
+            <div class="otp-boxes" id="otpBoxes">
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+              <input
+                class="otp-box"
+                type="text"
+                maxlength="1"
+                inputmode="numeric"
+                pattern="[0-9]"
+              />
+            </div>
+          </div>
+
+          <div class="otp-resend">
+            <span id="otp-timer-text"
+              >Resend in <strong id="otp-countdown">30</strong>s</span
+            >
+            <button
+              type="button"
+              id="otp-resend-btn"
+              class="otp-resend-link hidden"
+              onclick="sendOtp()"
+            >
+              Resend OTP
+            </button>
+          </div>
+
+          <form method="POST" action="?mode=signin" id="otp-final-form">
+            {% csrf_token %}
+            <input type="hidden" name="language" value="{{ language }}" />
+            <input type="hidden" name="mode" value="signin" />
+            <input type="hidden" name="phone" id="otp-form-phone" />
+            <input type="hidden" name="otp" id="otp-form-code" />
+            <button
+              type="button"
+              class="login-submit-btn"
+              style="margin-top: 20px"
+              onclick="submitOtp()"
+            >
+              <span class="material-icons-round">login</span>
+              Verify &amp; Sign In
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- CREATE ACCOUNT FORM -->
+      <form
+        method="POST"
+        class="login-form hidden"
+        id="form-register"
+        action="?mode=register"
+      >
         {% csrf_token %}
         <input type="hidden" name="language" value="{{ language }}" />
+        <input type="hidden" name="mode" value="register" />
 
-        <!-- Phone -->
         <div class="form-field">
           <label class="form-label">
             <span class="material-icons-round">phone_android</span>
@@ -48,20 +203,24 @@
               name="phone"
               required
               class="form-input form-input-prefixed"
+              placeholder="81 731 5449"
             />
           </div>
         </div>
 
-        <!-- Email -->
         <div class="form-field">
           <label class="form-label">
             <span class="material-icons-round">mail_outline</span>
             Email <span class="form-optional">(optional)</span>
           </label>
-          <input type="email" name="email" class="form-input" />
+          <input
+            type="email"
+            name="email"
+            class="form-input"
+            placeholder="hci@gmail.com"
+          />
         </div>
 
-        <!-- Password -->
         <div class="form-field">
           <label class="form-label">
             <span class="material-icons-round">lock_outline</span>
@@ -71,23 +230,23 @@
             <input
               type="password"
               name="password"
-              id="passwordInput"
+              id="passwordInput2"
               required
               class="form-input"
             />
             <button
               type="button"
               class="form-eye-toggle"
-              onclick="togglePassword()"
+              onclick="togglePassword('passwordInput2', 'eyeIcon2')"
             >
-              <span class="material-icons-round" id="eyeIcon">visibility</span>
+              <span class="material-icons-round" id="eyeIcon2">visibility</span>
             </button>
           </div>
         </div>
 
         <button type="submit" class="login-submit-btn">
-          <span class="material-icons-round">login</span>
-          Create Account / Sign In
+          <span class="material-icons-round">person_add</span>
+          Create Account
         </button>
       </form>
 
@@ -165,7 +324,6 @@
     position: relative;
     overflow: hidden;
   }
-
   .login-left::before {
     content: "";
     position: absolute;
@@ -180,13 +338,11 @@
     );
     pointer-events: none;
   }
-
   .login-left-inner {
     position: relative;
     z-index: 1;
     max-width: 380px;
   }
-
   .login-brand-mark {
     width: 52px;
     height: 52px;
@@ -200,7 +356,6 @@
   .login-brand-mark .material-icons-round {
     font-size: 26px;
   }
-
   .login-left-title {
     font-family: "Syne", sans-serif;
     font-size: clamp(2rem, 3.5vw, 3rem);
@@ -213,135 +368,19 @@
   .login-left-accent {
     color: #facc15;
   }
-
   .login-left-sub {
     color: #7a7a8c;
     font-size: 0.95rem;
     line-height: 1.7;
     margin-bottom: 32px;
   }
-
-  /* Mini map preview */
-  .login-map-preview {
-    position: relative;
-    width: 100%;
-    height: 160px;
-    background: #111118;
-    border: 1px solid rgba(255, 255, 255, 0.07);
-    border-radius: 16px;
-    overflow: hidden;
-    margin-bottom: 28px;
-  }
-  .lmp-grid {
-    position: absolute;
-    inset: 0;
-    background:
-      repeating-linear-gradient(
-        0deg,
-        transparent,
-        transparent 19px,
-        rgba(255, 255, 255, 0.02) 20px
-      ),
-      repeating-linear-gradient(
-        90deg,
-        transparent,
-        transparent 19px,
-        rgba(255, 255, 255, 0.02) 20px
-      );
-  }
-  .lmp-dot {
-    position: absolute;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-  }
-  .lmp-d1 {
-    top: 35%;
-    left: 45%;
-    background: #facc15;
-    box-shadow: 0 0 8px #facc15;
-  }
-  .lmp-d2 {
-    top: 55%;
-    left: 62%;
-    background: #f97316;
-    box-shadow: 0 0 8px #f97316;
-  }
-  .lmp-d3 {
-    top: 25%;
-    left: 70%;
-    background: #38bdf8;
-    box-shadow: 0 0 8px #38bdf8;
-  }
-  .lmp-d4 {
-    top: 65%;
-    left: 30%;
-    background: #facc15;
-    box-shadow: 0 0 8px #facc15;
-  }
-  .lmp-pulse {
-    position: absolute;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-  }
-  .lmp-pulse::after {
-    content: "";
-    position: absolute;
-    inset: -5px;
-    border-radius: 50%;
-    border: 1.5px solid #facc15;
-    animation: ping 2s ease infinite;
-  }
-  .lmp-p1 {
-    top: 35%;
-    left: 45%;
-  }
-  .lmp-p2 {
-    top: 65%;
-    left: 30%;
-  }
-  .lmp-p2::after {
-    animation-delay: 1s;
-  }
-  .lmp-label {
-    position: absolute;
-    bottom: 12px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    background: rgba(10, 10, 15, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 100px;
-    padding: 5px 12px;
-    font-size: 0.75rem;
-    color: #7a7a8c;
-    white-space: nowrap;
-  }
-  .lmp-label .material-icons-round {
-    font-size: 13px;
-    color: #facc15;
-  }
-
   .login-trust {
     display: flex;
     flex-direction: column;
     gap: 10px;
   }
-  .trust-item {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #7a7a8c;
-    font-size: 0.85rem;
-  }
-  .trust-item .material-icons-round {
-    font-size: 16px;
-    color: #facc15;
-  }
 
+  /* RIGHT */
   .login-right {
     display: flex;
     align-items: center;
@@ -349,37 +388,72 @@
     padding: clamp(40px, 6vw, 80px);
     background: #0a0a0f;
   }
-
   .login-form-wrap {
     width: 100%;
     max-width: 420px;
   }
 
-  .login-form-header {
-    margin-bottom: 32px;
+  /* ── TAB TOGGLE ── */
+  .auth-tabs {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #111118;
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 13px;
+    padding: 5px;
+    margin-bottom: 28px;
+    gap: 0;
   }
-  .login-form-title {
+  .auth-tab {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px 10px;
+    border: none;
+    background: transparent;
+    border-radius: 9px;
     font-family: "Syne", sans-serif;
-    font-size: 1.6rem;
+    font-size: 0.9rem;
     font-weight: 700;
-    color: #f0f0f5;
-    margin-bottom: 8px;
-    letter-spacing: -0.02em;
+    color: #3a3a4a;
+    cursor: pointer;
+    transition: color 0.25s;
+    letter-spacing: -0.01em;
   }
-  .login-or-sep {
-    color: rgba(250, 204, 21, 0.5);
+  .auth-tab .material-icons-round {
+    font-size: 16px;
   }
-  .login-form-sub {
-    color: #7a7a8c;
-    font-size: 0.88rem;
-    line-height: 1.6;
+  .auth-tab.active {
+    color: #0a0a0f;
+  }
+  .auth-tab-indicator {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    width: calc(50% - 5px);
+    height: calc(100% - 10px);
+    background: #facc15;
+    border-radius: 9px;
+    transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+    z-index: 0;
+  }
+  .auth-tab-indicator.right {
+    transform: translateX(calc(100% + 0px));
   }
 
+  /* FORMS */
   .login-form {
     display: flex;
     flex-direction: column;
     gap: 18px;
     margin-bottom: 24px;
+  }
+  .login-form.hidden {
+    display: none;
   }
 
   .form-field {
@@ -411,7 +485,6 @@
     letter-spacing: 0;
     font-size: 0.78rem;
   }
-
   .form-input-wrap {
     position: relative;
     display: flex;
@@ -428,7 +501,6 @@
   .form-input-prefixed {
     padding-left: 46px !important;
   }
-
   .form-input {
     width: 100%;
     padding: 14px 16px;
@@ -450,34 +522,106 @@
   .form-input::placeholder {
     color: #3a3a4a;
   }
-
-  .form-input-password {
-    position: relative;
-  }
-  .form-input-password .form-input {
-    padding-right: 48px;
-  }
-  .form-eye-toggle {
-    position: absolute;
-    right: 14px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    color: #3a3a4a;
-    padding: 4px;
+  .send-otp-btn {
     display: flex;
     align-items: center;
-    transition: color 0.2s;
-    box-shadow: none;
-    transform: none;
+    justify-content: center;
+    gap: 8px;
+    background: #facc15;
+    color: #0a0a0f;
+    border: none;
+    cursor: pointer;
+    padding: 11px 20px;
+    border-radius: 11px;
+    font-family: "Syne", sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    transition:
+      transform 0.2s,
+      box-shadow 0.2s;
   }
-  .form-eye-toggle:hover {
+  .send-otp-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(250, 204, 21, 0.3);
+  }
+  .send-otp-btn .material-icons-round {
+    font-size: 17px;
+  }
+  .otp-context {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(250, 204, 21, 0.07);
+    border: 1px solid rgba(250, 204, 21, 0.18);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+    color: #a0a0b0;
+  }
+  .otp-context .material-icons-round {
+    font-size: 16px;
     color: #facc15;
-    transform: none;
-    box-shadow: none;
   }
-  .form-eye-toggle .material-icons-round {
-    font-size: 18px;
+  .otp-change-num {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #facc15;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
+  }
+  .otp-boxes {
+    display: flex;
+    gap: 10px;
+  }
+  .otp-box {
+    flex: 1;
+    aspect-ratio: 1;
+    max-width: 52px;
+    text-align: center;
+    background: #111118;
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+    border-radius: 11px;
+    color: #f0f0f5;
+    font-family: "Syne", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    caret-color: #facc15;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s;
+    padding: 0;
+  }
+  .otp-box:focus {
+    outline: none;
+    border-color: #facc15;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.12);
+  }
+  .otp-box.filled {
+    border-color: rgba(250, 204, 21, 0.4);
+    background: rgba(250, 204, 21, 0.05);
+  }
+  .otp-resend {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #3a3a4a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .otp-resend-link {
+    background: none;
+    border: none;
+    color: #facc15;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
   }
 
   .login-submit-btn {
@@ -557,19 +701,35 @@
     box-shadow: none;
     background: rgba(250, 204, 21, 0.04);
   }
-
-  .login-footer-note {
-    font-size: 0.75rem;
-    color: #3a3a4a;
-    text-align: center;
-    line-height: 1.6;
-  }
 </style>
 
 <script>
-  function togglePassword() {
-    const input = document.getElementById("passwordInput");
-    const icon = document.getElementById("eyeIcon");
+  /* ── TAB SWITCHING ── */
+  function switchTab(tab) {
+    const indicator = document.getElementById("tabIndicator");
+    const tabSignin = document.getElementById("tab-signin");
+    const tabRegister = document.getElementById("tab-register");
+    const formSignin = document.getElementById("form-signin");
+    const formRegister = document.getElementById("form-register");
+
+    if (tab === "signin") {
+      indicator.classList.remove("right");
+      tabSignin.classList.add("active");
+      tabRegister.classList.remove("active");
+      formSignin.classList.remove("hidden");
+      formRegister.classList.add("hidden");
+    } else {
+      indicator.classList.add("right");
+      tabRegister.classList.add("active");
+      tabSignin.classList.remove("active");
+      formRegister.classList.remove("hidden");
+      formSignin.classList.add("hidden");
+    }
+  }
+
+  function togglePassword(inputId, iconId) {
+    const input = document.getElementById(inputId);
+    const icon = document.getElementById(iconId);
     if (input.type === "password") {
       input.type = "text";
       icon.textContent = "visibility_off";
@@ -578,6 +738,118 @@
       icon.textContent = "visibility";
     }
   }
+
+  /* ── OTP FLOW ── */
+  let otpTimer = null;
+
+  function sendOtp() {
+    const raw = document.getElementById("signin-phone-input").value.trim();
+    if (!raw) {
+      document.getElementById("signin-phone-input").focus();
+      return;
+    }
+    // Store phone value
+    document.getElementById("otp-form-phone").value = raw;
+
+    // Show step 2
+    document.getElementById("otp-step-1").classList.add("hidden");
+    document.getElementById("otp-step-2").classList.remove("hidden");
+
+    // Update label dynamically with the entered number
+    document.getElementById("otp-sent-label").textContent =
+      "Code sent to +27 " + raw;
+
+    // Focus first box
+    document.querySelectorAll(".otp-box")[0].focus();
+
+    // Start countdown
+    startCountdown(30);
+  }
+
+  function changeNumber() {
+    clearInterval(otpTimer);
+    document.getElementById("otp-step-2").classList.add("hidden");
+    document.getElementById("otp-step-1").classList.remove("hidden");
+    // Clear boxes
+    document.querySelectorAll(".otp-box").forEach((b) => {
+      b.value = "";
+      b.classList.remove("filled");
+    });
+    document.getElementById("signin-phone-input").focus();
+  }
+
+  function startCountdown(seconds) {
+    clearInterval(otpTimer);
+    let remaining = seconds;
+    const timerText = document.getElementById("otp-timer-text");
+    const countdown = document.getElementById("otp-countdown");
+    const resendBtn = document.getElementById("otp-resend-btn");
+
+    timerText.classList.remove("hidden");
+    resendBtn.classList.add("hidden");
+    countdown.textContent = remaining;
+
+    otpTimer = setInterval(() => {
+      remaining--;
+      countdown.textContent = remaining;
+      if (remaining <= 0) {
+        clearInterval(otpTimer);
+        timerText.classList.add("hidden");
+        resendBtn.classList.remove("hidden");
+      }
+    }, 1000);
+  }
+
+  function submitOtp() {
+    const boxes = document.querySelectorAll(".otp-box");
+    const code = Array.from(boxes)
+      .map((b) => b.value)
+      .join("");
+    if (code.length < 6) {
+      boxes[code.length]?.focus();
+      return;
+    }
+    document.getElementById("otp-form-code").value = code;
+    document.getElementById("otp-final-form").submit();
+  }
+
+  /* OTP box keyboard navigation */
+  document.addEventListener("DOMContentLoaded", () => {
+    const boxes = document.querySelectorAll(".otp-box");
+    boxes.forEach((box, i) => {
+      box.addEventListener("input", (e) => {
+        const val = e.target.value.replace(/\D/g, "");
+        box.value = val ? val[val.length - 1] : "";
+        box.classList.toggle("filled", !!box.value);
+        if (box.value && i < boxes.length - 1) boxes[i + 1].focus();
+      });
+      box.addEventListener("keydown", (e) => {
+        if (e.key === "Backspace" && !box.value && i > 0) {
+          boxes[i - 1].value = "";
+          boxes[i - 1].classList.remove("filled");
+          boxes[i - 1].focus();
+        }
+        if (e.key === "Enter") submitOtp();
+      });
+      box.addEventListener("paste", (e) => {
+        e.preventDefault();
+        const paste = (e.clipboardData || window.clipboardData)
+          .getData("text")
+          .replace(/\D/g, "");
+        paste
+          .split("")
+          .slice(0, 6)
+          .forEach((ch, idx) => {
+            if (boxes[idx]) {
+              boxes[idx].value = ch;
+              boxes[idx].classList.add("filled");
+            }
+          });
+        const next = Math.min(paste.length, 5);
+        boxes[next].focus();
+      });
+    });
+  });
 </script>
 
 {% endblock %}
