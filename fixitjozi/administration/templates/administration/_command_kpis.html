@@ -1,0 +1,19 @@
+<section class="section" aria-labelledby="command-overview-title">
+  <h2 id="command-overview-title">Operational overview</h2>
+  <p class="small muted">New reports cover the last 90 days. Backlog and assignment cards show the current filtered workload across all report ages.</p>
+  <div class="insight-metrics">
+    <article class="panel"><span>Total reports recorded</span><strong>{{ command_metrics.total }}</strong><small>All saved reports</small></article>
+    <article class="panel"><span>New reports</span><strong>{{ command_metrics.incoming }}</strong><small>Last 90 days</small></article>
+    <article class="panel"><span>Open workload</span><strong>{{ command_metrics.open_total }}</strong><small>All submission dates</small></article>
+    <article class="panel"><span>Staff marked resolved</span><strong>{{ command_metrics.resolved_current }}</strong><small>Current status</small></article>
+    <article class="panel"><span>Resident confirmed</span><strong>{{ command_metrics.confirmed_total }}</strong><small>Current repair version</small></article>
+    <article class="panel"><span>Reopened reports</span><strong>{{ command_metrics.reopened_total }}</strong><small>Open with a reopen event</small></article>
+    <article class="panel"><span>Allocated open work</span><strong>{{ command_metrics.allocated_total }}</strong><small>Active worker or assigned team</small></article>
+    <article class="panel"><span>Unallocated open work</span><strong>{{ command_metrics.unassigned }}</strong><small>No eligible worker or team</small></article>
+    <article class="panel"><span>Awaiting assessment</span><strong>{{ command_metrics.awaiting_assessment }}</strong><small>Open; priority not assessed</small></article>
+    <article class="panel"><span>Requiring follow-up</span><strong>{{ command_metrics.follow_up_total }}</strong><small>Open and unassessed, unallocated or community flagged</small></article>
+    <article class="panel"><span>High-priority open</span><strong>{{ command_metrics.high_open }}</strong><small>Current unresolved workload</small></article>
+    <article class="panel"><span>Mean / median recorded resolution</span><strong>{% if command_metrics.mean_hours != None %}{{ command_metrics.mean_hours }} h / {{ command_metrics.median_hours }} h{% else %}No usable times{% endif %}</strong><small>Latest staff resolution mark, all recorded time</small></article>
+  </div>
+  <p class="field-help">No official COJ response targets are configured. Report age is shown separately in analytics; a report is not labelled as an official SLA breach.</p>
+</section>

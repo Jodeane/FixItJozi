@@ -1,13 +1,31 @@
 from django.urls import path
-from . import views
+from . import api, views, asset_views
 
 urlpatterns = [
+    path("overview/", views.overview, name="community_overview"),
     path('', views.landing, name='landing'),
-    path('login/', views.login_view, name='login'),
-    path('home/', views.home, name='home'),
-    path('report/', views.report, name='report'),
+    path('pulse/', views.pulse, name='pulse'),
+    path('how-it-works/', views.how_it_works, name='how_it_works'),
     path('track/', views.track, name='track'),
     path('track/lookup/', views.track_lookup_api, name='track_lookup'),
     path('community/', views.community, name='community'),
-    path('dashboard/', views.dashboard, name='dashboard'),
+    path('reports/<str:reference>/', views.report_detail, name='report_detail'),
+    path('assets/<uuid:public_id>/', asset_views.asset_detail, name='asset_detail'),
+    path('help/', views.help_view, name='help'),
+    path('developers/', api.documentation, name='api_docs'),
+    path('health/', api.health, name='health'),
+    path('api/v1/session/', api.session_info, name='api_session'),
+    path('api/v1/submissions/<uuid:submission_id>/', api.submission_receipt, name='api_submission_receipt'),
+    path('api/v1/categories/', api.categories, name='api_categories'),
+    path('api/v1/reports/', api.reports, name='api_reports'),
+    path('api/v1/reports/nearby/', api.nearby, name='api_nearby'),
+    path('api/v1/pulse/', api.pulse, name='api_pulse'),
+    path('api/v1/reports/<str:reference>/', api.report_detail, name='api_report'),
+    path('api/v1/reports/<str:reference>/support/', api.support, name='api_support'),
+    path('api/v1/reports/<str:reference>/status/', api.status_update, name='api_status'),
+    path('api/v1/reports/<str:reference>/verify/', api.verify_issue, name='api_verify'),
+    path('api/v1/stats/', api.stats, name='api_stats'),
+    path('api/v1/locations/search/', api.locations, name='api_locations'),
+    path('api/v1/locations/reverse/', api.location_address, name='api_location_address'),
+    path('api/v1/transcription/', api.transcribe_recording, name='api_transcription'),
 ]

@@ -1,0 +1,28 @@
+{% extends portal_base_template %}{% load i18n %}
+{% block title %}API documentation · FixIt Jozi{% endblock %}
+{% block content %}<div class="container help-container">
+  <section class="page-heading"><span class="eyebrow">FixIt Jozi API · v1</span><h1>{% translate 'Build with community reports.' %}</h1><p>{% translate 'A documented JSON API for the same reports you see on this website.' %}</p></section>
+  <section class="panel help-section"><h2>Authentication and safety</h2><p>Read public reports without signing in. Create reports and support an issue using your signed-in browser session. Staff access is required for status updates.</p><p>For writes, fetch <code>GET /api/v1/session/</code> and send its <code>csrf_token</code> in the <code>X-CSRFToken</code> header, with the same session cookies. Sign in through the website. This API does not accept passwords, OTPs or API keys.</p><p>Phone numbers, internal account identifiers and staff names are excluded from public report responses. Addresses, descriptions and attachments are public.</p></section>
+  <section class="panel help-section"><h2>Endpoints</h2><div class="table-scroll"><table class="api-table"><thead><tr><th>Method</th><th>Path</th><th>Purpose</th></tr></thead><tbody>
+    <tr><td>GET</td><td><a href="{% url 'api_categories' %}"><code>/api/v1/categories/</code></a></td><td>Categories, statuses and Midrand neighbourhoods</td></tr>
+    <tr><td>GET</td><td><a href="{% url 'api_reports' %}"><code>/api/v1/reports/</code></a></td><td>Search and paginate public reports</td></tr>
+    <tr><td>POST</td><td><code>/api/v1/reports/</code></td><td>Create a report (sign-in required)</td></tr>
+    <tr><td>GET</td><td><code>/api/v1/reports/{reference}/</code></td><td>Report details and recorded public history</td></tr>
+    <tr><td>POST</td><td><code>/api/v1/reports/{reference}/support/</code></td><td>Set support with <code>{"supported": true}</code> or <code>false</code></td></tr>
+    <tr><td>PATCH</td><td><code>/api/v1/reports/{reference}/status/</code></td><td>Status, public note and assignment (staff only)</td></tr>
+    <tr><td>GET</td><td><a href="{% url 'api_stats' %}"><code>/api/v1/stats/</code></a></td><td>Saved report totals</td></tr>
+    <tr><td>GET</td><td><a href="{% url 'api_pulse' %}"><code>/api/v1/pulse/</code></a></td><td>Filtered Midrand map data and resident-confirmed repair counts</td></tr>
+    <tr><td>GET</td><td><code>/api/v1/reports/nearby/</code></td><td>Same-category open reports within 150 metres of coordinates, or a labelled neighbourhood match</td></tr>
+    <tr><td>GET</td><td><code>/api/v1/locations/search/?q=Carlswald</code></td><td>Midrand address suggestions; optional neighbourhood bias (sign-in required)</td></tr>
+    <tr><td>GET</td><td><code>/api/v1/locations/reverse/?latitude=…&amp;longitude=…</code></td><td>Nearby address for a selected Midrand pin; the pin stays in place (sign-in required)</td></tr>
+  </tbody></table></div></section>
+  <section class="panel help-section"><h2>Search and pagination</h2><p>Use <code>q</code>, <code>category</code>, <code>status</code>, <code>neighbourhood</code>, <code>sort=newest|oldest|votes</code>, <code>page</code> and <code>page_size</code> (1–50). Signed-in users can add <code>mine=true</code>. Responses contain <code>results</code> and <code>pagination</code>.</p><p><a class="text-link" href="{% url 'api_reports' %}?category=roads&amp;page_size=5">Try the roads report query →</a></p></section>
+  <section class="panel help-section"><h2>Create a report</h2><p>Send JSON for text reports or multipart form data for photo/audio uploads. Use a UUID in the <code>Idempotency-Key</code> header to retry a submission without creating another report. New submissions return 201; a replay using the same key returns the saved report with 200.</p><pre class="code-block"><code>{
+  "issue_type": "roads",
+  "title": "Pothole near the library",
+  "description": "A deep pothole at the entrance.",
+  "neighbourhood": "Halfway House",
+  "address": "Church Street, Halfway House, Midrand"
+}</code></pre><p>A title needs at least 5 characters. Add an address or both coordinates, and a description, photo or voice note. Photo: JPEG/PNG/WebP, up to 5 MB. Audio: supported audio formats, up to 10 MB. Priority starts as Awaiting assessment. Only administrators can set Low, Medium or High through the update workflow. Validation uses the same rules as the reporting form.</p></section>
+  <section class="panel help-section"><h2>Errors and service limits</h2><p>Errors use <code>{"error": {"code": "…", "message": "…", "fields": {}}}</code>; <code>fields</code> appears for form errors. Expect 400 for invalid input, 401 for sign-in, 403 for staff/CSRF checks, 404 for missing records, 405 for methods, 409 for submission conflicts and 415 for unsupported content types. Address search can return 429 with <code>Retry-After</code> or 503; typed addresses remain usable.</p><p>Location data: <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">© OpenStreetMap contributors</a>, via Photon. This independent project does not automatically dispatch reports to municipal systems. See <code>docs/API.md</code> for integration examples and operational limits.</p></section>
+</div>{% endblock %}

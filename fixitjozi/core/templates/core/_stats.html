@@ -1,0 +1,6 @@
+{% load i18n %}
+<section class="stats-strip" aria-label="{% translate 'Community report totals' %}">
+  <div><span class="stat-icon mint">{% include 'core/_icon.html' with name='reports' %}</span><div><strong class="stat-value">{{ stats.total|default:0 }}</strong><span class="stat-label">{% translate 'Reports submitted' %}</span></div></div>
+  <div><span class="stat-icon yellow">{% include 'core/_icon.html' with name='clock' %}</span><div><strong class="stat-value">{{ stats.open|default:0 }}</strong><span class="stat-label">{% translate 'Awaiting resolution' %}</span></div></div>
+  <div><span class="stat-icon mint">{% include 'core/_icon.html' with name='check' %}</span><div><strong class="stat-value">{{ stats.resolved|default:0 }}</strong><span class="stat-label">{% translate 'Marked resolved' %}</span></div></div>
+</section>

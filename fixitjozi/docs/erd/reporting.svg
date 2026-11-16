@@ -1,0 +1,479 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="5899" viewBox="0 0 1540 5899" role="img" aria-labelledby="title desc">
+<title id="title">FixIt Jozi · reporting and roles</title>
+<desc id="desc">Entity relationship diagram generated from Django models. PK: primary key, FK: foreign key, UK: unique key. Lines connect a parent to its child foreign key; cardinalities appear beside each key.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#187865"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#153c37}.heading{font-size:27px;font-weight:700}.sub{font-size:14px;fill:#526e68}.name{font-size:19px;font-weight:700;fill:white}.table{font-size:12px;fill:#c0e7dc}.field{font-family:Consolas,monospace;font-size:13px}.key{fill:#08765d;font-weight:700}.edge{fill:none;stroke:#23856e;stroke-width:1.7;opacity:.8;marker-end:url(#arrow)}.box{fill:#fff;stroke:#b9d3ca;stroke-width:1.4}</style>
+<rect width="1540" height="5899" fill="#f3f8f5"/>
+<text x="45" y="40" class="heading">FixIt Jozi · reporting and roles</text>
+<text x="45" y="68" class="sub">Model-generated ERD · schema f2bd7d5c684a · keys and workflow fields shown</text>
+<path class="edge" d="M45,170 H30 V548 H45"><title>User (0..1) → UserProfile.auth_user (0..1); CASCADE</title></path>
+<path class="edge" d="M45,184 H23 V898 H45"><title>User (1) → TeamMember.user (0..1); CASCADE</title></path>
+<path class="edge" d="M950,5080 H988 V973 H45"><title>Team (0..1) → TeamMember.team_record (0..*); SET_NULL</title></path>
+<path class="edge" d="M950,4719 H997 V998 H45"><title>ServiceDepartment (0..1) → TeamMember.department (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,170 H511 V453 H540"><title>User (0..1) → Report.priority_assessed_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,524 H520 V553 H540"><title>UserProfile (0..1) → Report.user (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,198 H475 V578 H540"><title>User (0..1) → Report.assigned_to (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,4719 H518 V603 H540"><title>ServiceDepartment (0..1) → Report.department (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,1140 H493 V678 H540"><title>RegisteredAsset (0..1) → Report.asset (0..*); SET_NULL</title></path>
+<path class="edge" d="M950,329 H997 V198 H1080"><title>Report (1) → ReportPhoto.report (0..*); CASCADE</title></path>
+<path class="edge" d="M950,343 H1006 V408 H1080"><title>Report (1) → ReportUpdate.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,212 H520 V5842 H1045 V583 H1080"><title>User (0..1) → ReportUpdate.actor (0..*); SET_NULL</title></path>
+<path class="edge" d="M950,315 H970 V788 H1080"><title>Report (1) → ResolutionFeedback.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,524 H484 V5826 H1045 V813 H1080"><title>UserProfile (1) → ResolutionFeedback.user (0..*); CASCADE</title></path>
+<path class="edge" d="M950,343 H988 V1108 H1080"><title>Report (1) → Vote.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,552 H502 V5842 H1045 V1133 H1080"><title>UserProfile (1) → Vote.user (0..*); CASCADE</title></path>
+<path class="edge" d="M950,315 H1006 V1328 H1080"><title>Report (1) → CommunityVerification.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,524 H520 V5826 H1045 V1353 H1080"><title>UserProfile (1) → CommunityVerification.user (0..*); CASCADE</title></path>
+<path class="edge" d="M45,198 H30 V1428 H45"><title>User (0..1) → RegisteredAsset.created_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M45,212 H23 V1453 H45"><title>User (0..1) → RegisteredAsset.updated_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,315 H511 V998 H540"><title>Report (1) → ReportEditReceipt.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,184 H502 V1023 H540"><title>User (1) → ReportEditReceipt.user (0..*); CASCADE</title></path>
+<path class="edge" d="M540,343 H518 V1740 H540"><title>Report (1) → DepartmentAssignmentAudit.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,212 H520 V1765 H540"><title>User (0..1) → DepartmentAssignmentAudit.actor (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,4677 H525 V1790 H540"><title>ServiceDepartment (0..1) → DepartmentAssignmentAudit.previous_department (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,4691 H518 V1815 H540"><title>ServiceDepartment (0..1) → DepartmentAssignmentAudit.department (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,4705 H511 V2065 H540"><title>ServiceDepartment (1) → DepartmentCategory.department (0..*); CASCADE</title></path>
+<path class="edge" d="M540,2994 H525 V2315 H540"><title>GeographicArea (1) → ExtensionWardIntersection.extension (0..*); CASCADE</title></path>
+<path class="edge" d="M540,2952 H518 V2340 H540"><title>GeographicArea (1) → ExtensionWardIntersection.ward (0..*); CASCADE</title></path>
+<path class="edge" d="M540,329 H511 V2565 H540"><title>Report (1) → ExternalHandoff.report (0..*); CASCADE</title></path>
+<path class="edge" d="M455,198 H475 V2690 H540"><title>User (0..1) → ExternalHandoff.created_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,212 H484 V2715 H540"><title>User (0..1) → ExternalHandoff.updated_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,2952 H511 V3040 H540"><title>GeographicArea (0..1) → GeographicArea.parent (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,184 H502 V3765 H540"><title>User (1) → PlatformAdministrator.user (0..1); CASCADE</title></path>
+<path class="edge" d="M455,198 H511 V3815 H540"><title>User (0..1) → PlatformAdministrator.granted_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,212 H520 V4090 H540"><title>User (0..1) → PlatformAdministratorAudit.actor (0..*); SET_NULL</title></path>
+<path class="edge" d="M455,170 H475 V4115 H540"><title>User (0..1) → PlatformAdministratorAudit.subject (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,329 H518 V4390 H540"><title>Report (1) → ReportAreaClassification.report (0..*); CASCADE</title></path>
+<path class="edge" d="M540,2980 H511 V4415 H540"><title>GeographicArea (1) → ReportAreaClassification.area (0..*); PROTECT</title></path>
+<path class="edge" d="M455,212 H502 V4465 H540"><title>User (0..1) → ReportAreaClassification.classified_by (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,4677 H518 V5165 H540"><title>ServiceDepartment (0..1) → Team.department (0..*); SET_NULL</title></path>
+<path class="edge" d="M540,5066 H511 V5490 H540"><title>Team (1) → TeamCategory.team (0..*); CASCADE</title></path>
+<path class="edge" d="M455,888 H475 V5740 H540"><title>TeamMember (1) → WorkerExpertise.member (0..*); CASCADE</title></path>
+<rect class="box" x="45" y="110" width="410" height="227" rx="12"/>
+<path d="M57,110 H443 Q455,110 455,122 V164 H45 V122 Q45,110 57,110" fill="#164c40"/>
+<text x="61" y="134" class="name">User</text>
+<text x="61" y="153" class="table">auth_user</text>
+<text x="57" y="188" class="field key">PK</text>
+<text x="88" y="188" class="field">id : Auto</text>
+<text x="57" y="213" class="field key"></text>
+<text x="88" y="213" class="field">password : Char</text>
+<text x="57" y="238" class="field key"></text>
+<text x="88" y="238" class="field">is_superuser : Boolean</text>
+<text x="57" y="263" class="field key">UK</text>
+<text x="88" y="263" class="field">username : Char</text>
+<text x="57" y="288" class="field key"></text>
+<text x="88" y="288" class="field">is_staff : Boolean</text>
+<text x="57" y="313" class="field key"></text>
+<text x="88" y="313" class="field">is_active : Boolean</text>
+<rect class="box" x="45" y="450" width="410" height="227" rx="12"/>
+<path d="M57,450 H443 Q455,450 455,462 V504 H45 V462 Q45,450 57,450" fill="#164c40"/>
+<text x="61" y="474" class="name">UserProfile</text>
+<text x="61" y="493" class="table">core_userprofile</text>
+<text x="57" y="528" class="field key">PK</text>
+<text x="88" y="528" class="field">id : BigAuto</text>
+<text x="57" y="553" class="field key">FK</text>
+<text x="88" y="553" class="field">auth_user → User [0..1]</text>
+<text x="57" y="578" class="field key">UK</text>
+<text x="88" y="578" class="field">phone : Char</text>
+<text x="57" y="603" class="field key"></text>
+<text x="88" y="603" class="field">email : Char</text>
+<text x="57" y="628" class="field key"></text>
+<text x="88" y="628" class="field">neighbourhood : Char</text>
+<text x="57" y="653" class="field key"></text>
+<text x="88" y="653" class="field">created_at : DateTime</text>
+<rect class="box" x="45" y="800" width="410" height="252" rx="12"/>
+<path d="M57,800 H443 Q455,800 455,812 V854 H45 V812 Q45,800 57,800" fill="#164c40"/>
+<text x="61" y="824" class="name">TeamMember</text>
+<text x="61" y="843" class="table">core_teammember</text>
+<text x="57" y="878" class="field key">PK</text>
+<text x="88" y="878" class="field">id : BigAuto</text>
+<text x="57" y="903" class="field key">FK</text>
+<text x="88" y="903" class="field">user → User [1]</text>
+<text x="57" y="928" class="field key"></text>
+<text x="88" y="928" class="field">role : Char</text>
+<text x="57" y="953" class="field key"></text>
+<text x="88" y="953" class="field">team : Char</text>
+<text x="57" y="978" class="field key">FK</text>
+<text x="88" y="978" class="field">team_record → Team [0..1]</text>
+<text x="57" y="1003" class="field key">FK</text>
+<text x="88" y="1003" class="field">department → ServiceDepartment [0..1]</text>
+<text x="57" y="1028" class="field key"></text>
+<text x="88" y="1028" class="field">must_change_password : Boolean</text>
+<rect class="box" x="540" y="255" width="410" height="477" rx="12"/>
+<path d="M552,255 H938 Q950,255 950,267 V309 H540 V267 Q540,255 552,255" fill="#164c40"/>
+<text x="556" y="279" class="name">Report</text>
+<text x="556" y="298" class="table">core_report</text>
+<text x="552" y="333" class="field key">PK</text>
+<text x="583" y="333" class="field">id : BigAuto</text>
+<text x="552" y="358" class="field key"></text>
+<text x="583" y="358" class="field">issue_type : Char</text>
+<text x="552" y="383" class="field key"></text>
+<text x="583" y="383" class="field">latitude : Float</text>
+<text x="552" y="408" class="field key"></text>
+<text x="583" y="408" class="field">longitude : Float</text>
+<text x="552" y="433" class="field key"></text>
+<text x="583" y="433" class="field">priority : Char</text>
+<text x="552" y="458" class="field key">FK</text>
+<text x="583" y="458" class="field">priority_assessed_by → User [0..1]</text>
+<text x="552" y="483" class="field key"></text>
+<text x="583" y="483" class="field">priority_assessed_at : DateTime</text>
+<text x="552" y="508" class="field key"></text>
+<text x="583" y="508" class="field">status : Char</text>
+<text x="552" y="533" class="field key">UK</text>
+<text x="583" y="533" class="field">reference_number : Char</text>
+<text x="552" y="558" class="field key">FK</text>
+<text x="583" y="558" class="field">user → UserProfile [0..1]</text>
+<text x="552" y="583" class="field key">FK</text>
+<text x="583" y="583" class="field">assigned_to → User [0..1]</text>
+<text x="552" y="608" class="field key">FK</text>
+<text x="583" y="608" class="field">department → ServiceDepartment [0..1]</text>
+<text x="552" y="633" class="field key"></text>
+<text x="583" y="633" class="field">resolution_version : PositiveInteger</text>
+<text x="552" y="658" class="field key"></text>
+<text x="583" y="658" class="field">resolved_at : DateTime</text>
+<text x="552" y="683" class="field key">FK</text>
+<text x="583" y="683" class="field">asset → RegisteredAsset [0..1]</text>
+<text x="552" y="708" class="field key"></text>
+<text x="583" y="708" class="field">asset_label : Char</text>
+<rect class="box" x="1080" y="100" width="410" height="152" rx="12"/>
+<path d="M1092,100 H1478 Q1490,100 1490,112 V154 H1080 V112 Q1080,100 1092,100" fill="#164c40"/>
+<text x="1096" y="124" class="name">ReportPhoto</text>
+<text x="1096" y="143" class="table">core_reportphoto</text>
+<text x="1092" y="178" class="field key">PK</text>
+<text x="1123" y="178" class="field">id : BigAuto</text>
+<text x="1092" y="203" class="field key">FK</text>
+<text x="1123" y="203" class="field">report → Report [1]</text>
+<text x="1092" y="228" class="field key"></text>
+<text x="1123" y="228" class="field">image : File</text>
+<rect class="box" x="1080" y="310" width="410" height="327" rx="12"/>
+<path d="M1092,310 H1478 Q1490,310 1490,322 V364 H1080 V322 Q1080,310 1092,310" fill="#164c40"/>
+<text x="1096" y="334" class="name">ReportUpdate</text>
+<text x="1096" y="353" class="table">core_reportupdate</text>
+<text x="1092" y="388" class="field key">PK</text>
+<text x="1123" y="388" class="field">id : BigAuto</text>
+<text x="1092" y="413" class="field key">FK</text>
+<text x="1123" y="413" class="field">report → Report [1]</text>
+<text x="1092" y="438" class="field key"></text>
+<text x="1123" y="438" class="field">status : Char</text>
+<text x="1092" y="463" class="field key"></text>
+<text x="1123" y="463" class="field">note : Text</text>
+<text x="1092" y="488" class="field key"></text>
+<text x="1123" y="488" class="field">kind : Char</text>
+<text x="1092" y="513" class="field key"></text>
+<text x="1123" y="513" class="field">priority : Char</text>
+<text x="1092" y="538" class="field key"></text>
+<text x="1123" y="538" class="field">photo : File</text>
+<text x="1092" y="563" class="field key"></text>
+<text x="1123" y="563" class="field">resolution_version : PositiveInteger</text>
+<text x="1092" y="588" class="field key">FK</text>
+<text x="1123" y="588" class="field">actor → User [0..1]</text>
+<text x="1092" y="613" class="field key"></text>
+<text x="1123" y="613" class="field">created_at : DateTime</text>
+<rect class="box" x="1080" y="690" width="410" height="252" rx="12"/>
+<path d="M1092,690 H1478 Q1490,690 1490,702 V744 H1080 V702 Q1080,690 1092,690" fill="#164c40"/>
+<text x="1096" y="714" class="name">ResolutionFeedback</text>
+<text x="1096" y="733" class="table">core_resolutionfeedback</text>
+<text x="1092" y="768" class="field key">PK</text>
+<text x="1123" y="768" class="field">id : BigAuto</text>
+<text x="1092" y="793" class="field key">FK</text>
+<text x="1123" y="793" class="field">report → Report [1]</text>
+<text x="1092" y="818" class="field key">FK</text>
+<text x="1123" y="818" class="field">user → UserProfile [1]</text>
+<text x="1092" y="843" class="field key"></text>
+<text x="1123" y="843" class="field">is_resolved : Boolean</text>
+<text x="1092" y="868" class="field key"></text>
+<text x="1123" y="868" class="field">resolution_version : PositiveInteger</text>
+<text x="1092" y="893" class="field key"></text>
+<text x="1123" y="893" class="field">updated_at : DateTime</text>
+<text x="1092" y="918" class="field key"></text>
+<text x="1123" y="918" class="field">created_at : DateTime</text>
+<rect class="box" x="1080" y="1010" width="410" height="177" rx="12"/>
+<path d="M1092,1010 H1478 Q1490,1010 1490,1022 V1064 H1080 V1022 Q1080,1010 1092,1010" fill="#164c40"/>
+<text x="1096" y="1034" class="name">Vote</text>
+<text x="1096" y="1053" class="table">core_vote</text>
+<text x="1092" y="1088" class="field key">PK</text>
+<text x="1123" y="1088" class="field">id : BigAuto</text>
+<text x="1092" y="1113" class="field key">FK</text>
+<text x="1123" y="1113" class="field">report → Report [1]</text>
+<text x="1092" y="1138" class="field key">FK</text>
+<text x="1123" y="1138" class="field">user → UserProfile [1]</text>
+<text x="1092" y="1163" class="field key"></text>
+<text x="1123" y="1163" class="field">created_at : DateTime</text>
+<rect class="box" x="1080" y="1230" width="410" height="252" rx="12"/>
+<path d="M1092,1230 H1478 Q1490,1230 1490,1242 V1284 H1080 V1242 Q1080,1230 1092,1230" fill="#164c40"/>
+<text x="1096" y="1254" class="name">CommunityVerification</text>
+<text x="1096" y="1273" class="table">core_communityverification</text>
+<text x="1092" y="1308" class="field key">PK</text>
+<text x="1123" y="1308" class="field">id : BigAuto</text>
+<text x="1092" y="1333" class="field key">FK</text>
+<text x="1123" y="1333" class="field">report → Report [1]</text>
+<text x="1092" y="1358" class="field key">FK</text>
+<text x="1123" y="1358" class="field">user → UserProfile [1]</text>
+<text x="1092" y="1383" class="field key"></text>
+<text x="1123" y="1383" class="field">resolution_version : PositiveInteger</text>
+<text x="1092" y="1408" class="field key"></text>
+<text x="1123" y="1408" class="field">is_active : Boolean</text>
+<text x="1092" y="1433" class="field key"></text>
+<text x="1123" y="1433" class="field">observed_at : DateTime</text>
+<text x="1092" y="1458" class="field key"></text>
+<text x="1123" y="1458" class="field">created_at : DateTime</text>
+<rect class="box" x="45" y="1080" width="410" height="452" rx="12"/>
+<path d="M57,1080 H443 Q455,1080 455,1092 V1134 H45 V1092 Q45,1080 57,1080" fill="#164c40"/>
+<text x="61" y="1104" class="name">RegisteredAsset</text>
+<text x="61" y="1123" class="table">core_registeredasset</text>
+<text x="57" y="1158" class="field key">PK</text>
+<text x="88" y="1158" class="field">id : BigAuto</text>
+<text x="57" y="1183" class="field key">UK</text>
+<text x="88" y="1183" class="field">public_id : UUID</text>
+<text x="57" y="1208" class="field key">UK</text>
+<text x="88" y="1208" class="field">code : Slug</text>
+<text x="57" y="1233" class="field key"></text>
+<text x="88" y="1233" class="field">name : Char</text>
+<text x="57" y="1258" class="field key"></text>
+<text x="88" y="1258" class="field">asset_type : Char</text>
+<text x="57" y="1283" class="field key"></text>
+<text x="88" y="1283" class="field">category : Char</text>
+<text x="57" y="1308" class="field key"></text>
+<text x="88" y="1308" class="field">address : Char</text>
+<text x="57" y="1333" class="field key"></text>
+<text x="88" y="1333" class="field">neighbourhood : Char</text>
+<text x="57" y="1358" class="field key"></text>
+<text x="88" y="1358" class="field">latitude : Float</text>
+<text x="57" y="1383" class="field key"></text>
+<text x="88" y="1383" class="field">longitude : Float</text>
+<text x="57" y="1408" class="field key"></text>
+<text x="88" y="1408" class="field">is_active : Boolean</text>
+<text x="57" y="1433" class="field key">FK</text>
+<text x="88" y="1433" class="field">created_by → User [0..1]</text>
+<text x="57" y="1458" class="field key">FK</text>
+<text x="88" y="1458" class="field">updated_by → User [0..1]</text>
+<text x="57" y="1483" class="field key"></text>
+<text x="88" y="1483" class="field">created_at : DateTime</text>
+<text x="57" y="1508" class="field key"></text>
+<text x="88" y="1508" class="field">updated_at : DateTime</text>
+<rect class="box" x="540" y="900" width="410" height="177" rx="12"/>
+<path d="M552,900 H938 Q950,900 950,912 V954 H540 V912 Q540,900 552,900" fill="#164c40"/>
+<text x="556" y="924" class="name">ReportEditReceipt</text>
+<text x="556" y="943" class="table">core_reporteditreceipt</text>
+<text x="552" y="978" class="field key">PK</text>
+<text x="583" y="978" class="field">id : UUID</text>
+<text x="552" y="1003" class="field key">FK</text>
+<text x="583" y="1003" class="field">report → Report [1]</text>
+<text x="552" y="1028" class="field key">FK</text>
+<text x="583" y="1028" class="field">user → User [1]</text>
+<text x="552" y="1053" class="field key"></text>
+<text x="583" y="1053" class="field">created_at : DateTime</text>
+<rect class="box" x="540" y="1642" width="410" height="227" rx="12"/>
+<path d="M552,1642 H938 Q950,1642 950,1654 V1696 H540 V1654 Q540,1642 552,1642" fill="#164c40"/>
+<text x="556" y="1666" class="name">DepartmentAssignmentAudit</text>
+<text x="556" y="1685" class="table">core_departmentassignmentaudit</text>
+<text x="552" y="1720" class="field key">PK</text>
+<text x="583" y="1720" class="field">id : BigAuto</text>
+<text x="552" y="1745" class="field key">FK</text>
+<text x="583" y="1745" class="field">report → Report [1]</text>
+<text x="552" y="1770" class="field key">FK</text>
+<text x="583" y="1770" class="field">actor → User [0..1]</text>
+<text x="552" y="1795" class="field key">FK</text>
+<text x="583" y="1795" class="field">previous_department → ServiceDepartment [0..1]</text>
+<text x="552" y="1820" class="field key">FK</text>
+<text x="583" y="1820" class="field">department → ServiceDepartment [0..1]</text>
+<text x="552" y="1845" class="field key"></text>
+<text x="583" y="1845" class="field">created_at : DateTime</text>
+<rect class="box" x="540" y="1967" width="410" height="152" rx="12"/>
+<path d="M552,1967 H938 Q950,1967 950,1979 V2021 H540 V1979 Q540,1967 552,1967" fill="#164c40"/>
+<text x="556" y="1991" class="name">DepartmentCategory</text>
+<text x="556" y="2010" class="table">core_departmentcategory</text>
+<text x="552" y="2045" class="field key">PK</text>
+<text x="583" y="2045" class="field">id : BigAuto</text>
+<text x="552" y="2070" class="field key">FK</text>
+<text x="583" y="2070" class="field">department → ServiceDepartment [1]</text>
+<text x="552" y="2095" class="field key"></text>
+<text x="583" y="2095" class="field">category : Char</text>
+<rect class="box" x="540" y="2217" width="410" height="152" rx="12"/>
+<path d="M552,2217 H938 Q950,2217 950,2229 V2271 H540 V2229 Q540,2217 552,2217" fill="#164c40"/>
+<text x="556" y="2241" class="name">ExtensionWardIntersection</text>
+<text x="556" y="2260" class="table">core_extensionwardintersection</text>
+<text x="552" y="2295" class="field key">PK</text>
+<text x="583" y="2295" class="field">id : BigAuto</text>
+<text x="552" y="2320" class="field key">FK</text>
+<text x="583" y="2320" class="field">extension → GeographicArea [1]</text>
+<text x="552" y="2345" class="field key">FK</text>
+<text x="583" y="2345" class="field">ward → GeographicArea [1]</text>
+<rect class="box" x="540" y="2467" width="410" height="327" rx="12"/>
+<path d="M552,2467 H938 Q950,2467 950,2479 V2521 H540 V2479 Q540,2467 552,2467" fill="#164c40"/>
+<text x="556" y="2491" class="name">ExternalHandoff</text>
+<text x="556" y="2510" class="table">core_externalhandoff</text>
+<text x="552" y="2545" class="field key">PK</text>
+<text x="583" y="2545" class="field">id : BigAuto</text>
+<text x="552" y="2570" class="field key">FK</text>
+<text x="583" y="2570" class="field">report → Report [1]</text>
+<text x="552" y="2595" class="field key"></text>
+<text x="583" y="2595" class="field">organization_label : Char</text>
+<text x="552" y="2620" class="field key"></text>
+<text x="583" y="2620" class="field">external_reference : Char</text>
+<text x="552" y="2645" class="field key"></text>
+<text x="583" y="2645" class="field">status : Char</text>
+<text x="552" y="2670" class="field key"></text>
+<text x="583" y="2670" class="field">note : Char</text>
+<text x="552" y="2695" class="field key">FK</text>
+<text x="583" y="2695" class="field">created_by → User [0..1]</text>
+<text x="552" y="2720" class="field key">FK</text>
+<text x="583" y="2720" class="field">updated_by → User [0..1]</text>
+<text x="552" y="2745" class="field key"></text>
+<text x="583" y="2745" class="field">created_at : DateTime</text>
+<text x="552" y="2770" class="field key"></text>
+<text x="583" y="2770" class="field">updated_at : DateTime</text>
+<rect class="box" x="540" y="2892" width="410" height="327" rx="12"/>
+<path d="M552,2892 H938 Q950,2892 950,2904 V2946 H540 V2904 Q540,2892 552,2892" fill="#164c40"/>
+<text x="556" y="2916" class="name">GeographicArea</text>
+<text x="556" y="2935" class="table">core_geographicarea</text>
+<text x="552" y="2970" class="field key">PK</text>
+<text x="583" y="2970" class="field">id : BigAuto</text>
+<text x="552" y="2995" class="field key"></text>
+<text x="583" y="2995" class="field">name : Char</text>
+<text x="552" y="3020" class="field key"></text>
+<text x="583" y="3020" class="field">area_type : Char</text>
+<text x="552" y="3045" class="field key">FK</text>
+<text x="583" y="3045" class="field">parent → GeographicArea [0..1]</text>
+<text x="552" y="3070" class="field key"></text>
+<text x="583" y="3070" class="field">boundary_geojson : JSON</text>
+<text x="552" y="3095" class="field key"></text>
+<text x="583" y="3095" class="field">boundary_source : Char</text>
+<text x="552" y="3120" class="field key"></text>
+<text x="583" y="3120" class="field">boundary_verified : Boolean</text>
+<text x="552" y="3145" class="field key"></text>
+<text x="583" y="3145" class="field">is_demonstration : Boolean</text>
+<text x="552" y="3170" class="field key"></text>
+<text x="583" y="3170" class="field">is_active : Boolean</text>
+<text x="552" y="3195" class="field key"></text>
+<text x="583" y="3195" class="field">created_at : DateTime</text>
+<rect class="box" x="540" y="3317" width="410" height="252" rx="12"/>
+<path d="M552,3317 H938 Q950,3317 950,3329 V3371 H540 V3329 Q540,3317 552,3317" fill="#164c40"/>
+<text x="556" y="3341" class="name">InternalFollowUpRule</text>
+<text x="556" y="3360" class="table">core_internalfollowuprule</text>
+<text x="552" y="3395" class="field key">PK</text>
+<text x="583" y="3395" class="field">id : BigAuto</text>
+<text x="552" y="3420" class="field key"></text>
+<text x="583" y="3420" class="field">category : Char</text>
+<text x="552" y="3445" class="field key"></text>
+<text x="583" y="3445" class="field">priority : Char</text>
+<text x="552" y="3470" class="field key"></text>
+<text x="583" y="3470" class="field">follow_up_days : PositiveSmallInteger</text>
+<text x="552" y="3495" class="field key"></text>
+<text x="583" y="3495" class="field">is_active : Boolean</text>
+<text x="552" y="3520" class="field key"></text>
+<text x="583" y="3520" class="field">is_demonstration : Boolean</text>
+<text x="552" y="3545" class="field key"></text>
+<text x="583" y="3545" class="field">created_at : DateTime</text>
+<rect class="box" x="540" y="3667" width="410" height="227" rx="12"/>
+<path d="M552,3667 H938 Q950,3667 950,3679 V3721 H540 V3679 Q540,3667 552,3667" fill="#164c40"/>
+<text x="556" y="3691" class="name">PlatformAdministrator</text>
+<text x="556" y="3710" class="table">core_platformadministrator</text>
+<text x="552" y="3745" class="field key">PK</text>
+<text x="583" y="3745" class="field">id : BigAuto</text>
+<text x="552" y="3770" class="field key">FK</text>
+<text x="583" y="3770" class="field">user → User [1]</text>
+<text x="552" y="3795" class="field key"></text>
+<text x="583" y="3795" class="field">is_active : Boolean</text>
+<text x="552" y="3820" class="field key">FK</text>
+<text x="583" y="3820" class="field">granted_by → User [0..1]</text>
+<text x="552" y="3845" class="field key"></text>
+<text x="583" y="3845" class="field">granted_at : DateTime</text>
+<text x="552" y="3870" class="field key"></text>
+<text x="583" y="3870" class="field">updated_at : DateTime</text>
+<rect class="box" x="540" y="3992" width="410" height="202" rx="12"/>
+<path d="M552,3992 H938 Q950,3992 950,4004 V4046 H540 V4004 Q540,3992 552,3992" fill="#164c40"/>
+<text x="556" y="4016" class="name">PlatformAdministratorAudit</text>
+<text x="556" y="4035" class="table">core_platformadministratoraudit</text>
+<text x="552" y="4070" class="field key">PK</text>
+<text x="583" y="4070" class="field">id : BigAuto</text>
+<text x="552" y="4095" class="field key">FK</text>
+<text x="583" y="4095" class="field">actor → User [0..1]</text>
+<text x="552" y="4120" class="field key">FK</text>
+<text x="583" y="4120" class="field">subject → User [0..1]</text>
+<text x="552" y="4145" class="field key"></text>
+<text x="583" y="4145" class="field">action : Char</text>
+<text x="552" y="4170" class="field key"></text>
+<text x="583" y="4170" class="field">created_at : DateTime</text>
+<rect class="box" x="540" y="4292" width="410" height="227" rx="12"/>
+<path d="M552,4292 H938 Q950,4292 950,4304 V4346 H540 V4304 Q540,4292 552,4292" fill="#164c40"/>
+<text x="556" y="4316" class="name">ReportAreaClassification</text>
+<text x="556" y="4335" class="table">core_reportareaclassification</text>
+<text x="552" y="4370" class="field key">PK</text>
+<text x="583" y="4370" class="field">id : BigAuto</text>
+<text x="552" y="4395" class="field key">FK</text>
+<text x="583" y="4395" class="field">report → Report [1]</text>
+<text x="552" y="4420" class="field key">FK</text>
+<text x="583" y="4420" class="field">area → GeographicArea [1]</text>
+<text x="552" y="4445" class="field key"></text>
+<text x="583" y="4445" class="field">method : Char</text>
+<text x="552" y="4470" class="field key">FK</text>
+<text x="583" y="4470" class="field">classified_by → User [0..1]</text>
+<text x="552" y="4495" class="field key"></text>
+<text x="583" y="4495" class="field">classified_at : DateTime</text>
+<rect class="box" x="540" y="4617" width="410" height="277" rx="12"/>
+<path d="M552,4617 H938 Q950,4617 950,4629 V4671 H540 V4629 Q540,4617 552,4617" fill="#164c40"/>
+<text x="556" y="4641" class="name">ServiceDepartment</text>
+<text x="556" y="4660" class="table">core_servicedepartment</text>
+<text x="552" y="4695" class="field key">PK</text>
+<text x="583" y="4695" class="field">id : BigAuto</text>
+<text x="552" y="4720" class="field key">UK</text>
+<text x="583" y="4720" class="field">code : Slug</text>
+<text x="552" y="4745" class="field key"></text>
+<text x="583" y="4745" class="field">name : Char</text>
+<text x="552" y="4770" class="field key"></text>
+<text x="583" y="4770" class="field">description : Char</text>
+<text x="552" y="4795" class="field key"></text>
+<text x="583" y="4795" class="field">is_active : Boolean</text>
+<text x="552" y="4820" class="field key"></text>
+<text x="583" y="4820" class="field">is_demonstration : Boolean</text>
+<text x="552" y="4845" class="field key"></text>
+<text x="583" y="4845" class="field">created_at : DateTime</text>
+<text x="552" y="4870" class="field key"></text>
+<text x="583" y="4870" class="field">updated_at : DateTime</text>
+<rect class="box" x="540" y="4992" width="410" height="302" rx="12"/>
+<path d="M552,4992 H938 Q950,4992 950,5004 V5046 H540 V5004 Q540,4992 552,4992" fill="#164c40"/>
+<text x="556" y="5016" class="name">Team</text>
+<text x="556" y="5035" class="table">core_team</text>
+<text x="552" y="5070" class="field key">PK</text>
+<text x="583" y="5070" class="field">id : BigAuto</text>
+<text x="552" y="5095" class="field key">UK</text>
+<text x="583" y="5095" class="field">code : Char</text>
+<text x="552" y="5120" class="field key"></text>
+<text x="583" y="5120" class="field">name : Char</text>
+<text x="552" y="5145" class="field key"></text>
+<text x="583" y="5145" class="field">description : Char</text>
+<text x="552" y="5170" class="field key">FK</text>
+<text x="583" y="5170" class="field">department → ServiceDepartment [0..1]</text>
+<text x="552" y="5195" class="field key"></text>
+<text x="583" y="5195" class="field">is_active : Boolean</text>
+<text x="552" y="5220" class="field key"></text>
+<text x="583" y="5220" class="field">is_demonstration : Boolean</text>
+<text x="552" y="5245" class="field key"></text>
+<text x="583" y="5245" class="field">created_at : DateTime</text>
+<text x="552" y="5270" class="field key"></text>
+<text x="583" y="5270" class="field">updated_at : DateTime</text>
+<rect class="box" x="540" y="5392" width="410" height="152" rx="12"/>
+<path d="M552,5392 H938 Q950,5392 950,5404 V5446 H540 V5404 Q540,5392 552,5392" fill="#164c40"/>
+<text x="556" y="5416" class="name">TeamCategory</text>
+<text x="556" y="5435" class="table">core_teamcategory</text>
+<text x="552" y="5470" class="field key">PK</text>
+<text x="583" y="5470" class="field">id : BigAuto</text>
+<text x="552" y="5495" class="field key">FK</text>
+<text x="583" y="5495" class="field">team → Team [1]</text>
+<text x="552" y="5520" class="field key"></text>
+<text x="583" y="5520" class="field">category : Char</text>
+<rect class="box" x="540" y="5642" width="410" height="152" rx="12"/>
+<path d="M552,5642 H938 Q950,5642 950,5654 V5696 H540 V5654 Q540,5642 552,5642" fill="#164c40"/>
+<text x="556" y="5666" class="name">WorkerExpertise</text>
+<text x="556" y="5685" class="table">core_workerexpertise</text>
+<text x="552" y="5720" class="field key">PK</text>
+<text x="583" y="5720" class="field">id : BigAuto</text>
+<text x="552" y="5745" class="field key">FK</text>
+<text x="583" y="5745" class="field">member → TeamMember [1]</text>
+<text x="552" y="5770" class="field key"></text>
+<text x="583" y="5770" class="field">category : Char</text>
+<text x="45" y="5829" class="sub">PK primary key · FK foreign key · UK unique key · [1] required parent · [0..1] optional parent</text>
+<text x="45" y="5852" class="sub">A parent can have 0..* child rows; OneToOne links (UserProfile / TeamMember) allow 0..1. Hover a line for its relationship.</text>
+<text x="45" y="5875" class="sub">Full columns, constraints, deletion rules and Mermaid diagrams: docs/ERD.md. Refresh: python manage.py export_erd</text>
+</svg>

@@ -1,0 +1,14 @@
+<section class="community-verification{% if community_needs_review %} needs-review{% endif %}" id="community-verification" aria-labelledby="verification-heading">
+  <div class="verification-title"><span class="round-icon mint">{% include 'core/_icon.html' with name='community' %}</span><div><span class="eyebrow">A second pair of eyes</span><h2 id="verification-heading">Community verification</h2></div></div>
+  <p>Have you recently seen this issue? Let the team know it is still here. This is separate from supporting a report.</p>
+  <div class="verification-summary"><strong>{{ community_count }}</strong><span>neighbour{{ community_count|pluralize }} observed this issue in the last {{ community_window_days }} days, for this repair attempt.</span></div>
+  {% if community_last_seen %}<p class="field-help">Latest observation: <time datetime="{{ community_last_seen|date:'c' }}">{{ community_last_seen|date:'d M Y, H:i' }}</time>.</p>{% endif %}
+  {% if community_needs_review %}<p class="verification-alert">Neighbours still see this issue after it was marked repaired. Flagged for administrator review; the reporter’s repair feedback is kept separately.</p>{% endif %}
+  {% if can_community_verify %}
+    <form method="post" action="{% url 'residents:verify_issue' report.reference_number %}" class="verification-actions">{% csrf_token %}<input type="hidden" name="resolution_version" value="{{ report.resolution_version }}"><button class="button button-secondary" name="confirmed" value="yes" type="submit">{% include 'core/_icon.html' with name='pin' %}{% if community_verification %}I still see it · refresh observation{% else %}I have seen this issue too{% endif %}</button>{% if community_verification %}<button class="text-button" name="confirmed" value="no" type="submit">Withdraw my observation</button>{% endif %}</form>
+    {% if community_verification %}<p class="field-help" role="status">Your observation is included. It expires after {{ community_window_days }} days or when a new repair is recorded.</p>{% endif %}
+  {% elif not request.user.is_authenticated %}<a class="button button-secondary" href="{% url 'accounts:login' %}?next={{ request.get_full_path|urlencode }}">Sign in to add an observation</a>
+  {% elif account_role == 'resident' %}<p class="field-help">You are the reporter. Neighbours can add observations here; your repair confirmation remains available when this report is marked resolved.</p>
+  {% else %}<p class="field-help">Residents add these observations for administrator review. The original reporter can also reopen a repair through their feedback.</p>{% endif %}
+  <p class="verification-footnote">One current observation per neighbour and repair attempt. These are signed-in residents’ observations; the app does not verify their physical location.</p>
+</section>

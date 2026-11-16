@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}{% load static i18n %}
+{% block title %}Sign in · FixIt Jozi{% endblock %}
+{% block body_class %}auth-page{% endblock %}
+{% block content %}<div class="container auth-layout">
+  <section class="auth-intro"><span class="location-pill">{% include 'core/_icon.html' with name='pin' %}FixIt Jozi</span><h1>{% translate 'Good neighbours.' %}<br>{% translate 'Better neighbourhoods.' %}</h1><p>{% translate 'One simple place to report an issue and follow what happens next.' %}</p><ul class="auth-benefits"><li>{% include 'core/_icon.html' with name='camera' %}{% translate 'Report what needs attention' %}</li><li>{% include 'core/_icon.html' with name='reports' %}{% translate 'Keep track of your reports' %}</li><li>{% include 'core/_icon.html' with name='community' %}{% translate 'Support your community' %}</li></ul><a class="text-link" href="{% url 'community' %}">{% translate 'Just browsing? Explore reports' %}{% include 'core/_icon.html' with name='arrow-right' %}</a></section>
+  <section class="panel auth-card" aria-labelledby="auth-title">
+    <span class="round-icon mint">{% include 'core/_icon.html' with name='phone' %}</span>
+    <h2 id="auth-title">{% if pending %}{% translate 'Enter your code' %}{% else %}{% translate 'Welcome to FixIt Jozi' %}{% endif %}</h2>
+    {% if login_error %}<div data-toast data-tone="error" role="alert">{{ login_error }}</div>{% endif %}
+    {% if pending %}
+    <p>{% translate 'Enter the six-digit code for' %} <strong>{{ masked_phone }}</strong>.</p>
+    {{ phone_form.non_field_errors }}{{ phone_form.phone.errors }}
+    <form method="post" class="stack-form" data-busy-form>{% csrf_token %}<input type="hidden" name="action" value="verify"><input type="hidden" name="next" value="{{ next }}">{% include 'accounts/_otp_input.html' %}{{ otp_form.non_field_errors }}<p class="field-help otp-expiry" data-code-expiry="{{ code_expires_at }}" data-expired="{% translate 'This code has expired. Resend a code to continue.' %}"><span>{% translate 'Your code expires in' %}</span> <strong data-code-time>2:00</strong></p><button class="button button-primary button-block" type="submit" data-busy-label="{% translate 'Checking code…' %}">{% translate 'Verify & sign in' %}{% include 'core/_icon.html' with name='arrow-right' %}</button></form>
+    <div class="auth-secondary"><form method="post" class="resend-code-form">{% csrf_token %}<input type="hidden" name="action" value="resend"><input type="hidden" name="next" value="{{ next }}"><p class="field-help">{% translate 'Need another code?' %}</p><button class="button button-secondary" type="submit" data-countdown="{{ cooldown_seconds|default:0 }}">{% include 'core/_icon.html' with name='refresh' %}{% translate 'Resend code' %}</button><span class="small muted" data-countdown-status aria-live="polite"></span></form><form method="post">{% csrf_token %}<input type="hidden" name="action" value="change"><input type="hidden" name="next" value="{{ next }}"><button class="text-button muted" type="submit">{% translate 'Change phone number' %}</button></form></div>
+    {% else %}
+    <p>{% translate 'Sign in with your mobile number. No password to remember.' %}</p>
+    <form method="post" class="stack-form" data-busy-form>{% csrf_token %}<input type="hidden" name="action" value="send"><input type="hidden" name="next" value="{{ next }}">{% include 'accounts/_phone_input.html' %}<p class="field-help">{% translate 'Use a South African number, for example 082 123 4567.' %}</p>{{ phone_form.non_field_errors }}<button class="button button-primary button-block" type="submit" data-busy-label="{% translate 'Requesting code…' %}">{% translate 'Continue' %}{% include 'core/_icon.html' with name='arrow-right' %}</button></form>
+    {% endif %}
+    {% if not pending %}<p class="small auth-team-login">Administrator or worker? <a class="text-link" href="{% url 'accounts:team_login' %}">Team sign in</a></p>{% endif %}
+    <p class="auth-privacy">{% include 'core/_icon.html' with name='shield' %}<span>{% translate 'Your phone number stays private.' %} <a href="{% url 'help' %}#privacy">{% translate 'Privacy information' %}</a></span></p>
+  </section>
+</div>{% endblock %}
+{% block scripts %}<script src="{% static 'accounts/js/otp.js' %}" defer></script>{% endblock %}

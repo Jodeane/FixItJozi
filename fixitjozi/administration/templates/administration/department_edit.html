@@ -1,0 +1,3 @@
+{% extends 'administration/base.html' %}
+{% block title %}Manage department · COJ Administrator{% endblock %}
+{% block content %}<main class="container page-section"><h1>Manage {{ department.name }}</h1><section class="panel"><form method="post" class="stack-form">{% csrf_token %}{{ form.non_field_errors }}{% for field in form %}{% include 'core/_field.html' with field=field %}{% endfor %}<button class="button button-primary" type="submit">Save department</button><a class="button button-secondary" href="{% url 'administration:departments' %}">Back to departments</a></form></section></main>{% endblock %}

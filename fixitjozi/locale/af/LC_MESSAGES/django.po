@@ -1,0 +1,1669 @@
+# Draft interface translations for FixIt Jozi; fluent-speaker review pending.
+msgid ""
+msgstr "Project-Id-Version: FixIt Jozi 1.0\nLanguage: af\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%(count)s of 6 digits entered"
+msgstr "%(count)s van 6 syfers ingevoer"
+
+msgid "(optional)"
+msgstr "(opsioneel)"
+
+msgid "A better Midrand."
+msgstr "'n Beter Midrand."
+
+msgid "A clearer picture of the issues recorded in your community."
+msgstr "'n Duideliker beeld van die probleme wat in jou gemeenskap aangemeld is."
+
+msgid "A clearer way to care"
+msgstr "'n Duideliker manier om om te gee"
+
+msgid "A community member checking a report update"
+msgstr "'n Gemeenskapslid wat 'n verslagbywerking nagaan"
+
+msgid "A documented JSON API for the same reports you see on this website."
+msgstr "'n Gedokumenteerde JSON-API vir dieselfde verslae wat jy op hierdie webwerf sien."
+
+msgid "A draft has not been submitted. Reconnect to the internet before sending your report."
+msgstr "'n Konsep is nog nie ingedien nie. Koppel weer aan die internet voordat jy jou verslag stuur."
+
+msgid "A few good questions."
+msgstr "'n Paar goeie vrae."
+
+msgid "A few helpful details."
+msgstr "'n Paar nuttige besonderhede."
+
+msgid "A few simple steps. A clearer picture."
+msgstr "'n Paar eenvoudige stappe. 'n Duideliker beeld."
+
+msgid "A few things worth knowing about FixIt Jozi."
+msgstr "'n Paar dinge wat jy oor FixIt Jozi behoort te weet."
+
+msgid "A little better, together."
+msgstr "Saam maak ons dit 'n bietjie beter."
+
+msgid "A little care for the place we call home."
+msgstr "'n Bietjie sorg vir die plek wat ons tuis noem."
+
+msgid "A little closer to your community."
+msgstr "'n Bietjie nader aan jou gemeenskap."
+
+msgid "A little help goes a long way."
+msgstr "'n Bietjie hulp maak 'n groot verskil."
+
+msgid "A little local care. A lot of possibility."
+msgstr "'n Bietjie plaaslike sorg. Soveel moontlikhede."
+
+msgid "A phone capturing evidence of a local issue"
+msgstr "'n Foon wat bewyse van 'n plaaslike probleem vaslê"
+
+msgid "A phone, a helping hand and a brighter neighbourhood"
+msgstr "'n Foon, 'n helpende hand en 'n beter buurt"
+
+msgid "A photo helps tell the story. You can add one now or continue without it."
+msgstr "'n Foto help om die storie te vertel. Jy kan nou een byvoeg of daarsonder voortgaan."
+
+msgid "A photo helps, but it is optional. You can describe the issue or attach a voice note instead. Add an address or a location pin so the issue can be found."
+msgstr "'n Foto help, maar is opsioneel. Jy kan eerder die probleem beskryf of 'n stemnota aanheg. Voeg 'n adres of 'n liggingmerker by sodat die probleem gevind kan word."
+
+msgid "A photo is a good start."
+msgstr "'n Foto is 'n goeie begin."
+
+msgid "A pothole on your commute. A leaking pipe down the road. Turn the things you spot into reports your neighbourhood can follow."
+msgstr "'n Slaggat op jou pendelroete. 'n Lekkende pyp verder in die straat. Verander die dinge wat jy raaksien in verslae wat jou buurt kan volg."
+
+msgid "A report with its location and issue details"
+msgstr "'n Verslag met sy ligging en probleembesonderhede"
+
+msgid "A report you can return to."
+msgstr "'n Verslag waarna jy kan terugkeer."
+
+msgid "A shared picture of our neighbourhoods. Every pin is a saved report."
+msgstr "'n Gesamentlike beeld van ons buurtes. Elke merker is 'n gestoorde verslag."
+
+msgid "A shared picture of our streets"
+msgstr "'n Gesamentlike beeld van ons strate"
+
+msgid "A staff update marks work as underway."
+msgstr "'n Personeelbywerking dui aan dat werk aan die gang is."
+
+msgid "About this map"
+msgstr "Oor hierdie kaart"
+
+msgid "About this project"
+msgstr "Oor hierdie projek"
+
+msgid "Account"
+msgstr "Rekening"
+
+msgid "Add a description, photo or voice note before continuing."
+msgstr "Voeg 'n beskrywing, foto of stemnota by voordat jy voortgaan."
+
+msgid "Add a description, photo or voice note so the issue can be understood."
+msgstr "Voeg 'n beskrywing, foto of stemnota by sodat die probleem verstaan kan word."
+
+msgid "Add a more specific issue"
+msgstr "Voeg 'n meer spesifieke probleem by"
+
+msgid "Add a photo"
+msgstr "Voeg 'n foto by"
+
+msgid "Add a photo or voice note, or continue with a written description."
+msgstr "Voeg 'n foto of stemnota by, of gaan voort met 'n geskrewe beskrywing."
+
+msgid "Add a pin or choose a neighbourhood in Location to check for similar reports."
+msgstr "Voeg 'n merker by of kies 'n buurt onder Ligging om soortgelyke verslae na te gaan."
+
+msgid "Add a voice note"
+msgstr "Voeg 'n stemnota by"
+
+msgid "Add an address or place a pin at the issue. It does not have to be your current location."
+msgstr "Voeg 'n adres by of plaas 'n merker by die probleem. Dit hoef nie jou huidige ligging te wees nie."
+
+msgid "Add an after photo and explain the work. This marks the report resolved and asks the reporter to review it. A new repair record needs a fresh resident confirmation."
+msgstr "Voeg 'n foto van ná die herstel by en verduidelik die werk. Dit merk die verslag as opgelos en vra die aanmelder om dit na te gaan. 'n Nuwe herstelrekord vereis 'n nuwe bevestiging deur die inwoner."
+
+msgid "Add at least a description, a photo or a voice note."
+msgstr "Voeg minstens 'n beskrywing, foto of stemnota by."
+
+msgid "Address"
+msgstr "Adres"
+
+msgid "Address search is unavailable. Keep your typed address, use GPS or place a pin."
+msgstr "Adressoektog is nie beskikbaar nie. Behou jou getikte adres, gebruik GPS of plaas 'n merker."
+
+msgid "Address search results"
+msgstr "Adressoekresultate"
+
+msgid "Administration"
+msgstr "Administrasie"
+
+msgid "After photo"
+msgstr "Foto ná herstel"
+
+msgid "After · project staff"
+msgstr "Ná · projekpersoneel"
+
+msgid "All Midrand areas"
+msgstr "Alle Midrand-gebiede"
+
+msgid "All categories"
+msgstr "Alle kategorieë"
+
+msgid "All reports"
+msgstr "Alle verslae"
+
+msgid "All statuses"
+msgstr "Alle statusse"
+
+msgid "Already reported nearby?"
+msgstr "Reeds naby aangemeld?"
+
+msgid "An independent community project. Reports are not automatically sent to the City."
+msgstr "'n Onafhanklike gemeenskapsprojek. Verslae word nie outomaties na die Stad gestuur nie."
+
+msgid "Apply filters"
+msgstr "Pas filters toe"
+
+msgid "Apply language"
+msgstr "Pas taal toe"
+
+msgid "Around Midrand"
+msgstr "In en om Midrand"
+
+msgid "Assign to me when work starts"
+msgstr "Wys aan my toe wanneer werk begin"
+
+msgid "Assigned"
+msgstr "Toegewys"
+
+msgid "Assigned or in progress: the project team is handling it."
+msgstr "Toegewys of aan die gang: die projekspan hanteer dit."
+
+msgid "Awaiting resident confirmation"
+msgstr "Wag op inwoner se bevestiging"
+
+msgid "Awaiting resident confirmation."
+msgstr "Wag op inwoner se bevestiging."
+
+msgid "Awaiting resolution"
+msgstr "Wag op oplossing"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Back online. Your report is ready when you are."
+msgstr "Weer aanlyn. Jou verslag is gereed wanneer jy is."
+
+msgid "Back to home"
+msgstr "Terug na tuisblad"
+
+msgid "Based on saved community reports."
+msgstr "Gebaseer op gestoorde gemeenskapsverslae."
+
+msgid "Be part of the next step."
+msgstr "Wees deel van die volgende stap."
+
+msgid "Before you get started"
+msgstr "Voordat jy begin"
+
+msgid "Before you report."
+msgstr "Voordat jy aanmeld."
+
+msgid "Before · resident report"
+msgstr "Voor · inwoner se verslag"
+
+msgid "Better neighbourhoods."
+msgstr "Beter buurtes."
+
+msgid "Big on community. Small on effort."
+msgstr "Baie gemeenskapsgees. Min moeite."
+
+msgid "Build with community reports."
+msgstr "Bou met gemeenskapsverslae."
+
+msgid "Can I correct my report?"
+msgstr "Kan ek my verslag regstel?"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Change phone number"
+msgstr "Verander telefoonnommer"
+
+msgid "Changing language reloads this page. Your text draft is kept; attach files again."
+msgstr "As jy die taal verander, herlaai hierdie bladsy. Jou tekskonsep word behou; heg lêers weer aan."
+
+msgid "Check for an existing report first"
+msgstr "Kyk eers of daar reeds 'n verslag is"
+
+msgid "Check the reference, or search community reports by title or location."
+msgstr "Kontroleer die verwysing, of deursoek gemeenskapsverslae volgens titel of ligging."
+
+msgid "Check the sections above before submitting."
+msgstr "Gaan die afdelings hierbo na voordat jy indien."
+
+msgid "Check your report below. You can edit any section before sending."
+msgstr "Gaan jou verslag hieronder na. Jy kan enige afdeling wysig voordat jy dit stuur."
+
+msgid "Checking code…"
+msgstr "Kode word nagegaan…"
+
+msgid "Checking for similar open reports…"
+msgstr "Soek na soortgelyke oop verslae…"
+
+msgid "Checking your code…"
+msgstr "Jou kode word nagegaan…"
+
+msgid "Choose a JPEG, PNG or WebP photo."
+msgstr "Kies 'n JPEG-, PNG- of WebP-foto."
+
+msgid "Choose a category and add a short title and useful details."
+msgstr "Kies 'n kategorie en voeg 'n kort titel en nuttige besonderhede by."
+
+msgid "Choose a category before continuing."
+msgstr "Kies 'n kategorie voordat jy voortgaan."
+
+msgid "Choose a photo"
+msgstr "Kies 'n foto"
+
+msgid "Choose a photo smaller than 5 MB."
+msgstr "Kies 'n foto kleiner as 5 MB."
+
+msgid "Choose a photo with fewer than 25 million pixels. Resize this image and try again."
+msgstr "Kies 'n foto met minder as 25 miljoen beeldpunte. Verklein hierdie prent en probeer weer."
+
+msgid "Choose a valid sign-in action."
+msgstr "Kies 'n geldige aanmeldaksie."
+
+msgid "Choose a voice note smaller than 10 MB."
+msgstr "Kies 'n stemnota kleiner as 10 MB."
+
+msgid "Choose an address below to place the pin."
+msgstr "Kies 'n adres hieronder om die merker te plaas."
+
+msgid "Choose an audio file smaller than 10 MB."
+msgstr "Kies 'n oudiolêer kleiner as 10 MB."
+
+msgid "Choose an audio recording in WebM, Ogg, MP3, WAV or M4A format."
+msgstr "Kies 'n klankopname in WebM-, Ogg-, MP3-, WAV- of M4A-formaat."
+
+msgid "Choose another file"
+msgstr "Kies 'n ander lêer"
+
+msgid "Choose from your device or take a new photo"
+msgstr "Kies op jou toestel of neem 'n nuwe foto"
+
+msgid "Choose one file for this field."
+msgstr "Kies een lêer vir hierdie veld."
+
+msgid "Choose one of the listed Midrand neighbourhoods."
+msgstr "Kies een van die gelyste Midrand-buurtes."
+
+msgid "Choose the category that best matches what you noticed."
+msgstr "Kies die kategorie wat die beste pas by wat jy opgemerk het."
+
+msgid "Choose your language"
+msgstr "Kies jou taal"
+
+msgid "Choose your neighbourhood and make this space yours."
+msgstr "Kies jou buurt en maak hierdie ruimte jou eie."
+
+msgid "Clear filters"
+msgstr "Vee filters uit"
+
+msgid "Code delivery is unavailable. Please try again later or contact the app administrator."
+msgstr "Kode-aflewering is nie beskikbaar nie. Probeer later weer of kontak die toepassingadministrateur."
+
+msgid "Code requested. It expires in 5 minutes."
+msgstr "Kode aangevra. Dit verval oor 5 minute."
+
+msgid "Community"
+msgstr "Gemeenskap"
+
+msgid "Community overview"
+msgstr "Gemeenskapsoorsig"
+
+msgid "Community report map"
+msgstr "Kaart van gemeenskapsverslae"
+
+msgid "Community report totals"
+msgstr "Totale vir gemeenskapsverslae"
+
+msgid "Community reports"
+msgstr "Gemeenskapsverslae"
+
+msgid "Community reports will appear here as they are added."
+msgstr "Gemeenskapsverslae sal hier verskyn soos hulle bygevoeg word."
+
+msgid "Community view"
+msgstr "Gemeenskapsaansig"
+
+msgid "Compare the original evidence with the photo recorded by project staff. The reporting resident confirms whether the repair worked."
+msgstr "Vergelyk die oorspronklike bewyse met die foto wat projekpersoneel vasgelê het. Die inwoner wat die verslag ingedien het, bevestig of die herstel gewerk het."
+
+msgid "Confirm the location, choose a category and send. You get a reference as soon as your report is saved."
+msgstr "Bevestig die ligging, kies 'n kategorie en stuur. Jy kry 'n verwysing sodra jou verslag gestoor is."
+
+msgid "Continue"
+msgstr "Gaan voort"
+
+msgid "Coordinates"
+msgstr "Koördinate"
+
+msgid "Copy link"
+msgstr "Kopieer skakel"
+
+msgid "Create your first report"
+msgstr "Skep jou eerste verslag"
+
+msgid "Current status"
+msgstr "Huidige status"
+
+msgid "Describe the work completed. This explanation and photo will be public."
+msgstr "Beskryf die voltooide werk. Hierdie verduideliking en foto sal openbaar wees."
+
+msgid "Description"
+msgstr "Beskrywing"
+
+msgid "Details"
+msgstr "Besonderhede"
+
+msgid "Discard draft"
+msgstr "Verwerp konsep"
+
+msgid "Do I need a photo?"
+msgstr "Het ek 'n foto nodig?"
+
+msgid "Does it cost anything to report?"
+msgstr "Kos dit enigiets om aan te meld?"
+
+msgid "Download reference data"
+msgstr "Laai verwysingsdata af"
+
+msgid "Download voice note"
+msgstr "Laai stemnota af"
+
+msgid "Draft restored. Please reattach any photos or audio."
+msgstr "Konsep herstel. Heg enige foto's of klank weer aan."
+
+msgid "Draft storage is unavailable. Keep this page open."
+msgstr "Konsepberging is nie beskikbaar nie. Hou hierdie bladsy oop."
+
+msgid "Drop your audio file here"
+msgstr "Sleep jou oudiolêer hierheen"
+
+msgid "Drop your photo here"
+msgstr "Sleep jou foto hierheen"
+
+msgid "Edit"
+msgstr "Wysig"
+
+msgid "Edit your report"
+msgstr "Wysig jou verslag"
+
+msgid "Electricity"
+msgstr "Elektrisiteit"
+
+msgid "Electricity team"
+msgstr "Elektrisiteitspan"
+
+msgid "Enable JavaScript for the interactive map. All matching reports are listed below."
+msgstr "Aktiveer JavaScript vir die interaktiewe kaart. Alle ooreenstemmende verslae word hieronder gelys."
+
+msgid "Enable motion"
+msgstr "Aktiveer beweging"
+
+msgid "Enter a South African mobile number, for example 082 123 4567."
+msgstr "Voer 'n Suid-Afrikaanse selfoonnommer in, byvoorbeeld 082 123 4567."
+
+msgid "Enter a reference number"
+msgstr "Voer 'n verwysingsnommer in"
+
+msgid "Enter all six digits before continuing."
+msgstr "Voer al ses syfers in voordat jy voortgaan."
+
+msgid "Enter an address in Midrand, search for it on the map or use your location. Choose the category, give the issue a short title and explain what needs attention."
+msgstr "Voer 'n adres in Midrand in, soek dit op die kaart of gebruik jou ligging. Kies die kategorie, gee die probleem 'n kort titel en verduidelik wat aandag nodig het."
+
+msgid "Enter an address or add both location coordinates."
+msgstr "Voer 'n adres in of voeg albei liggingskoördinate by."
+
+msgid "Enter an address or select the location coordinates."
+msgstr "Voer 'n adres in of kies die liggingskoördinate."
+
+msgid "Enter at least 3 characters of an address or landmark."
+msgstr "Voer minstens 3 karakters van 'n adres of landmerk in."
+
+msgid "Enter both coordinates, or leave both blank."
+msgstr "Voer albei koördinate in, of laat albei leeg."
+
+msgid "Enter coordinates instead"
+msgstr "Voer eerder koördinate in"
+
+msgid "Enter the address or place a pin at the issue."
+msgstr "Voer die adres in of plaas 'n merker by die probleem."
+
+msgid "Enter the six-digit code for"
+msgstr "Voer die sessyferkode in vir"
+
+msgid "Enter the six-digit verification code."
+msgstr "Voer die sessyfer-verifikasiekode in."
+
+msgid "Enter your code"
+msgstr "Voer jou kode in"
+
+msgid "Every neighbourhood starts with one voice."
+msgstr "Elke buurt begin met een stem."
+
+msgid "Every pin has a story."
+msgstr "Elke merker het 'n storie."
+
+msgid "Every report is a starting point."
+msgstr "Elke verslag is 'n beginpunt."
+
+msgid "Everything you need to report with confidence."
+msgstr "Alles wat jy nodig het om met vertroue aan te meld."
+
+msgid "Explore Jozi Pulse"
+msgstr "Verken Jozi Pulse"
+
+msgid "Explore all reports"
+msgstr "Verken alle verslae"
+
+msgid "Explore community reports"
+msgstr "Verken gemeenskapsverslae"
+
+msgid "Explore reports across Midrand, find an issue before reporting it again, and follow the repairs residents have confirmed."
+msgstr "Verken verslae regoor Midrand, vind 'n probleem voordat jy dit weer aanmeld en volg die herstelwerk wat inwoners bevestig het."
+
+msgid "Explore the map"
+msgstr "Verken die kaart"
+
+msgid "FOLLOW"
+msgstr "VOLG"
+
+msgid "Feedback is available when a report is marked resolved. Choose yes or no."
+msgstr "Terugvoer is beskikbaar wanneer 'n verslag as opgelos gemerk is. Kies ja of nee."
+
+msgid "Files are sent when you submit the form."
+msgstr "Lêers word gestuur wanneer jy die vorm indien."
+
+msgid "Filter your reports"
+msgstr "Filtreer jou verslae"
+
+msgid "Find a report"
+msgstr "Vind 'n verslag"
+
+msgid "Find address on map"
+msgstr "Vind adres op kaart"
+
+msgid "Find by reference"
+msgstr "Vind volgens verwysing"
+
+msgid "Find report"
+msgstr "Vind verslag"
+
+msgid "Finding your location…"
+msgstr "Jou ligging word gesoek…"
+
+msgid "FixIt Jozi is an independent community project. Reports are stored here and are not automatically sent to the City of Johannesburg."
+msgstr "FixIt Jozi is 'n onafhanklike gemeenskapsprojek. Verslae word hier gestoor en word nie outomaties na die Stad Johannesburg gestuur nie."
+
+msgid "Follow its progress in My reports."
+msgstr "Volg die vordering in My verslae."
+
+msgid "Follow recorded updates in My reports. When an issue is marked fixed, tell us if the repair has worked."
+msgstr "Volg aangetekende bywerkings in My verslae. Wanneer 'n probleem as herstel gemerk word, laat weet ons of die herstel gewerk het."
+
+msgid "Following up"
+msgstr "Opvolg"
+
+msgid "For immediate danger, contact emergency services directly. This app is not an emergency service."
+msgstr "Kontak nooddienste direk indien daar onmiddellike gevaar is. Hierdie toepassing is nie 'n nooddiens nie."
+
+msgid "For local testing, the code appears in the Django terminal. SMS delivery is not connected."
+msgstr "Vir plaaslike toetsing verskyn die kode in die Django-terminaal. SMS-aflewering is nie gekoppel nie."
+
+msgid "For the place we call home"
+msgstr "Vir die plek wat ons tuis noem"
+
+msgid "Free to report. No municipal account needed."
+msgstr "Gratis om aan te meld. Geen munisipale rekening nodig nie."
+
+msgid "From a pothole in Halfway House to a leaking pipe in Vorna Valley, here is what happens when you make a report."
+msgstr "Van 'n slaggat in Halfway House tot 'n lekkende pyp in Vorna Valley: hier is wat gebeur wanneer jy 'n verslag indien."
+
+msgid "From streetlights in Noordwyk to water leaks in Rabie Ridge, choose the issue that needs a little attention."
+msgstr "Van straatligte in Noordwyk tot waterlekkasies in Rabie Ridge: kies die probleem wat 'n bietjie aandag nodig het."
+
+msgid "Gas"
+msgstr "Gas"
+
+msgid "General services team"
+msgstr "Algemene dienstespan"
+
+msgid "Give your report a short title and tell us anything the photo does not show."
+msgstr "Gee jou verslag 'n kort titel en vertel ons enigiets wat die foto nie wys nie."
+
+msgid "Give your report a title of at least 5 characters."
+msgstr "Gee jou verslag 'n titel van minstens 5 karakters."
+
+msgid "Go to home"
+msgstr "Gaan na tuisblad"
+
+msgid "Good neighbours."
+msgstr "Goeie bure."
+
+msgid "Good questions. Straight answers."
+msgstr "Goeie vrae. Reguit antwoorde."
+
+msgid "Has this issue been fixed?"
+msgstr "Is hierdie probleem herstel?"
+
+msgid "Have a reference? Look up its latest progress here."
+msgstr "Het jy 'n verwysing? Kyk hier na die jongste vordering."
+
+msgid "Help"
+msgstr "Hulp"
+
+msgid "Help & privacy"
+msgstr "Hulp en privaatheid"
+
+msgid "Here is what to expect when you report."
+msgstr "Dit is wat jy kan verwag wanneer jy aanmeld."
+
+msgid "Hide map"
+msgstr "Versteek kaart"
+
+msgid "High"
+msgstr "Hoog"
+
+msgid "Home"
+msgstr "Tuis"
+
+msgid "How do I report an issue?"
+msgstr "Hoe meld ek 'n probleem aan?"
+
+msgid "How does sign-in work?"
+msgstr "Hoe werk aanmelding?"
+
+msgid "How it works"
+msgstr "Hoe dit werk"
+
+msgid "Illustration · explore real reports in Jozi Pulse"
+msgstr "Illustrasie · verken werklike verslae in Jozi Pulse"
+
+msgid "In progress"
+msgstr "Aan die gang"
+
+msgid "Is FixIt Jozi the municipality?"
+msgstr "Is FixIt Jozi die munisipaliteit?"
+
+msgid "Issue categories"
+msgstr "Probleemkategorieë"
+
+msgid "Issue details"
+msgstr "Probleembesonderhede"
+
+msgid "Issue, street or reference"
+msgstr "Probleem, straat of verwysing"
+
+msgid "Just browsing? Explore reports"
+msgstr "Kyk jy net rond? Verken verslae"
+
+msgid "Keep faces, number plates and private information out of your photo."
+msgstr "Hou gesigte, nommerplate en privaat inligting uit jou foto."
+
+msgid "Keep the description under 5,000 characters."
+msgstr "Hou die beskrywing onder 5 000 karakters."
+
+msgid "Keep the story moving."
+msgstr "Hou die storie aan die gang."
+
+msgid "Keep track of your reports"
+msgstr "Hou jou verslae dop"
+
+msgid "Know what happens next."
+msgstr "Weet wat volgende gebeur."
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Latitude"
+msgstr "Breedtegraad"
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Breedtegraad moet tussen -90 en 90 wees."
+
+msgid "Let us know how things look. Your response helps keep the report accurate."
+msgstr "Laat weet ons hoe dinge lyk. Jou antwoord help om die verslag akkuraat te hou."
+
+msgid "Let’s get it reported"
+msgstr "Kom ons meld dit aan"
+
+msgid "Link copied"
+msgstr "Skakel gekopieer"
+
+msgid "Loaded from saved reports."
+msgstr "Uit gestoorde verslae gelaai."
+
+msgid "Local testing: your code appears in the server terminal."
+msgstr "Plaaslike toetsing: jou kode verskyn in die bedienerterminaal."
+
+msgid "Location"
+msgstr "Ligging"
+
+msgid "Location is unavailable. Enter an address or coordinates instead."
+msgstr "Ligging is nie beskikbaar nie. Voer eerder 'n adres of koördinate in."
+
+msgid "Location pin added. You can adjust it on the map."
+msgstr "Liggingmerker bygevoeg. Jy kan dit op die kaart verstel."
+
+msgid "Logged"
+msgstr "Aangeteken"
+
+msgid "Logged: your report has been saved."
+msgstr "Aangeteken: jou verslag is gestoor."
+
+msgid "Longitude"
+msgstr "Lengtegraad"
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Lengtegraad moet tussen -180 en 180 wees."
+
+msgid "Looking good. Ready to send?"
+msgstr "Dit lyk goed. Gereed om te stuur?"
+
+msgid "Low"
+msgstr "Laag"
+
+msgid "Low: routine maintenance. Medium: disrupting daily use. High: a serious hazard."
+msgstr "Laag: roetine-instandhouding. Medium: ontwrig daaglikse gebruik. Hoog: 'n ernstige gevaar."
+
+msgid "Made for our corner of Jozi."
+msgstr "Gemaak vir ons hoekie van Jozi."
+
+msgid "Map of Midrand reports"
+msgstr "Kaart van Midrand-verslae"
+
+msgid "Marked resolved"
+msgstr "As opgelos gemerk"
+
+msgid "Marked resolved by project staff. The resident reviews the outcome."
+msgstr "Deur projekpersoneel as opgelos gemerk. Die inwoner gaan die uitkoms na."
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Meet Jozi Pulse"
+msgstr "Ontmoet Jozi Pulse"
+
+msgid "Midrand neighbourhood"
+msgstr "Midrand-buurt"
+
+msgid "Midrand neighbourhoods"
+msgstr "Midrand-buurtes"
+
+msgid "Mobile number"
+msgstr "Selfoonnommer"
+
+msgid "More questions, answered"
+msgstr "Nog vrae beantwoord"
+
+msgid "More specific issue"
+msgstr "Meer spesifieke probleem"
+
+msgid "Most supported"
+msgstr "Meeste ondersteuning"
+
+msgid "My reports"
+msgstr "My verslae"
+
+msgid "My reports keeps your submissions together. Project staff review the issue, record responsibility and add dated updates. You can see the latest status without remembering your reference."
+msgstr "My verslae hou jou indienings bymekaar. Projekpersoneel hersien die probleem, teken verantwoordelikheid aan en voeg gedateerde bywerkings by. Jy kan die jongste status sien sonder om jou verwysing te onthou."
+
+msgid "Nearby reports could not load. You can continue reporting or browse Jozi Pulse."
+msgstr "Nabygeleë verslae kon nie laai nie. Jy kan voortgaan met jou verslag of deur Jozi Pulse blaai."
+
+msgid "Neighbourhood"
+msgstr "Buurt"
+
+msgid "New report"
+msgstr "Nuwe verslag"
+
+msgid "Newest first"
+msgstr "Nuutste eerste"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "No matching open reports found. You can continue with yours."
+msgstr "Geen ooreenstemmende oop verslae gevind nie. Jy kan met joune voortgaan."
+
+msgid "No matching options."
+msgstr "Geen ooreenstemmende opsies nie."
+
+msgid "No nearby matches. Keep your address or place a pin yourself."
+msgstr "Geen ooreenstemmende resultate naby nie. Behou jou adres of plaas self 'n merker."
+
+msgid "No original photo. See the report description above."
+msgstr "Geen oorspronklike foto nie. Sien die verslagbeskrywing hierbo."
+
+msgid "No reports in this area yet."
+msgstr "Nog geen verslae in hierdie gebied nie."
+
+msgid "No reports in this queue."
+msgstr "Geen verslae in hierdie tou nie."
+
+msgid "No reports in this view."
+msgstr "Geen verslae in hierdie aansig nie."
+
+msgid "No reports match your filters."
+msgstr "Geen verslae pas by jou filters nie."
+
+msgid "No reports yet."
+msgstr "Nog geen verslae nie."
+
+msgid "No reports yet. Put the first issue on the map and help build a clearer picture of Midrand."
+msgstr "Nog geen verslae nie. Sit die eerste probleem op die kaart en help bou aan 'n duideliker beeld van Midrand."
+
+msgid "No. We are an independent community reporting project focused on Midrand. Reports are saved here for residents and project staff. They are not automatically sent to the City of Johannesburg."
+msgstr "Nee. Ons is 'n onafhanklike gemeenskapsaanmeldingsprojek wat op Midrand fokus. Verslae word hier vir inwoners en projekpersoneel gestoor. Hulle word nie outomaties na die Stad Johannesburg gestuur nie."
+
+msgid "Not added"
+msgstr "Nie bygevoeg nie"
+
+msgid "Oldest first"
+msgstr "Oudste eerste"
+
+msgid "Once you send a report, you can follow its progress here."
+msgstr "Sodra jy 'n verslag stuur, kan jy die vordering hier volg."
+
+msgid "One file"
+msgstr "Een lêer"
+
+msgid "One simple place to report an issue and follow what happens next."
+msgstr "Een eenvoudige plek om 'n probleem aan te meld en te volg wat volgende gebeur."
+
+msgid "Online street tiles use OpenStreetMap. A local reference layer of principal roads and places remains available if street tiles fail. It is not a navigation map or a municipal boundary."
+msgstr "Aanlyn straatkaartteëls gebruik OpenStreetMap. 'n Plaaslike verwysingslaag van hoofpaaie en plekke bly beskikbaar as straatkaartteëls nie werk nie. Dit is nie 'n navigasiekaart of 'n munisipale grens nie."
+
+msgid "Only project staff can record repair evidence."
+msgstr "Slegs projekpersoneel kan herstelbewyse aanteken."
+
+msgid "Only the reporting resident can edit this report."
+msgstr "Slegs die inwoner wat die verslag ingedien het, kan dit wysig."
+
+msgid "Only the resident who submitted this report can confirm its resolution."
+msgstr "Slegs die inwoner wat hierdie verslag ingedien het, kan die oplossing bevestig."
+
+msgid "Only your home view changes. Your exact location is not stored as a preference."
+msgstr "Slegs jou tuisaansig verander. Jou presiese ligging word nie as 'n voorkeur gestoor nie."
+
+msgid "Open"
+msgstr "Oop"
+
+msgid "Open My reports from the navigation to see your submitted issues and their latest status. You can also look up another report by reference."
+msgstr "Maak My verslae in die navigasie oop om jou ingediende probleme en hul jongste status te sien. Jy kan ook 'n ander verslag volgens verwysing opsoek."
+
+msgid "Open New report and add the evidence you have. Use a photo, a voice note or a description. You can leave out the photo and add details later in the form."
+msgstr "Maak Nuwe verslag oop en voeg die bewyse wat jy het by. Gebruik 'n foto, stemnota of beskrywing. Jy kan die foto uitlaat en later in die vorm besonderhede byvoeg."
+
+msgid "Open map"
+msgstr "Maak kaart oop"
+
+msgid "Or open My reports to find an issue you submitted."
+msgstr "Of maak My verslae oop om 'n probleem te vind wat jy ingedien het."
+
+msgid "Original report evidence"
+msgstr "Oorspronklike verslagbewyse"
+
+msgid "Page"
+msgstr "Bladsy"
+
+msgid "Parks"
+msgstr "Parke"
+
+msgid "Parks team"
+msgstr "Parkespan"
+
+msgid "Pause motion"
+msgstr "Onderbreek beweging"
+
+msgid "Photo"
+msgstr "Foto"
+
+msgid "Photo & voice note"
+msgstr "Foto en stemnota"
+
+msgid "Photo attached"
+msgstr "Foto aangeheg"
+
+msgid "Photos: JPEG, PNG or WebP, up to 5 MB."
+msgstr "Foto's: JPEG, PNG of WebP, tot 5 MB."
+
+msgid "Pick up where you left off. No reference number to remember."
+msgstr "Gaan voort waar jy opgehou het. Geen verwysingsnommer om te onthou nie."
+
+msgid "Please check the highlighted fields."
+msgstr "Gaan asseblief die gemerkte velde na."
+
+msgid "Please select any attachments again."
+msgstr "Kies asseblief enige aanhegsels weer."
+
+msgid "Please wait 60 seconds before requesting another code."
+msgstr "Wag asseblief 60 sekondes voordat jy 'n ander kode aanvra."
+
+msgid "Post a status update"
+msgstr "Plaas 'n statusbywerking"
+
+msgid "Prefer to leave a voice note?"
+msgstr "Verkies jy om 'n stemnota te los?"
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Privacy information"
+msgstr "Privaatheidsinligting"
+
+msgid "Progress you can understand."
+msgstr "Vordering wat jy kan verstaan."
+
+msgid "Project staff marked this resolved. No repair photo has been recorded for this attempt."
+msgstr "Projekpersoneel het dit as opgelos gemerk. Geen herstelfoto is vir hierdie poging aangeteken nie."
+
+msgid "Project staff recorded repair evidence. The original reporter can confirm or reopen the issue."
+msgstr "Projekpersoneel het herstelbewyse aangeteken. Die oorspronklike aanmelder kan die probleem bevestig of heropen."
+
+msgid "Project team"
+msgstr "Projekspan"
+
+msgid "Proof of Repair"
+msgstr "Bewys van herstel"
+
+msgid "Provide both latitude and longitude, or leave both blank."
+msgstr "Verskaf beide breedtegraad en lengtegraad, of laat albei leeg."
+
+msgid "Public update note"
+msgstr "Openbare bywerkingsnota"
+
+msgid "Put it on the map."
+msgstr "Sit dit op die kaart."
+
+msgid "REPORT"
+msgstr "MELD AAN"
+
+msgid "Ready to send"
+msgstr "Gereed om te stuur"
+
+msgid "Record a voice note"
+msgstr "Neem 'n stemnota op"
+
+msgid "Record the completed repair"
+msgstr "Teken die voltooide herstel aan"
+
+msgid "Recorded repair evidence"
+msgstr "Aangetekende herstelbewyse"
+
+msgid "Recorded repair evidence."
+msgstr "Aangetekende herstelbewyse."
+
+msgid "Recording is unavailable. Upload audio or type a description."
+msgstr "Opname is nie beskikbaar nie. Laai klank op of tik 'n beskrywing."
+
+msgid "Recording… Tap Stop when you are done."
+msgstr "Neem op… Tik Stop wanneer jy klaar is."
+
+msgid "Reduced motion enabled"
+msgstr "Verminderde beweging geaktiveer"
+
+msgid "Reference number"
+msgstr "Verwysingsnommer"
+
+msgid "Refresh reports"
+msgstr "Verfris verslae"
+
+msgid "Remove selected file"
+msgstr "Verwyder gekose lêer"
+
+msgid "Reopened for further work"
+msgstr "Heropen vir verdere werk"
+
+msgid "Repair evidence"
+msgstr "Herstelbewyse"
+
+msgid "Repair evidence recorded"
+msgstr "Herstelbewyse aangeteken"
+
+msgid "Repair evidence saved. The reporting resident can now review and confirm it."
+msgstr "Herstelbewyse gestoor. Die inwoner wat die verslag ingedien het, kan dit nou nagaan en bevestig."
+
+msgid "Repair evidence was not saved. Check the highlighted fields below and select the photo again."
+msgstr "Herstelbewyse is nie gestoor nie. Gaan die gemerkte velde hieronder na en kies die foto weer."
+
+msgid "Repair photo recorded by project staff"
+msgstr "Herstelfoto deur projekpersoneel aangeteken"
+
+msgid "Report"
+msgstr "Verslag"
+
+msgid "Report an issue"
+msgstr "Meld 'n probleem aan"
+
+msgid "Report another issue"
+msgstr "Meld nog 'n probleem aan"
+
+msgid "Report progress"
+msgstr "Verslagvordering"
+
+msgid "Report queue"
+msgstr "Verslagtou"
+
+msgid "Report received"
+msgstr "Verslag ontvang"
+
+msgid "Report steps"
+msgstr "Verslagstappe"
+
+msgid "Report what needs attention"
+msgstr "Meld aan wat aandag nodig het"
+
+msgid "Reporting"
+msgstr "Aanmelding"
+
+msgid "Reports are saved in FixIt Jozi and are not automatically sent to the City."
+msgstr "Verslae word in FixIt Jozi gestoor en word nie outomaties na die Stad gestuur nie."
+
+msgid "Reports behind the pins"
+msgstr "Verslae agter die merkers"
+
+msgid "Reports by category"
+msgstr "Verslae volgens kategorie"
+
+msgid "Reports submitted"
+msgstr "Verslae ingedien"
+
+msgid "Request a new code in this browser first."
+msgstr "Vra eers 'n nuwe kode in hierdie blaaier aan."
+
+msgid "Request another code"
+msgstr "Vra 'n ander kode aan"
+
+msgid "Requesting code…"
+msgstr "Kode word aangevra…"
+
+msgid "Required unless you add a location pin or coordinates."
+msgstr "Vereis tensy jy 'n liggingmerker of koördinate byvoeg."
+
+msgid "Resident confirmed"
+msgstr "Deur inwoner bevestig"
+
+msgid "Resident confirmed this repair."
+msgstr "Inwoner het hierdie herstel bevestig."
+
+msgid "Resident feedback"
+msgstr "Inwonerterugvoer"
+
+msgid "Resolved"
+msgstr "Opgelos"
+
+msgid "Resolved: the reporter can confirm the fix or reopen the issue."
+msgstr "Opgelos: die aanmelder kan die herstel bevestig of die probleem heropen."
+
+msgid "Responsible project team"
+msgstr "Verantwoordelike projekspan"
+
+msgid "Responsible staff"
+msgstr "Verantwoordelike personeel"
+
+msgid "Responsible staff member"
+msgstr "Verantwoordelike personeellid"
+
+msgid "Restore saved draft"
+msgstr "Herstel gestoorde konsep"
+
+msgid "Review"
+msgstr "Gaan na"
+
+msgid "Review every section and use Edit before you send."
+msgstr "Gaan elke afdeling na en gebruik Wysig voordat jy stuur."
+
+msgid "Review reports and keep the community updated."
+msgstr "Gaan verslae na en hou die gemeenskap op hoogte."
+
+msgid "Review the report. Use Edit to change any section, then send."
+msgstr "Gaan die verslag na. Gebruik Wysig om enige afdeling te verander en stuur dan."
+
+msgid "Roads"
+msgstr "Paaie"
+
+msgid "Roads & traffic team"
+msgstr "Pad- en verkeerspan"
+
+msgid "SPOT"
+msgstr "SIEN RAAK"
+
+msgid "Save changes"
+msgstr "Stoor veranderinge"
+
+msgid "Save neighbourhood"
+msgstr "Stoor buurt"
+
+msgid "Save repair evidence"
+msgstr "Stoor herstelbewyse"
+
+msgid "Save text draft & exit"
+msgstr "Stoor tekskonsep en verlaat"
+
+msgid "Save update"
+msgstr "Stoor bywerking"
+
+msgid "Saved attachment"
+msgstr "Gestoorde aanhegsel"
+
+msgid "Saved draft discarded."
+msgstr "Gestoorde konsep verwerp."
+
+msgid "Saved with your reference number."
+msgstr "Saam met jou verwysingsnommer gestoor."
+
+msgid "Saving your support…"
+msgstr "Jou ondersteuning word gestoor…"
+
+msgid "Search"
+msgstr "Soek"
+
+msgid "Search by issue, place or reference"
+msgstr "Soek volgens probleem, plek of verwysing"
+
+msgid "Search community reports"
+msgstr "Deursoek gemeenskapsverslae"
+
+msgid "Search languages"
+msgstr "Soek tale"
+
+msgid "Search reports"
+msgstr "Soek verslae"
+
+msgid "Search the community by place or issue. Supporting an existing report keeps neighbours following the same updates and helps avoid duplicate reports."
+msgstr "Deursoek die gemeenskap volgens plek of probleem. Ondersteuning van 'n bestaande verslag help bure om dieselfde bywerkings te volg en voorkom dubbele verslae."
+
+msgid "Searching around Midrand…"
+msgstr "Soek in en om Midrand…"
+
+msgid "See a problem."
+msgstr "Sien 'n probleem raak."
+
+msgid "See what has been reported. Add your support to the issues that matter."
+msgstr "Kyk wat aangemeld is. Voeg jou ondersteuning by die probleme wat saak maak."
+
+msgid "See what is happening nearby."
+msgstr "Kyk wat naby gebeur."
+
+msgid "See your neighbourhood on the map."
+msgstr "Sien jou buurt op die kaart."
+
+msgid "Select a team"
+msgstr "Kies 'n span"
+
+msgid "Select an option"
+msgstr "Kies 'n opsie"
+
+msgid "Select audio file"
+msgstr "Kies oudiolêer"
+
+msgid "Select photo"
+msgstr "Kies foto"
+
+msgid "Select the issue location"
+msgstr "Kies die probleem se ligging"
+
+msgid "Send report"
+msgstr "Stuur verslag"
+
+msgid "Sending your report…"
+msgstr "Jou verslag word gestuur…"
+
+msgid "Share on WhatsApp"
+msgstr "Deel op WhatsApp"
+
+msgid "Show map"
+msgstr "Wys kaart"
+
+msgid "Show me how it works"
+msgstr "Wys my hoe dit werk"
+
+msgid "Show on map"
+msgstr "Wys op kaart"
+
+msgid "Show us what you spotted."
+msgstr "Wys ons wat jy raakgesien het."
+
+msgid "Show what you see."
+msgstr "Wys wat jy sien."
+
+msgid "Sign in"
+msgstr "Meld aan"
+
+msgid "Sign in to support"
+msgstr "Meld aan om te ondersteun"
+
+msgid "Sign in with a code"
+msgstr "Meld met 'n kode aan"
+
+msgid "Sign in with your mobile number. No password to remember."
+msgstr "Meld met jou selfoonnommer aan. Geen wagwoord om te onthou nie."
+
+msgid "Sign in with your phone number to see your reports and their progress."
+msgstr "Meld met jou telefoonnommer aan om jou verslae en hul vordering te sien."
+
+msgid "Sign out"
+msgstr "Meld af"
+
+msgid "Similar category in your chosen neighbourhood; distance unknown."
+msgstr "Soortgelyke kategorie in jou gekose buurt; afstand onbekend."
+
+msgid "Six digits entered. Choose Verify to continue."
+msgstr "Ses syfers ingevoer. Kies Verifieer om voort te gaan."
+
+msgid "Skip to content"
+msgstr "Spring na inhoud"
+
+msgid "Small actions can start something good."
+msgstr "Klein dade kan iets goeds begin."
+
+msgid "Small actions. Local progress."
+msgstr "Klein dade. Plaaslike vordering."
+
+msgid "Small reports."
+msgstr "Klein verslae."
+
+msgid "Someone may have spotted it too."
+msgstr "Iemand anders het dit dalk ook raakgesien."
+
+msgid "Something needs attention? Start here."
+msgstr "Het iets aandag nodig? Begin hier."
+
+msgid "Sort by"
+msgstr "Sorteer volgens"
+
+msgid "Staff access is required to update report status."
+msgstr "Personeeltoegang is nodig om die verslagstatus by te werk."
+
+msgid "Staff record progress updates. When an issue is marked resolved, the original reporter can confirm the repair or say it still needs attention."
+msgstr "Personeel teken vorderingsbywerkings aan. Wanneer 'n probleem as opgelos gemerk word, kan die oorspronklike aanmelder die herstel bevestig of sê dat dit steeds aandag nodig het."
+
+msgid "Staff sign in"
+msgstr "Personeelaanmelding"
+
+msgid "Staff workspace"
+msgstr "Personeelwerkruimte"
+
+msgid "Start a new report and try again."
+msgstr "Begin 'n nuwe verslag en probeer weer."
+
+msgid "Start a report"
+msgstr "Begin 'n verslag"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Status, responsibility and public update saved."
+msgstr "Status, verantwoordelikheid en openbare bywerking gestoor."
+
+msgid "Still a problem? Change your response"
+msgstr "Steeds 'n probleem? Verander jou antwoord"
+
+msgid "Still needs attention"
+msgstr "Benodig steeds aandag"
+
+msgid "Stop recording"
+msgstr "Stop opname"
+
+msgid "Stop your voice recording before continuing."
+msgstr "Stop jou stemopname voordat jy voortgaan."
+
+msgid "Street address or landmark"
+msgstr "Straatadres of landmerk"
+
+msgid "Support & open this report"
+msgstr "Ondersteun en maak hierdie verslag oop"
+
+msgid "Support an existing community report to keep everyone following the same issue."
+msgstr "Ondersteun 'n bestaande gemeenskapsverslag sodat almal dieselfde probleem kan volg."
+
+msgid "Support this report"
+msgstr "Ondersteun hierdie verslag"
+
+msgid "Support your community"
+msgstr "Ondersteun jou gemeenskap"
+
+msgid "Supported"
+msgstr "Ondersteun"
+
+msgid "Take a look"
+msgstr "Kyk gerus"
+
+msgid "Take a photo, leave a voice note or write a few words. A small detail can tell a useful story."
+msgstr "Neem 'n foto, los 'n stemnota of skryf 'n paar woorde. 'n Klein besonderheid kan 'n nuttige storie vertel."
+
+msgid "Tap the map to place or move the pin."
+msgstr "Tik op die kaart om die merker te plaas of te skuif."
+
+msgid "Text draft saved. Attachments are not saved."
+msgstr "Tekskonsep gestoor. Aanhegsels word nie gestoor nie."
+
+msgid "Text drafts save on your device. Reattach files if you return later."
+msgstr "Tekskonsepte word op jou toestel gestoor. Heg lêers weer aan as jy later terugkeer."
+
+msgid "Thank you for helping keep your neighbourhood up to date."
+msgstr "Dankie dat jy help om jou buurt op hoogte te hou."
+
+msgid "That code is incorrect. Check the code and try again."
+msgstr "Daardie kode is verkeerd. Kontroleer die kode en probeer weer."
+
+msgid "The everyday things that matter"
+msgstr "Die alledaagse dinge wat saak maak"
+
+msgid "The latest from the community."
+msgstr "Die jongste uit die gemeenskap."
+
+msgid "The latest recorded activity on your reports."
+msgstr "Die jongste aangetekende aktiwiteit op jou verslae."
+
+msgid "The map shows location pins for reports on this page."
+msgstr "Die kaart wys liggingmerkers vir verslae op hierdie bladsy."
+
+msgid "The map shows the latest 500 matching pins. Use filters to narrow your view."
+msgstr "Die kaart wys die jongste 500 ooreenstemmende merkers. Gebruik filters om jou aansig te beperk."
+
+msgid "The original reporter can confirm a fix or reopen the issue if it still needs attention."
+msgstr "Die oorspronklike aanmelder kan 'n herstel bevestig of die probleem heropen indien dit steeds aandag nodig het."
+
+msgid "The original reporter confirms the repair worked."
+msgstr "Die oorspronklike aanmelder bevestig dat die herstel gewerk het."
+
+msgid "The original reporter reviewed the outcome and confirmed the issue is fixed."
+msgstr "Die oorspronklike aanmelder het die uitkoms nagegaan en bevestig dat die probleem herstel is."
+
+msgid "The project team reviews the next steps."
+msgstr "Die projekspan gaan die volgende stappe na."
+
+msgid "The repair information has changed. Review the latest evidence before confirming."
+msgstr "Die herstelinligting het verander. Gaan die jongste bewyse na voordat jy bevestig."
+
+msgid "The report is already being reviewed."
+msgstr "Die verslag word reeds nagegaan."
+
+msgid "The reporting process"
+msgstr "Die aanmeldingsproses"
+
+msgid "The right place."
+msgstr "Die regte plek."
+
+msgid "The useful details."
+msgstr "Die nuttige besonderhede."
+
+msgid "The whole process, explained"
+msgstr "Die hele proses, verduidelik"
+
+msgid "There is no charge to submit a report. Your normal mobile data costs may apply."
+msgstr "Dit kos niks om 'n verslag in te dien nie. Jou gewone mobiele datakoste kan geld."
+
+msgid "These are suggestions. You can support an existing issue or continue if yours is different."
+msgstr "Hierdie is voorstelle. Jy kan 'n bestaande probleem ondersteun of voortgaan as joune anders is."
+
+msgid "These numbers reflect the reports saved in FixIt Jozi. Statuses change when project staff record an update."
+msgstr "Hierdie getalle weerspieël die verslae wat in FixIt Jozi gestoor is. Statusse verander wanneer projekpersoneel 'n bywerking aanteken."
+
+msgid "This account is inactive. Contact the app administrator."
+msgstr "Hierdie rekening is onaktief. Kontak die toepassingadministrateur."
+
+msgid "This code has expired or is no longer valid. Request a new code."
+msgstr "Hierdie kode het verval of is nie meer geldig nie. Vra 'n nuwe kode aan."
+
+msgid "This file cannot be used. Choose another file."
+msgstr "Hierdie lêer kan nie gebruik word nie. Kies 'n ander lêer."
+
+msgid "This report is already being reviewed. Contact the project team for a correction."
+msgstr "Hierdie verslag word reeds nagegaan. Kontak die projekspan vir 'n regstelling."
+
+msgid "This report is open again. These photos show the previous repair attempt."
+msgstr "Hierdie verslag is weer oop. Hierdie foto's wys die vorige herstelpoging."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Te veel kodeversoeke. Probeer asseblief oor 'n uur weer."
+
+msgid "Traffic lights"
+msgstr "Verkeersligte"
+
+msgid "Transport"
+msgstr "Vervoer"
+
+msgid "Transport team"
+msgstr "Vervoerspan"
+
+msgid "Try another area or category. The map is still available to explore."
+msgstr "Probeer 'n ander gebied of kategorie. Die kaart is steeds beskikbaar om te verken."
+
+msgid "Try another search or clear your filters to see more reports."
+msgstr "Probeer 'n ander soektog of vee jou filters uit om meer verslae te sien."
+
+msgid "Try another status to see more reports."
+msgstr "Probeer 'n ander status om meer verslae te sien."
+
+msgid "Try the first step"
+msgstr "Probeer die eerste stap"
+
+msgid "Type or paste your six-digit code."
+msgstr "Tik of plak jou sessyferkode."
+
+msgid "Up to 10 MB"
+msgstr "Tot 10 MB"
+
+msgid "Up to 5 MB"
+msgstr "Tot 5 MB"
+
+msgid "Update history"
+msgstr "Bywerkingsgeskiedenis"
+
+msgid "Updates for you"
+msgstr "Bywerkings vir jou"
+
+msgid "Urgency"
+msgstr "Dringendheid"
+
+msgid "Use a South African number, for example 082 123 4567."
+msgstr "Gebruik 'n Suid-Afrikaanse nommer, byvoorbeeld 082 123 4567."
+
+msgid "Use at least 5 characters for the title."
+msgstr "Gebruik minstens 5 karakters vir die titel."
+
+msgid "Use my location"
+msgstr "Gebruik my ligging"
+
+msgid "Use the location of the issue, which may be different from your home or your current location."
+msgstr "Gebruik die ligging van die probleem, wat van jou huis of jou huidige ligging kan verskil."
+
+msgid "Use your South African mobile number and enter the six-digit code. Codes are valid for five minutes. Wait for the countdown before requesting another code."
+msgstr "Gebruik jou Suid-Afrikaanse selfoonnommer en voer die sessyferkode in. Kodes is vyf minute lank geldig. Wag vir die aftelling voordat jy nog 'n kode aanvra."
+
+msgid "Verification code"
+msgstr "Verifikasiekode"
+
+msgid "Verify & sign in"
+msgstr "Verifieer en meld aan"
+
+msgid "View My reports"
+msgstr "Bekyk My verslae"
+
+msgid "View all reports"
+msgstr "Bekyk alle verslae"
+
+msgid "View progress"
+msgstr "Bekyk vordering"
+
+msgid "View report"
+msgstr "Bekyk verslag"
+
+msgid "View saved attachment"
+msgstr "Bekyk gestoorde aanhegsel"
+
+msgid "Voice note"
+msgstr "Stemnota"
+
+msgid "Voice note attached"
+msgstr "Stemnota aangeheg"
+
+msgid "Voice note attached. Listen before sending."
+msgstr "Stemnota aangeheg. Luister voordat jy stuur."
+
+msgid "Voice notes: record in the browser or upload audio, up to 10 MB."
+msgstr "Stemnotas: neem in die blaaier op of laai klank op, tot 10 MB."
+
+msgid "Waiting for the first staff update."
+msgstr "Wag op die eerste personeelbywerking."
+
+msgid "Waste & refuse"
+msgstr "Afval en vullis"
+
+msgid "Waste & refuse team"
+msgstr "Afval- en vullisspan"
+
+msgid "Water & sanitation"
+msgstr "Water en sanitasie"
+
+msgid "Water & sanitation team"
+msgstr "Water- en sanitasiespan"
+
+msgid "We couldn’t find that report."
+msgstr "Ons kon nie daardie verslag vind nie."
+
+msgid "We keep your report and the project team’s updates together. We cannot promise a municipal response or a repair deadline. For city assistance, also use official municipal channels. For immediate danger, contact emergency services directly."
+msgstr "Ons hou jou verslag en die projekspan se bywerkings bymekaar. Ons kan nie 'n munisipale reaksie of 'n sperdatum vir herstel belowe nie. Gebruik ook amptelike munisipale kanale vir hulp van die stad. Kontak nooddienste direk indien daar onmiddellike gevaar is."
+
+msgid "Welcome back."
+msgstr "Welkom terug."
+
+msgid "Welcome to FixIt Jozi"
+msgstr "Welkom by FixIt Jozi"
+
+msgid "Welcome to your neighbourhood."
+msgstr "Welkom in jou buurt."
+
+msgid "What happens to a draft?"
+msgstr "Wat gebeur met 'n konsep?"
+
+msgid "What has changed?"
+msgstr "Wat het verander?"
+
+msgid "What have you spotted?"
+msgstr "Wat het jy raakgesien?"
+
+msgid "What if I lose my internet connection?"
+msgstr "Wat as ek my internetverbinding verloor?"
+
+msgid "What if someone has already reported it?"
+msgstr "Wat as iemand dit reeds aangemeld het?"
+
+msgid "What information is public?"
+msgstr "Watter inligting is openbaar?"
+
+msgid "What needs attention?"
+msgstr "Wat het aandag nodig?"
+
+msgid "What was repaired?"
+msgstr "Wat is herstel?"
+
+msgid "Where can I see my reports?"
+msgstr "Waar kan ek my verslae sien?"
+
+msgid "Where did you spot it?"
+msgstr "Waar het jy dit raakgesien?"
+
+msgid "Whether you are heading down New Road or walking through your neighbourhood, your next small observation can make a difference."
+msgstr "Of jy nou in New Road ry of deur jou buurt stap, jou volgende klein waarneming kan 'n verskil maak."
+
+msgid "Who can see my information?"
+msgstr "Wie kan my inligting sien?"
+
+msgid "Yes, it’s fixed"
+msgstr "Ja, dit is herstel"
+
+msgid "You are offline. Reconnect before sending your report."
+msgstr "Jy is vanlyn. Koppel weer voordat jy jou verslag stuur."
+
+msgid "You are signed in. Welcome to FixIt Jozi."
+msgstr "Jy is aangemeld. Welkom by FixIt Jozi."
+
+msgid "You can browse every matching report, including those without a pin."
+msgstr "Jy kan deur elke ooreenstemmende verslag blaai, insluitend dié sonder 'n merker."
+
+msgid "You can edit your own report while it is still logged. Once the team has started reviewing it, use the report reference when asking the project administrator for a correction."
+msgstr "Jy kan jou eie verslag wysig terwyl dit nog as aangeteken gemerk is. Sodra die span dit begin nagaan het, gebruik die verslagverwysing wanneer jy die projekadministrateur vir 'n regstelling vra."
+
+msgid "You can explain the specific problem in the next step."
+msgstr "Jy kan die spesifieke probleem in die volgende stap verduidelik."
+
+msgid "You can move the pin if the problem is somewhere else."
+msgstr "Jy kan die merker skuif as die probleem elders is."
+
+msgid "You confirmed this issue is fixed."
+msgstr "Jy het bevestig dat hierdie probleem herstel is."
+
+msgid "You do not need to know who to call or remember a long reference. Start with what you noticed. We keep your report and its updates together."
+msgstr "Jy hoef nie te weet wie om te bel of 'n lang verwysing te onthou nie. Begin met wat jy opgemerk het. Ons hou jou verslag en die bywerkings daarvan bymekaar."
+
+msgid "You have a saved text draft."
+msgstr "Jy het 'n gestoorde tekskonsep."
+
+msgid "You have been signed out."
+msgstr "Jy is afgemeld."
+
+msgid "You notice it. We help you follow it."
+msgstr "Jy sien dit raak. Ons help jou om dit te volg."
+
+msgid "Your Midrand."
+msgstr "Jou Midrand."
+
+msgid "Your code is valid for 5 minutes."
+msgstr "Jou kode is 5 minute lank geldig."
+
+msgid "Your corner of Midrand, all in one place."
+msgstr "Jou hoekie van Midrand, alles op een plek."
+
+msgid "Your development code is in the Django terminal. No SMS is sent."
+msgstr "Jou ontwikkelingskode is in die Django-terminaal. Geen SMS word gestuur nie."
+
+msgid "Your feedback is saved in the update history."
+msgstr "Jou terugvoer word in die bywerkingsgeskiedenis gestoor."
+
+msgid "Your home now shows reports from your chosen neighbourhood."
+msgstr "Jou tuisblad wys nou verslae uit jou gekose buurt."
+
+msgid "Your neighbourhood"
+msgstr "Jou buurt"
+
+msgid "Your neighbourhood. Your voice."
+msgstr "Jou buurt. Jou stem."
+
+msgid "Your next small report starts here."
+msgstr "Jou volgende klein verslag begin hier."
+
+msgid "Your number stays private"
+msgstr "Jou nommer bly privaat"
+
+msgid "Your phone number stays private."
+msgstr "Jou telefoonnommer bly privaat."
+
+msgid "Your privacy"
+msgstr "Jou privaatheid"
+
+msgid "Your reference appears immediately. Find the report again in My reports."
+msgstr "Jou verwysing verskyn onmiddellik. Vind die verslag weer in My verslae."
+
+msgid "Your reference is"
+msgstr "Jou verwysing is"
+
+msgid "Your report and attachments will be public. Your phone number stays private."
+msgstr "Jou verslag en aanhegsels sal openbaar wees. Jou telefoonnommer bly privaat."
+
+msgid "Your report changes were saved."
+msgstr "Jou verslagveranderinge is gestoor."
+
+msgid "Your report details, location, attachments and progress updates are public. Your phone number is private. Avoid personal information in photos, voice notes and descriptions."
+msgstr "Jou verslagbesonderhede, ligging, aanhegsels en vorderingsbywerkings is openbaar. Jou telefoonnommer is privaat. Vermy persoonlike inligting in foto's, stemnotas en beskrywings."
+
+msgid "Your report gets a reference immediately after it is saved."
+msgstr "Jou verslag kry 'n verwysing onmiddellik nadat dit gestoor is."
+
+msgid "Your report has been reopened."
+msgstr "Jou verslag is heropen."
+
+msgid "Your report is in. Thank you!"
+msgstr "Jou verslag is ontvang. Dankie!"
+
+msgid "Your report, location and attachments are public. Your phone number is private. Avoid faces, registration plates and personal information when sharing evidence."
+msgstr "Jou verslag, ligging en aanhegsels is openbaar. Jou telefoonnommer is privaat. Vermy gesigte, nommerplate en persoonlike inligting wanneer jy bewyse deel."
+
+msgid "Your reports, all together."
+msgstr "Jou verslae, almal bymekaar."
+
+msgid "Your reports. Every update. One place."
+msgstr "Jou verslae. Elke bywerking. Een plek."
+
+msgid "Your saved photo is kept unless you choose a replacement."
+msgstr "Jou gestoorde foto word behou tensy jy 'n plaasvervanger kies."
+
+msgid "Your saved voice note is kept unless you upload another."
+msgstr "Jou gestoorde stemnota word behou tensy jy 'n ander een oplaai."
+
+msgid "Your selected report photo"
+msgstr "Jou gekose verslagfoto"
+
+msgid "Your text draft can be saved in the same browser. Restore it when you return, select your attachments again and submit when you are online. A draft is not a submitted report."
+msgstr "Jou tekskonsep kan in dieselfde blaaier gestoor word. Herstel dit wanneer jy terugkeer, kies jou aanhegsels weer en dien dit in wanneer jy aanlyn is. 'n Konsep is nie 'n ingediende verslag nie."
+
+msgid "Your text draft is saved on this browser when storage is available. Choose Restore saved draft when you return. Photos and audio must be selected again."
+msgstr "Jou tekskonsep word in hierdie blaaier gestoor wanneer berging beskikbaar is. Kies Herstel gestoorde konsep wanneer jy terugkeer. Foto's en klank moet weer gekies word."
+
+msgid "Your text draft saves on this device."
+msgstr "Jou tekskonsep word op hierdie toestel gestoor."
+
+msgid "Your words work too."
+msgstr "Jou woorde werk ook."
+
+msgid "awaiting resolution"
+msgstr "wag op oplossing"
+
+msgid "better."
+msgstr "beter."
+
+msgid "community members supporting this report"
+msgstr "gemeenskapslede wat hierdie verslag ondersteun"
+
+msgid "for Midrand."
+msgstr "vir Midrand."
+
+msgid "let’s make it"
+msgstr "kom ons maak dit"
+
+msgid "matching reports"
+msgstr "ooreenstemmende verslae"
+
+msgid "metres away"
+msgstr "meter weg"
+
+msgid "open across Midrand"
+msgstr "oop regoor Midrand"
+
+msgid "open in your neighbourhood"
+msgstr "oop in jou buurt"
+
+msgid "repairs for you to review"
+msgstr "herstelwerk wat jy moet nagaan"
+
+msgid "reports have a location pin."
+msgstr "verslae het 'n liggingmerker."
+
+msgid "resident-confirmed repairs"
+msgstr "herstelwerk deur inwoners bevestig"
+
+msgid "your open reports"
+msgstr "jou oop verslae"
+
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Automatic"
+msgstr "Outomaties"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Light"
+msgstr "Lig"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Dark"
+msgstr "Donker"

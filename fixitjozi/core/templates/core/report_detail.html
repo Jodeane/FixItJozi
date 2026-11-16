@@ -1,0 +1,7 @@
+{% extends portal_base_template %}{% load i18n %}
+{% block title %}{{ report.title }} · FixIt Jozi{% endblock %}
+{% block content %}<div class="container">
+  <div class="breadcrumb"><a href="{% if request.user == report.user.auth_user %}{% url 'residents:home' %}#my-reports{% else %}{% url 'community' %}{% endif %}">{% include 'core/_icon.html' with name='arrow-left' %}{% if request.user == report.user.auth_user %}{% translate 'My reports' %}{% else %}{% translate 'Community' %}{% endif %}</a><span>/</span><span>{{ report.reference_number }}</span></div>
+  {% if request.GET.created == '1' and request.user == report.user.auth_user %}<section class="submission-success" data-clear-draft="fixitjozi-report-{{ request.user.pk }}{% if report.asset_id %}-asset-{{ report.asset.public_id }}{% endif %}" role="status"><span class="success-icon">{% include 'core/_icon.html' with name='check' %}</span><div><h2>{% translate 'Your report is in. Thank you!' %}</h2><p>{% translate 'Your reference is' %} <strong>{{ report.reference_number }}</strong>. {% translate 'Follow its progress in My reports.' %}</p><div class="button-row"><a class="button button-green" href="{% url 'residents:home' %}#my-reports">{% translate 'View My reports' %}{% include 'core/_icon.html' with name='arrow-right' %}</a><a class="button button-white" href="{% url 'residents:report' %}">{% translate 'Report another issue' %}</a></div></div></section>{% endif %}
+  {% include 'core/_report_details.html' %}
+</div>{% endblock %}

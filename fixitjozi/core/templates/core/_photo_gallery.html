@@ -1,0 +1,10 @@
+{% load i18n %}
+<section class="photo-uploader" id="photo-uploader" data-max="3" aria-labelledby="photo-upload-title">
+  <div class="photo-upload-header"><div><span class="eyebrow">{% translate 'VISUAL EVIDENCE' %}</span><h3 id="photo-upload-title">{% translate 'Add a photo' %}</h3><p>{% translate 'Up to three pictures. JPG, PNG or WebP · 5 MB each after preparation.' %}</p><p>{% translate 'Larger pictures are resized on this device to use less data.' %}</p></div><span class="photo-count" id="photo-count" aria-live="polite">0 / 3</span></div>
+  <div class="photo-dropzone" id="photo-dropzone"><span class="file-drop-icon">{% include 'core/_icon.html' with name='upload' %}</span><div><strong id="photo-drop-title">Drop your pictures here</strong><p id="photo-drop-hint">A wide view and a close-up help explain the issue.</p></div><label for="id_photos" class="sr-only">Report pictures</label>{{ form.photos }}<button type="button" class="file-choose-button" id="choose-photos" hidden>Select pictures</button></div>
+  {{ form.remove_photos }}
+  <noscript><p>{% translate 'Choose a photo smaller than 5 MB.' %}</p></noscript>
+  <div class="photo-gallery" id="photo-gallery" aria-live="polite"></div>
+  <p class="photo-upload-status" id="photo-upload-status" role="status">{% translate 'Pictures are sent with your report.' %}</p>{{ form.photos.errors }}{{ form.remove_photos.errors }}
+</section>
+{{ editing_report.photo_manifest|default:''|json_script:'saved-photos' }}

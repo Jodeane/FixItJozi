@@ -1,0 +1,52 @@
+erDiagram
+    User ||--o{ JWTSession : "user"
+    User |o--o{ TeamAudit : "actor"
+    User |o--o{ TeamAudit : "subject"
+    User {
+        Auto id PK
+        Char password
+        DateTime last_login
+        Boolean is_superuser
+        Char username UK
+        Char first_name
+        Char last_name
+        Char email
+        Boolean is_staff
+        Boolean is_active
+        DateTime date_joined
+    }
+    JWTSession {
+        UUID id PK
+        ForeignKey user_id FK
+        DateTime expires_at
+        DateTime revoked_at
+        DateTime created_at
+    }
+    TeamAudit {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        ForeignKey subject_id FK
+        Char action
+        Char summary
+        DateTime created_at
+    }
+    OTP {
+        BigAuto id PK
+        Char phone
+        Char code
+        Char session_key
+        PositiveSmallInteger attempts
+        Char request_ip_hash
+        DateTime created_at
+        Boolean is_verified
+    }
+    TeamLoginAttempt {
+        BigAuto id PK
+        Char identity_hash
+        Char ip_hash
+        DateTime created_at
+    }
+    ServiceGate {
+        Char name PK
+        DateTime next_allowed_at
+    }

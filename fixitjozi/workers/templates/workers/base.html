@@ -1,0 +1,19 @@
+{% extends 'core/base.html' %}{% load i18n static %}
+{% block head %}<link rel="stylesheet" href="{% static 'workers/css/workspace.css' %}">{% block worker_head %}{% endblock %}{% endblock %}
+{% block primary_navigation %}
+  {% if is_system_admin %}<a href="{% url 'platformadmin:dashboard' %}">System administration</a>{% endif %}
+  <a href="{% url 'workers:dashboard' %}" {% if not selected_status or selected_status == 'open' %}aria-current="page"{% endif %}>My jobs</a>
+  <a href="{% url 'workers:dashboard' %}?status=in_progress" {% if selected_status == 'in_progress' %}aria-current="page"{% endif %}>{% translate 'In progress' %}</a>
+  <a href="{% url 'workers:dashboard' %}?status=resolved" {% if selected_status == 'resolved' %}aria-current="page"{% endif %}>Completed</a>
+  <a href="{% url 'accounts:password' %}">My account</a>
+{% endblock %}
+{% block header_action %}<a class="button button-primary header-report" href="{% url 'workers:dashboard' %}">{% include 'core/_icon.html' with name='reports' %}My jobs</a>{% endblock %}
+{% block workspace_header %}<div class="portal-context worker-context" data-portal="worker"><div class="container"><span>{% include 'core/_icon.html' with name='shield' %}Worker portal</span><p>Your assigned jobs, from inspection to repair.</p></div></div>{% endblock %}
+{% block mobile_navigation %}
+  {% if is_platform_admin %}<a href="{% url 'platformadmin:dashboard' %}"><span>Platform</span></a>{% endif %}
+  <a href="{% url 'workers:dashboard' %}">{% include 'core/_icon.html' with name='home' %}<span>My jobs</span></a>
+  <a href="{% url 'workers:dashboard' %}?status=in_progress">{% include 'core/_icon.html' with name='reports' %}<span>Active</span></a>
+  <a href="{% url 'workers:dashboard' %}?status=resolved">{% include 'core/_icon.html' with name='check' %}<span>Completed</span></a>
+  <a href="{% url 'pulse' %}">{% include 'core/_icon.html' with name='map' %}<span>Jozi Pulse</span></a>
+  <a href="{% url 'accounts:password' %}">{% include 'core/_icon.html' with name='shield' %}<span>Account</span></a>
+{% endblock %}

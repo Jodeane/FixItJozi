@@ -1,0 +1,4240 @@
+[
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "AutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "password",
+        "default": null,
+        "indexed": false,
+        "max_length": 128,
+        "name": "password",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "last_login",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "last_login",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_superuser",
+        "default": false,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_superuser",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "username",
+        "default": null,
+        "indexed": false,
+        "max_length": 150,
+        "name": "username",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "first_name",
+        "default": null,
+        "indexed": false,
+        "max_length": 150,
+        "name": "first_name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "last_name",
+        "default": null,
+        "indexed": false,
+        "max_length": 150,
+        "name": "last_name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "email",
+        "default": null,
+        "indexed": false,
+        "max_length": 254,
+        "name": "email",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_staff",
+        "default": false,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_staff",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "date_joined",
+        "default": "django.utils.timezone.now",
+        "indexed": false,
+        "max_length": null,
+        "name": "date_joined",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "auth.User",
+    "name": "User",
+    "table": "auth_user",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('report', 'user', 'resolution_version') name='unique_community_observation'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "UserProfile"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "resolution_version",
+        "default": 0,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolution_version",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "observed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "observed_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.CommunityVerification",
+    "name": "CommunityVerification",
+    "table": "core_communityverification",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "previous_department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "previous_department",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "department",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.DepartmentAssignmentAudit",
+    "name": "DepartmentAssignmentAudit",
+    "table": "core_departmentassignmentaudit",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('department', 'category') name='unique_department_category'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "department",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.DepartmentCategory",
+    "name": "DepartmentCategory",
+    "table": "core_departmentcategory",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('extension', 'ward') name='unique_extension_ward_intersection'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "extension_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "extension",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "GeographicArea"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "ward_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "ward",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "GeographicArea"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ExtensionWardIntersection",
+    "name": "ExtensionWardIntersection",
+    "table": "core_extensionwardintersection",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "organization_label",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "organization_label",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "external_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "external_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "prepared",
+            "Prepared for external follow-up"
+          ],
+          [
+            "sent",
+            "Marked as sent by staff"
+          ],
+          [
+            "acknowledged",
+            "Acknowledged externally"
+          ],
+          [
+            "closed",
+            "Closed"
+          ]
+        ],
+        "column": "status",
+        "default": "prepared",
+        "indexed": false,
+        "max_length": 16,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "note",
+        "default": null,
+        "indexed": false,
+        "max_length": 500,
+        "name": "note",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "created_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "updated_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "updated_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ExternalHandoff",
+    "name": "ExternalHandoff",
+    "table": "core_externalhandoff",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('area_type', 'name', 'parent') name='unique_geographic_area_parent'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "name",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "region",
+            "Region"
+          ],
+          [
+            "ward",
+            "Ward"
+          ],
+          [
+            "local_area",
+            "Local area / neighbourhood"
+          ],
+          [
+            "extension",
+            "Extension / sub-area"
+          ]
+        ],
+        "column": "area_type",
+        "default": null,
+        "indexed": true,
+        "max_length": 20,
+        "name": "area_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "parent_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "parent",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "GeographicArea"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "boundary_geojson",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "boundary_geojson",
+        "nullable": true,
+        "primary_key": false,
+        "type": "JSONField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "boundary_source",
+        "default": null,
+        "indexed": false,
+        "max_length": 200,
+        "name": "boundary_source",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "boundary_verified",
+        "default": false,
+        "indexed": false,
+        "max_length": null,
+        "name": "boundary_verified",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_demonstration",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_demonstration",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": true,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.GeographicArea",
+    "name": "GeographicArea",
+    "table": "core_geographicarea",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('category', 'priority') name='unique_internal_follow_up_rule'>",
+      "<CheckConstraint: condition=(AND: ('follow_up_days__gt', 0)) name='positive_internal_follow_up_days'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "unreviewed",
+            "Awaiting assessment"
+          ],
+          [
+            "low",
+            "Low"
+          ],
+          [
+            "medium",
+            "Medium"
+          ],
+          [
+            "high",
+            "High"
+          ]
+        ],
+        "column": "priority",
+        "default": null,
+        "indexed": false,
+        "max_length": 10,
+        "name": "priority",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "follow_up_days",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "follow_up_days",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveSmallIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": true,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_demonstration",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_demonstration",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.InternalFollowUpRule",
+    "name": "InternalFollowUpRule",
+    "table": "core_internalfollowuprule",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "id",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "expires_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "expires_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "revoked_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "revoked_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.JWTSession",
+    "name": "JWTSession",
+    "table": "core_jwtsession",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "phone",
+        "default": null,
+        "indexed": true,
+        "max_length": 15,
+        "name": "phone",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "code",
+        "default": null,
+        "indexed": false,
+        "max_length": 128,
+        "name": "code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "session_key",
+        "default": null,
+        "indexed": false,
+        "max_length": 40,
+        "name": "session_key",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "attempts",
+        "default": 0,
+        "indexed": false,
+        "max_length": null,
+        "name": "attempts",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveSmallIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "request_ip_hash",
+        "default": null,
+        "indexed": true,
+        "max_length": 64,
+        "name": "request_ip_hash",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_verified",
+        "default": false,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_verified",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.OTP",
+    "name": "OTP",
+    "table": "core_otp",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": true,
+          "target": "User"
+        },
+        "type": "OneToOneField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": true,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "granted_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "granted_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "granted_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "granted_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformAdministrator",
+    "name": "PlatformAdministrator",
+    "table": "core_platformadministrator",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "subject_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "subject",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "granted",
+            "Granted"
+          ],
+          [
+            "revoked",
+            "Revoked"
+          ]
+        ],
+        "column": "action",
+        "default": null,
+        "indexed": false,
+        "max_length": 12,
+        "name": "action",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformAdministratorAudit",
+    "name": "PlatformAdministratorAudit",
+    "table": "core_platformadministratoraudit",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<CheckConstraint: condition=(AND: ('latitude__gte', -90), ('latitude__lte', 90), ('longitude__gte', -180), ('longitude__lte', 180)) name='valid_asset_coordinates'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "public_id",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "public_id",
+        "nullable": false,
+        "primary_key": false,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "code",
+        "default": null,
+        "indexed": true,
+        "max_length": 40,
+        "name": "code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "SlugField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "name",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "streetlight",
+            "Streetlight"
+          ],
+          [
+            "bin",
+            "Bin"
+          ],
+          [
+            "facility",
+            "Facility"
+          ]
+        ],
+        "column": "asset_type",
+        "default": null,
+        "indexed": false,
+        "max_length": 16,
+        "name": "asset_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "address",
+        "default": null,
+        "indexed": false,
+        "max_length": 255,
+        "name": "address",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "Halfway House",
+            "Halfway House"
+          ],
+          [
+            "Halfway Gardens",
+            "Halfway Gardens"
+          ],
+          [
+            "Vorna Valley",
+            "Vorna Valley"
+          ],
+          [
+            "Noordwyk",
+            "Noordwyk"
+          ],
+          [
+            "Carlswald",
+            "Carlswald"
+          ],
+          [
+            "Rabie Ridge",
+            "Rabie Ridge"
+          ],
+          [
+            "Kaalfontein",
+            "Kaalfontein"
+          ],
+          [
+            "Ivory Park",
+            "Ivory Park"
+          ],
+          [
+            "Ebony Park",
+            "Ebony Park"
+          ],
+          [
+            "Waterfall",
+            "Waterfall"
+          ],
+          [
+            "Other Midrand area",
+            "Other Midrand area"
+          ]
+        ],
+        "column": "neighbourhood",
+        "default": null,
+        "indexed": false,
+        "max_length": 80,
+        "name": "neighbourhood",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "latitude",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "latitude",
+        "nullable": false,
+        "primary_key": false,
+        "type": "FloatField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "longitude",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "longitude",
+        "nullable": false,
+        "primary_key": false,
+        "type": "FloatField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "created_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "updated_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.RegisteredAsset",
+    "name": "RegisteredAsset",
+    "table": "core_registeredasset",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<CheckConstraint: condition=(AND: ('priority__in', ['unreviewed', 'low', 'medium', 'high'])) name='valid_report_priority'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "issue_type",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "issue_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "subcategory",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "subcategory",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "title",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "title",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "description",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "description",
+        "nullable": false,
+        "primary_key": false,
+        "type": "TextField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "latitude",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "latitude",
+        "nullable": true,
+        "primary_key": false,
+        "type": "FloatField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "longitude",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "longitude",
+        "nullable": true,
+        "primary_key": false,
+        "type": "FloatField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "address",
+        "default": null,
+        "indexed": false,
+        "max_length": 255,
+        "name": "address",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "Halfway House",
+            "Halfway House"
+          ],
+          [
+            "Halfway Gardens",
+            "Halfway Gardens"
+          ],
+          [
+            "Vorna Valley",
+            "Vorna Valley"
+          ],
+          [
+            "Noordwyk",
+            "Noordwyk"
+          ],
+          [
+            "Carlswald",
+            "Carlswald"
+          ],
+          [
+            "Rabie Ridge",
+            "Rabie Ridge"
+          ],
+          [
+            "Kaalfontein",
+            "Kaalfontein"
+          ],
+          [
+            "Ivory Park",
+            "Ivory Park"
+          ],
+          [
+            "Ebony Park",
+            "Ebony Park"
+          ],
+          [
+            "Waterfall",
+            "Waterfall"
+          ],
+          [
+            "Other Midrand area",
+            "Other Midrand area"
+          ]
+        ],
+        "column": "neighbourhood",
+        "default": null,
+        "indexed": true,
+        "max_length": 80,
+        "name": "neighbourhood",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "photo",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "photo",
+        "nullable": true,
+        "primary_key": false,
+        "type": "FileField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "voice_note",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "voice_note",
+        "nullable": true,
+        "primary_key": false,
+        "type": "FileField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "voice_transcript",
+        "default": null,
+        "indexed": false,
+        "max_length": 5000,
+        "name": "voice_transcript",
+        "nullable": false,
+        "primary_key": false,
+        "type": "TextField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "pin",
+            "Selected location"
+          ],
+          [
+            "area",
+            "Approximate neighbourhood"
+          ]
+        ],
+        "column": "location_accuracy",
+        "default": "pin",
+        "indexed": false,
+        "max_length": 16,
+        "name": "location_accuracy",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "unreviewed",
+            "Awaiting assessment"
+          ],
+          [
+            "low",
+            "Low"
+          ],
+          [
+            "medium",
+            "Medium"
+          ],
+          [
+            "high",
+            "High"
+          ]
+        ],
+        "column": "priority",
+        "default": "unreviewed",
+        "indexed": false,
+        "max_length": 10,
+        "name": "priority",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "priority_assessed_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "priority_assessed_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "priority_assessed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "priority_assessed_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "logged",
+            "Logged"
+          ],
+          [
+            "assigned",
+            "Assigned"
+          ],
+          [
+            "in_progress",
+            "In progress"
+          ],
+          [
+            "resolved",
+            "Resolved"
+          ]
+        ],
+        "column": "status",
+        "default": "logged",
+        "indexed": true,
+        "max_length": 20,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "reference_number",
+        "default": "core.models.report_reference",
+        "indexed": false,
+        "max_length": 40,
+        "name": "reference_number",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "UserProfile"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "assigned_to_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "assigned_to",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "roads",
+            "Roads & traffic team"
+          ],
+          [
+            "water",
+            "Water & sanitation team"
+          ],
+          [
+            "electricity",
+            "Electricity team"
+          ],
+          [
+            "waste",
+            "Waste & refuse team"
+          ],
+          [
+            "parks",
+            "Parks team"
+          ],
+          [
+            "transport",
+            "Transport team"
+          ],
+          [
+            "general",
+            "General services team"
+          ]
+        ],
+        "column": "assigned_team",
+        "default": null,
+        "indexed": false,
+        "max_length": 25,
+        "name": "assigned_team",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "department",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "submission_key",
+        "default": null,
+        "indexed": false,
+        "max_length": 32,
+        "name": "submission_key",
+        "nullable": true,
+        "primary_key": false,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "resolution_version",
+        "default": 0,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolution_version",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "resolved_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolved_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "asset_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "asset",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "RegisteredAsset"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "asset_label",
+        "default": null,
+        "indexed": false,
+        "max_length": 200,
+        "name": "asset_label",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.Report",
+    "name": "Report",
+    "table": "core_report",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('report', 'area') name='unique_report_area_classification'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "area_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "area",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "PROTECT",
+          "one_to_one": false,
+          "target": "GeographicArea"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "coordinate",
+            "Classified from a verified boundary"
+          ],
+          [
+            "manual",
+            "Manually classified"
+          ],
+          [
+            "provisional",
+            "Provisional demonstration classification"
+          ]
+        ],
+        "column": "method",
+        "default": null,
+        "indexed": false,
+        "max_length": 16,
+        "name": "method",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "classified_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "classified_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "classified_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "classified_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ReportAreaClassification",
+    "name": "ReportAreaClassification",
+    "table": "core_reportareaclassification",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "id",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ReportEditReceipt",
+    "name": "ReportEditReceipt",
+    "table": "core_reporteditreceipt",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "image",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "image",
+        "nullable": false,
+        "primary_key": false,
+        "type": "FileField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ReportPhoto",
+    "name": "ReportPhoto",
+    "table": "core_reportphoto",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "logged",
+            "Logged"
+          ],
+          [
+            "assigned",
+            "Assigned"
+          ],
+          [
+            "in_progress",
+            "In progress"
+          ],
+          [
+            "resolved",
+            "Resolved"
+          ]
+        ],
+        "column": "status",
+        "default": null,
+        "indexed": false,
+        "max_length": 20,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "note",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "note",
+        "nullable": false,
+        "primary_key": false,
+        "type": "TextField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "status",
+            "Status update"
+          ],
+          [
+            "repair",
+            "Repair evidence"
+          ],
+          [
+            "confirmation",
+            "Resident confirmation"
+          ],
+          [
+            "reopened",
+            "Reopened"
+          ],
+          [
+            "edit",
+            "Resident correction"
+          ],
+          [
+            "priority",
+            "Priority assessment"
+          ]
+        ],
+        "column": "kind",
+        "default": "status",
+        "indexed": false,
+        "max_length": 20,
+        "name": "kind",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "unreviewed",
+            "Awaiting assessment"
+          ],
+          [
+            "low",
+            "Low"
+          ],
+          [
+            "medium",
+            "Medium"
+          ],
+          [
+            "high",
+            "High"
+          ]
+        ],
+        "column": "priority",
+        "default": null,
+        "indexed": false,
+        "max_length": 10,
+        "name": "priority",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "photo",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "photo",
+        "nullable": true,
+        "primary_key": false,
+        "type": "FileField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "resolution_version",
+        "default": 0,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolution_version",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ReportUpdate",
+    "name": "ReportUpdate",
+    "table": "core_reportupdate",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('report', 'user') name='unique_resolution_feedback'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "UserProfile"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_resolved",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_resolved",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "resolution_version",
+        "default": 0,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolution_version",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ResolutionFeedback",
+    "name": "ResolutionFeedback",
+    "table": "core_resolutionfeedback",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "code",
+        "default": null,
+        "indexed": true,
+        "max_length": 40,
+        "name": "code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "SlugField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "name",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "description",
+        "default": null,
+        "indexed": false,
+        "max_length": 300,
+        "name": "description",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": true,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_demonstration",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_demonstration",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ServiceDepartment",
+    "name": "ServiceDepartment",
+    "table": "core_servicedepartment",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "name",
+        "default": null,
+        "indexed": false,
+        "max_length": 40,
+        "name": "name",
+        "nullable": false,
+        "primary_key": true,
+        "type": "CharField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "next_allowed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "next_allowed_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.ServiceGate",
+    "name": "ServiceGate",
+    "table": "core_servicegate",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "code",
+        "default": null,
+        "indexed": false,
+        "max_length": 25,
+        "name": "code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "name",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "name",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "description",
+        "default": null,
+        "indexed": false,
+        "max_length": 300,
+        "name": "description",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "department",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_active",
+        "default": true,
+        "indexed": true,
+        "max_length": null,
+        "name": "is_active",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "is_demonstration",
+        "default": true,
+        "indexed": false,
+        "max_length": null,
+        "name": "is_demonstration",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.Team",
+    "name": "Team",
+    "table": "core_team",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "subject_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "subject",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "action",
+        "default": null,
+        "indexed": false,
+        "max_length": 30,
+        "name": "action",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "summary",
+        "default": null,
+        "indexed": false,
+        "max_length": 255,
+        "name": "summary",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.TeamAudit",
+    "name": "TeamAudit",
+    "table": "core_teamaudit",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('team', 'category') name='unique_team_category'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "team_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "team",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Team"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.TeamCategory",
+    "name": "TeamCategory",
+    "table": "core_teamcategory",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "identity_hash",
+        "default": null,
+        "indexed": true,
+        "max_length": 64,
+        "name": "identity_hash",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "ip_hash",
+        "default": null,
+        "indexed": true,
+        "max_length": 64,
+        "name": "ip_hash",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.TeamLoginAttempt",
+    "name": "TeamLoginAttempt",
+    "table": "core_teamloginattempt",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": true,
+          "target": "User"
+        },
+        "type": "OneToOneField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "admin",
+            "COJ Administrator"
+          ],
+          [
+            "worker",
+            "Worker"
+          ]
+        ],
+        "column": "role",
+        "default": null,
+        "indexed": false,
+        "max_length": 12,
+        "name": "role",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "roads",
+            "Roads & traffic team"
+          ],
+          [
+            "water",
+            "Water & sanitation team"
+          ],
+          [
+            "electricity",
+            "Electricity team"
+          ],
+          [
+            "waste",
+            "Waste & refuse team"
+          ],
+          [
+            "parks",
+            "Parks team"
+          ],
+          [
+            "transport",
+            "Transport team"
+          ],
+          [
+            "general",
+            "General services team"
+          ]
+        ],
+        "column": "team",
+        "default": null,
+        "indexed": false,
+        "max_length": 25,
+        "name": "team",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "team_record_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "team_record",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "Team"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "department_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "department",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "ServiceDepartment"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "must_change_password",
+        "default": false,
+        "indexed": false,
+        "max_length": null,
+        "name": "must_change_password",
+        "nullable": false,
+        "primary_key": false,
+        "type": "BooleanField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.TeamMember",
+    "name": "TeamMember",
+    "table": "core_teammember",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "auth_user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "auth_user",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": true,
+          "target": "User"
+        },
+        "type": "OneToOneField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "phone",
+        "default": null,
+        "indexed": false,
+        "max_length": 15,
+        "name": "phone",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "email",
+        "default": null,
+        "indexed": false,
+        "max_length": 254,
+        "name": "email",
+        "nullable": true,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [
+          [
+            "Halfway House",
+            "Halfway House"
+          ],
+          [
+            "Halfway Gardens",
+            "Halfway Gardens"
+          ],
+          [
+            "Vorna Valley",
+            "Vorna Valley"
+          ],
+          [
+            "Noordwyk",
+            "Noordwyk"
+          ],
+          [
+            "Carlswald",
+            "Carlswald"
+          ],
+          [
+            "Rabie Ridge",
+            "Rabie Ridge"
+          ],
+          [
+            "Kaalfontein",
+            "Kaalfontein"
+          ],
+          [
+            "Ivory Park",
+            "Ivory Park"
+          ],
+          [
+            "Ebony Park",
+            "Ebony Park"
+          ],
+          [
+            "Waterfall",
+            "Waterfall"
+          ],
+          [
+            "Other Midrand area",
+            "Other Midrand area"
+          ]
+        ],
+        "column": "neighbourhood",
+        "default": null,
+        "indexed": false,
+        "max_length": 80,
+        "name": "neighbourhood",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.UserProfile",
+    "name": "UserProfile",
+    "table": "core_userprofile",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('report', 'user') name='unique_report_vote'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "report_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "report",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "Report"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "user_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "user",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "UserProfile"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.Vote",
+    "name": "Vote",
+    "table": "core_vote",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<UniqueConstraint: fields=('member', 'category') name='unique_worker_expertise'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "member_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "member",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "TeamMember"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "electricity",
+            "Electricity"
+          ],
+          [
+            "gas",
+            "Gas"
+          ],
+          [
+            "parks",
+            "Parks"
+          ],
+          [
+            "roads",
+            "Roads"
+          ],
+          [
+            "traffic",
+            "Traffic lights"
+          ],
+          [
+            "transport",
+            "Transport"
+          ],
+          [
+            "waste",
+            "Waste & refuse"
+          ],
+          [
+            "water",
+            "Water & sanitation"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": false,
+        "max_length": 50,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.WorkerExpertise",
+    "name": "WorkerExpertise",
+    "table": "core_workerexpertise",
+    "unique_together": []
+  }
+]

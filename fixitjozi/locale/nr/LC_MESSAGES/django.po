@@ -1,0 +1,1248 @@
+# Draft translation: fluent-speaker review required.
+# Untranslated canonical messages are intentionally omitted.
+# Language nr identifies SOUTH AFRICAN isiNdebele; other codes follow ISO 639-1.
+msgid ""
+msgstr "Project-Id-Version: FixIt Jozi\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-10-24 00:00+0200\nPO-Revision-Date: 2026-10-24 00:00+0200\nLast-Translator: FixIt Jozi draft translation\nLanguage: nr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(count)s of 6 digits entered"
+msgstr "Kufakwe amadijithi ayi-%(count)s kwayi-6"
+
+msgid "(optional)"
+msgstr "(akukateleli)"
+
+msgid "A few helpful details."
+msgstr "Imininingwana embalwa elisizo."
+
+msgid "A few simple steps. A clearer picture."
+msgstr "Amagadango ambalwa alula. Isithombe esicacileko."
+
+msgid "A photo helps tell the story. You can add one now or continue without it."
+msgstr "Isithombe sisiza ukuhlathulula indaba. Ungasifaka nje namkha uragele phambili ngaphandle kwaso."
+
+msgid "About this map"
+msgstr "Mayelana nemepe le"
+
+msgid "About this project"
+msgstr "Mayelana nephrojekthi le"
+
+msgid "Account"
+msgstr "I-akhawunti"
+
+msgid "Add a description, photo or voice note before continuing."
+msgstr "Faka ihlathululo, isithombe namkha umlayezo welizwi ngaphambi kokuragela phambili."
+
+msgid "Add a description, photo or voice note so the issue can be understood."
+msgstr "Faka ihlathululo, isithombe namkha umlayezo welizwi bona umraro uzwisiseke."
+
+msgid "Add a more specific issue"
+msgstr "Faka umraro onqophileko"
+
+msgid "Add a photo"
+msgstr "Faka isithombe"
+
+msgid "Add a pin or choose a neighbourhood in Location to check for similar reports."
+msgstr "Faka itshwayo namkha ukhethe indawo ngaphasi kweNdawo bona uhlole imibiko efanako."
+
+msgid "Add a voice note"
+msgstr "Faka umlayezo welizwi"
+
+msgid "Add an address or place a pin at the issue. It does not have to be your current location."
+msgstr "Faka isiphande namkha ubeke itshwayo lapho kunomraro khona. Akutlhogeki bona kube yindawo okiyo nje."
+
+msgid "Add at least a description, a photo or a voice note."
+msgstr "Faka okungasenani ihlathululo, isithombe namkha umlayezo welizwi."
+
+msgid "Address"
+msgstr "Isiphande"
+
+msgid "Address search is unavailable. Keep your typed address, use GPS or place a pin."
+msgstr "Ukurhubhulula isiphande akutholakali. Bulunga isiphande ositlolileko, sebenzisa i-GPS namkha ubeke itshwayo."
+
+msgid "Address search results"
+msgstr "Imiphumela yokurhubhulula isiphande"
+
+msgid "Administration"
+msgstr "Ukuphatha"
+
+msgid "After photo"
+msgstr "Isithombe sangemva kokulungisa"
+
+msgid "All Midrand areas"
+msgstr "Zoke iindawo zeMidrand"
+
+msgid "All categories"
+msgstr "Yoke imikhakha"
+
+msgid "All reports"
+msgstr "Yoke imibiko"
+
+msgid "All statuses"
+msgstr "Boke ubujamo"
+
+msgid "Already reported nearby?"
+msgstr "Sele kubikiwe eduze?"
+
+msgid "Apply filters"
+msgstr "Sebenzisa iinhlungi"
+
+msgid "Apply language"
+msgstr "Sebenzisa ilimi"
+
+msgid "Around Midrand"
+msgstr "Eendaweni zeMidrand"
+
+msgid "Assign to me when work starts"
+msgstr "Nginikela umsebenzi nawuthomako"
+
+msgid "Assigned"
+msgstr "Unikelwe"
+
+msgid "Awaiting resident confirmation"
+msgstr "Kulindelwe ukuqinisekiswa mumhlali"
+
+msgid "Awaiting resident confirmation."
+msgstr "Kulindelwe ukuqinisekiswa mumhlali."
+
+msgid "Awaiting resolution"
+msgstr "Kulindelwe isisombululo"
+
+msgid "Back"
+msgstr "Emuva"
+
+msgid "Back online. Your report is ready when you are."
+msgstr "Sele uthintene godu. Umbiko wakho ukulungele nawulungeleko."
+
+msgid "Back to home"
+msgstr "Buyela ekhasini lokuthoma"
+
+msgid "Before you get started"
+msgstr "Ngaphambi kobana uthome"
+
+msgid "Before you report."
+msgstr "Ngaphambi kobana ubike."
+
+msgid "Better neighbourhoods."
+msgstr "Iindawo ezingcono."
+
+msgid "Category"
+msgstr "Umkhakha"
+
+msgid "Change phone number"
+msgstr "Tjhugulula inomboro yefowuni"
+
+msgid "Changing language reloads this page. Your text draft is kept; attach files again."
+msgstr "Ukutjhugulula ilimi kuvula ikhasi leli godu. Umtlolo wakho wokuthoma uyabulungwa; namathisela amafayili godu."
+
+msgid "Check the sections above before submitting."
+msgstr "Hlola iingcenye ezingenhla ngaphambi kokuthumela."
+
+msgid "Check your report below. You can edit any section before sending."
+msgstr "Hlola umbiko wakho ngenzasi. Ungalungisa nanyana ngiyiphi ingcenye ngaphambi kokuthumela."
+
+msgid "Checking code…"
+msgstr "Kuhlolwa ikhowudi…"
+
+msgid "Checking for similar open reports…"
+msgstr "Kuhlolwa imibiko evulekile efanako…"
+
+msgid "Checking your code…"
+msgstr "Kuhlolwa ikhowudi yakho…"
+
+msgid "Choose a JPEG, PNG or WebP photo."
+msgstr "Khetha isithombe se-JPEG, PNG namkha WebP."
+
+msgid "Choose a category before continuing."
+msgstr "Khetha umkhakha ngaphambi kokuragela phambili."
+
+msgid "Choose a photo"
+msgstr "Khetha isithombe"
+
+msgid "Choose a photo smaller than 5 MB."
+msgstr "Khetha isithombe esingaphasi kuka-5 MB."
+
+msgid "Choose a photo with fewer than 25 million pixels. Resize this image and try again."
+msgstr "Khetha isithombe esinamaphikseli angaphasi kweengidi ezima-25. Nciphisa isithombe lesi bese ulinga godu."
+
+msgid "Choose a valid sign-in action."
+msgstr "Khetha igadango elivumelekileko lokungena."
+
+msgid "Choose a voice note smaller than 10 MB."
+msgstr "Khetha umlayezo welizwi ongaphasi kuka-10 MB."
+
+msgid "Choose an address below to place the pin."
+msgstr "Khetha isiphande ngenzasi bona ubeke itshwayo."
+
+msgid "Choose an audio file smaller than 10 MB."
+msgstr "Khetha ifayili letjhada elingaphasi kuka-10 MB."
+
+msgid "Choose an audio recording in WebM, Ogg, MP3, WAV or M4A format."
+msgstr "Khetha itjhada elirekhodiweko ngefomethi ye-WebM, Ogg, MP3, WAV namkha M4A."
+
+msgid "Choose another file"
+msgstr "Khetha elinye ifayili"
+
+msgid "Choose one file for this field."
+msgstr "Khetha ifayili linye esikhaleni lesi."
+
+msgid "Choose the category that best matches what you noticed."
+msgstr "Khetha umkhakha okhambelana kuhle nokubonileko."
+
+msgid "Choose your language"
+msgstr "Khetha ilimi lakho"
+
+msgid "Clear filters"
+msgstr "Susa iinhlungi"
+
+msgid "Code delivery is unavailable. Please try again later or contact the app administrator."
+msgstr "Ukuthunyelwa kwekhowudi akutholakali. Sibawa ulinge godu ngokukhamba kwesikhathi namkha uthintane nomphathi we-app."
+
+msgid "Code requested. It expires in 5 minutes."
+msgstr "Ikhowudi ibawiwe. Isikhathi sayo siphela ngemizuzu emi-5."
+
+msgid "Community"
+msgstr "Umphakathi"
+
+msgid "Community overview"
+msgstr "Isirhunyezo somphakathi"
+
+msgid "Community report map"
+msgstr "Imepe yemibiko yomphakathi"
+
+msgid "Community report totals"
+msgstr "Inani lemibiko yomphakathi"
+
+msgid "Community reports"
+msgstr "Imibiko yomphakathi"
+
+msgid "Community view"
+msgstr "Okubonwa mphakathi"
+
+msgid "Continue"
+msgstr "Ragela phambili"
+
+msgid "Coordinates"
+msgstr "Amakhodineyithi"
+
+msgid "Copy link"
+msgstr "Kopulula isixhumanisi"
+
+msgid "Create your first report"
+msgstr "Yenza umbiko wakho wokuthoma"
+
+msgid "Current status"
+msgstr "Ubujamo banje"
+
+msgid "Describe the work completed. This explanation and photo will be public."
+msgstr "Hlathulula umsebenzi ophelileko. Ihlathululo le nesithombe kuzokubonwa mphakathi."
+
+msgid "Description"
+msgstr "Ihlathululo"
+
+msgid "Details"
+msgstr "Imininingwana"
+
+msgid "Discard draft"
+msgstr "Lahla umtlolo wokuthoma"
+
+msgid "Do I need a photo?"
+msgstr "Ngiyasitlhoga isithombe?"
+
+msgid "Does it cost anything to report?"
+msgstr "Kuyabhadelwa na ukubika?"
+
+msgid "Download reference data"
+msgstr "Khuphela idatha yereferensi"
+
+msgid "Download voice note"
+msgstr "Khuphela umlayezo welizwi"
+
+msgid "Draft restored. Please reattach any photos or audio."
+msgstr "Umtlolo wokuthoma ubuyisiwe. Sibawa unamathisele iinthombe namkha itjhada godu."
+
+msgid "Draft storage is unavailable. Keep this page open."
+msgstr "Ukubulunga umtlolo wokuthoma akutholakali. Gcina ikhasi leli livulekile."
+
+msgid "Drop your audio file here"
+msgstr "Beka ifayili lakho letjhada lapha"
+
+msgid "Drop your photo here"
+msgstr "Beka isithombe sakho lapha"
+
+msgid "Edit"
+msgstr "Lungisa"
+
+msgid "Edit your report"
+msgstr "Lungisa umbiko wakho"
+
+msgid "Electricity"
+msgstr "Igezi"
+
+msgid "Electricity team"
+msgstr "Isiqhema segezi"
+
+msgid "Enable motion"
+msgstr "Vumela ukusikinyeka"
+
+msgid "Enter a South African mobile number, for example 082 123 4567."
+msgstr "Faka inomboro yeselifowuni yeSewula Afrika, isibonelo 082 123 4567."
+
+msgid "Enter a reference number"
+msgstr "Faka inomboro yereferensi"
+
+msgid "Enter all six digits before continuing."
+msgstr "Faka woke amadijithi asithandathu ngaphambi kokuragela phambili."
+
+msgid "Enter an address or add both location coordinates."
+msgstr "Faka isiphande namkha womabili amakhodineyithi wendawo."
+
+msgid "Enter an address or select the location coordinates."
+msgstr "Faka isiphande namkha ukhethe amakhodineyithi wendawo."
+
+msgid "Enter at least 3 characters of an address or landmark."
+msgstr "Faka okungasenani amatshwayo ama-3 wesiphande namkha wetshwayo lendawo."
+
+msgid "Enter both coordinates, or leave both blank."
+msgstr "Faka womabili amakhodineyithi, namkha uwatjhiye womabili anganalitho."
+
+msgid "Enter coordinates instead"
+msgstr "Faka amakhodineyithi"
+
+msgid "Enter the six-digit code for"
+msgstr "Faka ikhowudi yamadijithi asithandathu ye-"
+
+msgid "Enter the six-digit verification code."
+msgstr "Faka ikhowudi yokuqinisekisa yamadijithi asithandathu."
+
+msgid "Enter your code"
+msgstr "Faka ikhowudi yakho"
+
+msgid "Explore Jozi Pulse"
+msgstr "Hlola i-Jozi Pulse"
+
+msgid "Explore all reports"
+msgstr "Hlola yoke imibiko"
+
+msgid "Explore community reports"
+msgstr "Hlola imibiko yomphakathi"
+
+msgid "Explore the map"
+msgstr "Hlola imepe"
+
+msgid "FOLLOW"
+msgstr "LANDELA"
+
+msgid "Files are sent when you submit the form."
+msgstr "Amafayili athunyelwa nawuthumela iforomo."
+
+msgid "Filter your reports"
+msgstr "Hlunga imibiko yakho"
+
+msgid "Find a report"
+msgstr "Thola umbiko"
+
+msgid "Find address on map"
+msgstr "Thola isiphande emephini"
+
+msgid "Find by reference"
+msgstr "Rhubhulula ngereferensi"
+
+msgid "Find report"
+msgstr "Thola umbiko"
+
+msgid "Finding your location…"
+msgstr "Kurhubhululwa indawo okiyo…"
+
+msgid "Following up"
+msgstr "Ukulandelela"
+
+msgid "For the place we call home"
+msgstr "Ngendawo esiyibiza ngekhaya"
+
+msgid "Gas"
+msgstr "Igesi"
+
+msgid "General services team"
+msgstr "Isiqhema semisebenzi ejayelekileko"
+
+msgid "Give your report a short title and tell us anything the photo does not show."
+msgstr "Nika umbiko wakho isihloko esifitjhani bese usitjela okungatjengiswa sithombe."
+
+msgid "Give your report a title of at least 5 characters."
+msgstr "Nika umbiko wakho isihloko esinamatshwayo angasenani ama-5."
+
+msgid "Go to home"
+msgstr "Iya ekhasini lokuthoma"
+
+msgid "Good neighbours."
+msgstr "Abomakhelwana abahle."
+
+msgid "Has this issue been fixed?"
+msgstr "Umraro lo sele ulungisiwe na?"
+
+msgid "Have a reference? Look up its latest progress here."
+msgstr "Unayo ireferensi? Hlola iragelophambili layo lamva lapha."
+
+msgid "Help"
+msgstr "Isizo"
+
+msgid "Help & privacy"
+msgstr "Isizo nekuba yifihlo"
+
+msgid "Hide map"
+msgstr "Fihla imepe"
+
+msgid "High"
+msgstr "Kuphezulu"
+
+msgid "Home"
+msgstr "Ekhaya"
+
+msgid "How do I report an issue?"
+msgstr "Ngiwubika njani umraro?"
+
+msgid "How does sign-in work?"
+msgstr "Ukungena kusebenza njani?"
+
+msgid "How it works"
+msgstr "Kusebenza njani"
+
+msgid "In progress"
+msgstr "Umsebenzi usaragela phambili"
+
+msgid "Is FixIt Jozi the municipality?"
+msgstr "I-FixIt Jozi ngumasipala na?"
+
+msgid "Issue categories"
+msgstr "Imikhakha yemiraro"
+
+msgid "Issue details"
+msgstr "Imininingwana yomraro"
+
+msgid "Issue, street or reference"
+msgstr "Umraro, isitrada namkha ireferensi"
+
+msgid "Just browsing? Explore reports"
+msgstr "Uyabuka nje? Hlola imibiko"
+
+msgid "Keep faces, number plates and private information out of your photo."
+msgstr "Ungafaki ubuso, iinomboro zeenkoloyi nemininingwana eyifihlo esithombeni sakho."
+
+msgid "Keep the description under 5,000 characters."
+msgstr "Gcina ihlathululo inamatshwayo angaphasi kwe-5,000."
+
+msgid "Keep track of your reports"
+msgstr "Landela imibiko yakho"
+
+msgid "Know what happens next."
+msgstr "Yazi okulandelako."
+
+msgid "Language"
+msgstr "Ilimi"
+
+msgid "Latitude"
+msgstr "Ilathithudi"
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Ilathithudi kufanele ibe hlangana kuka -90 no-90."
+
+msgid "Link copied"
+msgstr "Isixhumanisi sikopululiwe"
+
+msgid "Local testing: your code appears in the server terminal."
+msgstr "Ukuhlola kwalapha: ikhowudi yakho ivela kutheminali yeseva."
+
+msgid "Location"
+msgstr "Indawo"
+
+msgid "Location is unavailable. Enter an address or coordinates instead."
+msgstr "Indawo ayitholakali. Faka isiphande namkha amakhodineyithi."
+
+msgid "Location pin added. You can adjust it on the map."
+msgstr "Itshwayo lendawo lifakiwe. Ungalikhambisa emephini."
+
+msgid "Logged"
+msgstr "Ubulungiwe"
+
+msgid "Logged: your report has been saved."
+msgstr "Ubulungiwe: umbiko wakho ubulungiwe."
+
+msgid "Longitude"
+msgstr "Ilongithudi"
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Ilongithudi kufanele ibe hlangana kuka -180 no-180."
+
+msgid "Looking good. Ready to send?"
+msgstr "Kubukeka kuhle. Sele ukulungele ukuthumela?"
+
+msgid "Low"
+msgstr "Kuphasi"
+
+msgid "Low: routine maintenance. Medium: disrupting daily use. High: a serious hazard."
+msgstr "Kuphasi: ukutlhogonyelwa okujayelekileko. Kuphakathi: kuthikazisa ukusetjenziswa kwamalanga woke. Kuphezulu: ingozi ekulu."
+
+msgid "Map of Midrand reports"
+msgstr "Imepe yemibiko yeMidrand"
+
+msgid "Marked resolved"
+msgstr "Utshwaywe njengolungisiweko"
+
+msgid "Medium"
+msgstr "Kuphakathi"
+
+msgid "Meet Jozi Pulse"
+msgstr "Yazi i-Jozi Pulse"
+
+msgid "Midrand neighbourhood"
+msgstr "Indawo yeMidrand"
+
+msgid "Midrand neighbourhoods"
+msgstr "Iindawo zeMidrand"
+
+msgid "Mobile number"
+msgstr "Inomboro yeselifowuni"
+
+msgid "More questions, answered"
+msgstr "Iimpendulo zeminye imibuzo"
+
+msgid "More specific issue"
+msgstr "Umraro onqophileko"
+
+msgid "Most supported"
+msgstr "Usekelwa khulu"
+
+msgid "My reports"
+msgstr "Imibiko yami"
+
+msgid "Nearby reports could not load. You can continue reporting or browse Jozi Pulse."
+msgstr "Imibiko eseduze ayikavuleki. Ungaragela phambili nokubika namkha uhlole i-Jozi Pulse."
+
+msgid "Neighbourhood"
+msgstr "Indawo yangekhenu"
+
+msgid "New report"
+msgstr "Umbiko omutjha"
+
+msgid "Newest first"
+msgstr "Emitjha kokuthoma"
+
+msgid "Next"
+msgstr "Okulandelako"
+
+msgid "No matching open reports found. You can continue with yours."
+msgstr "Akukho imibiko evulekile efanako etholakeleko. Ungaragela phambili nowakho."
+
+msgid "No matching options."
+msgstr "Akukho okukhambelanako."
+
+msgid "No nearby matches. Keep your address or place a pin yourself."
+msgstr "Akukho okukhambelanako eduze. Bulunga isiphande sakho namkha ubeke itshwayo ngokwakho."
+
+msgid "No original photo. See the report description above."
+msgstr "Akukho isithombe sokuthoma. Qala ihlathululo yombiko ngehla."
+
+msgid "No reports in this area yet."
+msgstr "Akukabi nemibiko endaweni le."
+
+msgid "No reports in this queue."
+msgstr "Akukho imibiko erhelweni leli."
+
+msgid "No reports in this view."
+msgstr "Akukho imibiko kilokhu okuqalako."
+
+msgid "No reports match your filters."
+msgstr "Akukho imibiko ekhambelana neenhlungi zakho."
+
+msgid "No reports yet."
+msgstr "Akukabi nemibiko."
+
+msgid "Not added"
+msgstr "Akukafakwa"
+
+msgid "Oldest first"
+msgstr "Emidala kokuthoma"
+
+msgid "One file"
+msgstr "Ifayili linye"
+
+msgid "One simple place to report an issue and follow what happens next."
+msgstr "Indawo yinye elula yokubika umraro nokulandela okwenzeka ngemva kwalokho."
+
+msgid "Open"
+msgstr "Uvulekile"
+
+msgid "Open map"
+msgstr "Vula imepe"
+
+msgid "Original report evidence"
+msgstr "Ubufakazi bombiko wokuthoma"
+
+msgid "Page"
+msgstr "Ikhasi"
+
+msgid "Parks"
+msgstr "Amaphaga"
+
+msgid "Parks team"
+msgstr "Isiqhema samaphaga"
+
+msgid "Pause motion"
+msgstr "Jamisa ukusikinyeka"
+
+msgid "Photo"
+msgstr "Isithombe"
+
+msgid "Photo & voice note"
+msgstr "Isithombe nomlayezo welizwi"
+
+msgid "Photo attached"
+msgstr "Isithombe sinamathiselwe"
+
+msgid "Photos: JPEG, PNG or WebP, up to 5 MB."
+msgstr "Iinthombe: JPEG, PNG namkha WebP, kufika ku-5 MB."
+
+msgid "Please check the highlighted fields."
+msgstr "Sibawa uhlole iinkhala eziveziweko."
+
+msgid "Please select any attachments again."
+msgstr "Sibawa ukhethe iinamathiselo godu."
+
+msgid "Please wait 60 seconds before requesting another code."
+msgstr "Sibawa ulinde imizuzwana ema-60 ngaphambi kokubawa enye ikhowudi."
+
+msgid "Post a status update"
+msgstr "Thumela ubujamo obutjha"
+
+msgid "Prefer to leave a voice note?"
+msgstr "Ukhetha ukutjhiya umlayezo welizwi?"
+
+msgid "Previous"
+msgstr "Okudlulileko"
+
+msgid "Privacy information"
+msgstr "Imininingwana yokuba yifihlo"
+
+msgid "Project team"
+msgstr "Isiqhema sephrojekthi"
+
+msgid "Proof of Repair"
+msgstr "Ubufakazi bokulungisa"
+
+msgid "Provide both latitude and longitude, or leave both blank."
+msgstr "Faka kokubili ilathithudi nelongithudi, namkha ukutjhiye kokubili kunganalitho."
+
+msgid "Public update note"
+msgstr "Umlayezo wobujamo obutjha obonwa mphakathi"
+
+msgid "Put it on the map."
+msgstr "Kubeke emephini."
+
+msgid "REPORT"
+msgstr "BIKA"
+
+msgid "Ready to send"
+msgstr "Kulungele ukuthunyelwa"
+
+msgid "Record a voice note"
+msgstr "Rekhoda umlayezo welizwi"
+
+msgid "Record the completed repair"
+msgstr "Tlola ukulungiswa okuphelileko"
+
+msgid "Recorded repair evidence"
+msgstr "Ubufakazi bokulungisa oburekhodiweko"
+
+msgid "Recorded repair evidence."
+msgstr "Ubufakazi bokulungisa oburekhodiweko."
+
+msgid "Recording is unavailable. Upload audio or type a description."
+msgstr "Ukurekhoda akutholakali. Faka itjhada namkha utlole ihlathululo."
+
+msgid "Recording… Tap Stop when you are done."
+msgstr "Kuyarekhodwa… Thinta Jamisa nawuqedileko."
+
+msgid "Reduced motion enabled"
+msgstr "Ukuphungulwa kokusikinyeka kuvunyelwe"
+
+msgid "Reference number"
+msgstr "Inomboro yereferensi"
+
+msgid "Refresh reports"
+msgstr "Vuselela imibiko"
+
+msgid "Remove selected file"
+msgstr "Susa ifayili elikhethiweko"
+
+msgid "Reopened for further work"
+msgstr "Uvulwe godu bona umsebenzi uragele phambili"
+
+msgid "Repair evidence"
+msgstr "Ubufakazi bokulungisa"
+
+msgid "Repair evidence recorded"
+msgstr "Ubufakazi bokulungisa burekhodiwe"
+
+msgid "Repair photo recorded by project staff"
+msgstr "Isithombe sokulungisa esirekhodwe basebenzi bephrojekthi"
+
+msgid "Report"
+msgstr "Umbiko"
+
+msgid "Report an issue"
+msgstr "Bika umraro"
+
+msgid "Report another issue"
+msgstr "Bika omunye umraro"
+
+msgid "Report progress"
+msgstr "Iragelophambili lombiko"
+
+msgid "Report queue"
+msgstr "Irhelo lemibiko"
+
+msgid "Report received"
+msgstr "Umbiko wamukelwe"
+
+msgid "Report steps"
+msgstr "Amagadango wokubika"
+
+msgid "Report what needs attention"
+msgstr "Bika okutlhoga ukutjhejwa"
+
+msgid "Reporting"
+msgstr "Ukubika"
+
+msgid "Reports are saved in FixIt Jozi and are not automatically sent to the City."
+msgstr "Imibiko ibulungwa ku-FixIt Jozi begodu ayithunyelwa eDorobheni ngokuzenzakalela."
+
+msgid "Reports by category"
+msgstr "Imibiko ngokwemikhakha"
+
+msgid "Reports submitted"
+msgstr "Imibiko ethunyelweko"
+
+msgid "Request a new code in this browser first."
+msgstr "Thoma ngokubawa ikhowudi etja kulesiphequluli."
+
+msgid "Request another code"
+msgstr "Bawa enye ikhowudi"
+
+msgid "Requesting code…"
+msgstr "Kubawa ikhowudi…"
+
+msgid "Required unless you add a location pin or coordinates."
+msgstr "Kuyatlhogeka ngaphandle kwalokha ufaka itshwayo lendawo namkha amakhodineyithi."
+
+msgid "Resident confirmed"
+msgstr "Umhlali uqinisekisile"
+
+msgid "Resident confirmed this repair."
+msgstr "Umhlali uqinisekisile ukulungiswa lokhu."
+
+msgid "Resident feedback"
+msgstr "Umbono womhlali"
+
+msgid "Resolved"
+msgstr "Ulungisiwe"
+
+msgid "Responsible project team"
+msgstr "Isiqhema sephrojekthi esiziphendulelako"
+
+msgid "Responsible staff"
+msgstr "Abasebenzi abaziphendulelako"
+
+msgid "Responsible staff member"
+msgstr "Isisebenzi esiziphendulelako"
+
+msgid "Restore saved draft"
+msgstr "Buyisa umtlolo wokuthoma obulungiweko"
+
+msgid "Review"
+msgstr "Hlola"
+
+msgid "Roads"
+msgstr "Iindlela"
+
+msgid "Roads & traffic team"
+msgstr "Isiqhema seendlela nethrafikhi"
+
+msgid "SPOT"
+msgstr "BONA"
+
+msgid "Save changes"
+msgstr "Bulunga amatjhuguluko"
+
+msgid "Save neighbourhood"
+msgstr "Bulunga indawo yangekhenu"
+
+msgid "Save repair evidence"
+msgstr "Bulunga ubufakazi bokulungisa"
+
+msgid "Save text draft & exit"
+msgstr "Bulunga umtlolo wokuthoma bese uyaphuma"
+
+msgid "Save update"
+msgstr "Bulunga imininingwana emitjha"
+
+msgid "Saved attachment"
+msgstr "Isinamathiselo esibulungiweko"
+
+msgid "Saved draft discarded."
+msgstr "Umtlolo wokuthoma obulungiweko ulahliwe."
+
+msgid "Saved with your reference number."
+msgstr "Kubulungiwe nenomboro yakho yereferensi."
+
+msgid "Saving your support…"
+msgstr "Kubulungwa isekelo lakho…"
+
+msgid "Search"
+msgstr "Rhubhulula"
+
+msgid "Search by issue, place or reference"
+msgstr "Rhubhulula ngomraro, indawo namkha ireferensi"
+
+msgid "Search community reports"
+msgstr "Rhubhulula imibiko yomphakathi"
+
+msgid "Search languages"
+msgstr "Rhubhulula amalimi"
+
+msgid "Search reports"
+msgstr "Rhubhulula imibiko"
+
+msgid "Searching around Midrand…"
+msgstr "Kurhubhululwa eMidrand…"
+
+msgid "See a problem."
+msgstr "Bona umraro."
+
+msgid "See what is happening nearby."
+msgstr "Bona okwenzekako eduze."
+
+msgid "See your neighbourhood on the map."
+msgstr "Bona indawo yangekhenu emephini."
+
+msgid "Select a team"
+msgstr "Khetha isiqhema"
+
+msgid "Select an option"
+msgstr "Khetha kunye"
+
+msgid "Select audio file"
+msgstr "Khetha ifayili letjhada"
+
+msgid "Select photo"
+msgstr "Khetha isithombe"
+
+msgid "Select the issue location"
+msgstr "Khetha indawo yomraro"
+
+msgid "Send report"
+msgstr "Thumela umbiko"
+
+msgid "Sending your report…"
+msgstr "Kuthunyelwa umbiko wakho…"
+
+msgid "Share on WhatsApp"
+msgstr "Yabelana ku-WhatsApp"
+
+msgid "Show map"
+msgstr "Tjengisa imepe"
+
+msgid "Show me how it works"
+msgstr "Ngitjengise bona kusebenza njani"
+
+msgid "Show on map"
+msgstr "Tjengisa emephini"
+
+msgid "Show us what you spotted."
+msgstr "Sitjengise okubonileko."
+
+msgid "Show what you see."
+msgstr "Tjengisa okubonako."
+
+msgid "Sign in"
+msgstr "Ngena"
+
+msgid "Sign in to support"
+msgstr "Ngena bona usekele"
+
+msgid "Sign in with a code"
+msgstr "Ngena ngekhowudi"
+
+msgid "Sign in with your mobile number. No password to remember."
+msgstr "Ngena ngenomboro yakho yeselifowuni. Akukho iphasiwedi okufanele uyikhumbule."
+
+msgid "Sign out"
+msgstr "Phuma"
+
+msgid "Similar category in your chosen neighbourhood; distance unknown."
+msgstr "Umkhakha ofanako endaweni oyikhethileko; ibanga alaziwa."
+
+msgid "Six digits entered. Choose Verify to continue."
+msgstr "Amadijithi asithandathu afakiwe. Khetha Qinisekisa bona uragele phambili."
+
+msgid "Skip to content"
+msgstr "Yeqela kokumumethweko"
+
+msgid "Someone may have spotted it too."
+msgstr "Omunye kungenzeka bona ukubonile naye."
+
+msgid "Something needs attention? Start here."
+msgstr "Kukhona okutlhoga ukutjhejwa? Thoma lapha."
+
+msgid "Sort by"
+msgstr "Hlela ngokuya nge"
+
+msgid "Staff sign in"
+msgstr "Ukungena kwabasebenzi"
+
+msgid "Staff workspace"
+msgstr "Indawo yokusebenzela yabasebenzi"
+
+msgid "Start a new report and try again."
+msgstr "Thoma umbiko omutjha bese ulinga godu."
+
+msgid "Start a report"
+msgstr "Thoma umbiko"
+
+msgid "Status"
+msgstr "Ubujamo"
+
+msgid "Still a problem? Change your response"
+msgstr "Kusesemraro? Tjhugulula ipendulo yakho"
+
+msgid "Still needs attention"
+msgstr "Kusatlhoga ukutjhejwa"
+
+msgid "Stop recording"
+msgstr "Jamisa ukurekhoda"
+
+msgid "Stop your voice recording before continuing."
+msgstr "Jamisa ukurekhoda ilizwi lakho ngaphambi kokuragela phambili."
+
+msgid "Street address or landmark"
+msgstr "Isiphande sesitrada namkha itshwayo lendawo"
+
+msgid "Support & open this report"
+msgstr "Sekela bese uvula umbiko lo"
+
+msgid "Support this report"
+msgstr "Sekela umbiko lo"
+
+msgid "Support your community"
+msgstr "Sekela umphakathi wakho"
+
+msgid "Supported"
+msgstr "Usekelwe"
+
+msgid "Take a look"
+msgstr "Qala"
+
+msgid "Tap the map to place or move the pin."
+msgstr "Thinta imepe bona ubeke namkha ukhambise itshwayo."
+
+msgid "Text draft saved. Attachments are not saved."
+msgstr "Umtlolo wokuthoma ubulungiwe. Iinamathiselo azikabulungwa."
+
+msgid "That code is incorrect. Check the code and try again."
+msgstr "Ikhowudi leyo ayikalungi. Hlola ikhowudi bese ulinga godu."
+
+msgid "The project team reviews the next steps."
+msgstr "Isiqhema sephrojekthi sihlola amagadango alandelako."
+
+msgid "The report is already being reviewed."
+msgstr "Umbiko sele uyahlolwa."
+
+msgid "The reporting process"
+msgstr "Ikambiso yokubika"
+
+msgid "The right place."
+msgstr "Indawo efaneleko."
+
+msgid "The useful details."
+msgstr "Imininingwana elisizo."
+
+msgid "The whole process, explained"
+msgstr "Yoke ikambiso ihlathululiwe"
+
+msgid "These are suggestions. You can support an existing issue or continue if yours is different."
+msgstr "Le mibono. Ungasekela umraro osele ubikiwe namkha uragele phambili nange wakho uhlukile."
+
+msgid "This account is inactive. Contact the app administrator."
+msgstr "I-akhawunti le ayisebenzi. Thintana nomphathi we-app."
+
+msgid "This code has expired or is no longer valid. Request a new code."
+msgstr "Isikhathi sekhowudi le siphelile namkha ayisasebenzi. Bawa ikhowudi etja."
+
+msgid "This file cannot be used. Choose another file."
+msgstr "Ifayili leli angeze lasetjenziswa. Khetha elinye ifayili."
+
+msgid "Title"
+msgstr "Isihloko"
+
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Iimbawo zekhowudi zinengi khulu. Sibawa ulinge godu ngemva kwe-iri."
+
+msgid "Traffic lights"
+msgstr "Amarobhothi"
+
+msgid "Transport"
+msgstr "Iinthuthi"
+
+msgid "Transport team"
+msgstr "Isiqhema seenthuthi"
+
+msgid "Try the first step"
+msgstr "Linga igadango lokuthoma"
+
+msgid "Type or paste your six-digit code."
+msgstr "Tlola namkha unamathisele ikhowudi yakho yamadijithi asithandathu."
+
+msgid "Up to 10 MB"
+msgstr "Kufika ku-10 MB"
+
+msgid "Up to 5 MB"
+msgstr "Kufika ku-5 MB"
+
+msgid "Update history"
+msgstr "Umlando wamatjhuguluko"
+
+msgid "Updates for you"
+msgstr "Imininingwana emitjha yakho"
+
+msgid "Urgency"
+msgstr "Ukurhaba"
+
+msgid "Use a South African number, for example 082 123 4567."
+msgstr "Sebenzisa inomboro yeSewula Afrika, isibonelo 082 123 4567."
+
+msgid "Use at least 5 characters for the title."
+msgstr "Sebenzisa okungasenani amatshwayo ama-5 esihlokweni."
+
+msgid "Use my location"
+msgstr "Sebenzisa indawo engikiyo"
+
+msgid "Verification code"
+msgstr "Ikhowudi yokuqinisekisa"
+
+msgid "Verify & sign in"
+msgstr "Qinisekisa bese uyangena"
+
+msgid "View My reports"
+msgstr "Qala Imibiko yami"
+
+msgid "View all reports"
+msgstr "Qala yoke imibiko"
+
+msgid "View progress"
+msgstr "Qala iragelophambili"
+
+msgid "View report"
+msgstr "Qala umbiko"
+
+msgid "View saved attachment"
+msgstr "Qala isinamathiselo esibulungiweko"
+
+msgid "Voice note"
+msgstr "Umlayezo welizwi"
+
+msgid "Voice note attached"
+msgstr "Umlayezo welizwi unamathiselwe"
+
+msgid "Voice note attached. Listen before sending."
+msgstr "Umlayezo welizwi unamathiselwe. Lalela ngaphambi kokuthumela."
+
+msgid "Waiting for the first staff update."
+msgstr "Kulindelwe imininingwana emitjha yokuthoma yabasebenzi."
+
+msgid "Waste & refuse"
+msgstr "Iinzibi"
+
+msgid "Waste & refuse team"
+msgstr "Isiqhema seenzibi"
+
+msgid "Water & sanitation"
+msgstr "Amanzi nokuhlwengiswa kwendle"
+
+msgid "Water & sanitation team"
+msgstr "Isiqhema samanzi nokuhlwengiswa kwendle"
+
+msgid "We couldn’t find that report."
+msgstr "Asikawutholi umbiko loyo."
+
+msgid "Welcome back."
+msgstr "Siyakwamukela godu."
+
+msgid "Welcome to FixIt Jozi"
+msgstr "Siyakwamukela ku-FixIt Jozi"
+
+msgid "Welcome to your neighbourhood."
+msgstr "Siyakwamukela endaweni yangekhenu."
+
+msgid "What happens to a draft?"
+msgstr "Kwenzekani emtlolweni wokuthoma?"
+
+msgid "What has changed?"
+msgstr "Khuyini okutjhugulukileko?"
+
+msgid "What have you spotted?"
+msgstr "Uboneni?"
+
+msgid "What if I lose my internet connection?"
+msgstr "Kwenzekani nangilahlekelwa kukuthintana nge-inthanethi?"
+
+msgid "What if someone has already reported it?"
+msgstr "Kwenzekani nange omunye sele akubikile?"
+
+msgid "What information is public?"
+msgstr "Ngiyiphi imininingwana ebonwa mphakathi?"
+
+msgid "What needs attention?"
+msgstr "Khuyini okutlhoga ukutjhejwa?"
+
+msgid "What was repaired?"
+msgstr "Khuyini okulungisiweko?"
+
+msgid "Where can I see my reports?"
+msgstr "Ngingayibona kuphi imibiko yami?"
+
+msgid "Where did you spot it?"
+msgstr "Ukubone kuphi?"
+
+msgid "Who can see my information?"
+msgstr "Ngubani ongabona imininingwana yami?"
+
+msgid "Yes, it’s fixed"
+msgstr "Iye, ulungisiwe"
+
+msgid "You are offline. Reconnect before sending your report."
+msgstr "Awukathintani ne-inthanethi. Thintana godu ngaphambi kokuthumela umbiko wakho."
+
+msgid "You are signed in. Welcome to FixIt Jozi."
+msgstr "Ungenile. Siyakwamukela ku-FixIt Jozi."
+
+msgid "You can explain the specific problem in the next step."
+msgstr "Ungahlathulula umraro onqophileko egadangweni elilandelako."
+
+msgid "You can move the pin if the problem is somewhere else."
+msgstr "Ungakhambisa itshwayo nange umraro ukwenye indawo."
+
+msgid "You confirmed this issue is fixed."
+msgstr "Uqinisekisile bona umraro lo ulungisiwe."
+
+msgid "You have a saved text draft."
+msgstr "Unomtlolo wokuthoma obulungiweko."
+
+msgid "You have been signed out."
+msgstr "Uphumile."
+
+msgid "Your Midrand."
+msgstr "I-Midrand yakho."
+
+msgid "Your code is valid for 5 minutes."
+msgstr "Ikhowudi yakho isebenza imizuzu emi-5."
+
+msgid "Your development code is in the Django terminal. No SMS is sent."
+msgstr "Ikhowudi yakho yokuhlola ikutheminali ye-Django. Akukho i-SMS ethunyelwako."
+
+msgid "Your feedback is saved in the update history."
+msgstr "Umbono wakho ubulungwe emlandweni wamatjhuguluko."
+
+msgid "Your neighbourhood"
+msgstr "Indawo yangekhenu"
+
+msgid "Your neighbourhood. Your voice."
+msgstr "Indawo yangekhenu. Ilizwi lakho."
+
+msgid "Your number stays private"
+msgstr "Inomboro yakho ihlala iyifihlo"
+
+msgid "Your phone number stays private."
+msgstr "Inomboro yakho yefowuni ihlala iyifihlo."
+
+msgid "Your privacy"
+msgstr "Ukuba yifihlo kwakho"
+
+msgid "Your reference is"
+msgstr "Ireferensi yakho ngu"
+
+msgid "Your report and attachments will be public. Your phone number stays private."
+msgstr "Umbiko wakho neenamathiselo kuzokubonwa mphakathi. Inomboro yakho yefowuni ihlala iyifihlo."
+
+msgid "Your report changes were saved."
+msgstr "Amatjhuguluko wombiko wakho abulungiwe."
+
+msgid "Your report has been reopened."
+msgstr "Umbiko wakho uvulwe godu."
+
+msgid "Your report is in. Thank you!"
+msgstr "Umbiko wakho ungenile. Siyathokoza!"
+
+msgid "Your reports, all together."
+msgstr "Yoke imibiko yakho ndawonye."
+
+msgid "Your reports. Every update. One place."
+msgstr "Imibiko yakho. Yoke imininingwana emitjha. Indawo yinye."
+
+msgid "Your saved photo is kept unless you choose a replacement."
+msgstr "Isithombe sakho esibulungiweko siyasala ngaphandle kwalokha ukhetha esinye."
+
+msgid "Your saved voice note is kept unless you upload another."
+msgstr "Umlayezo wakho welizwi obulungiweko uyasala ngaphandle kwalokha ufaka omunye."
+
+msgid "Your selected report photo"
+msgstr "Isithombe sombiko osikhethileko"
+
+msgid "Your text draft saves on this device."
+msgstr "Umtlolo wakho wokuthoma ubulungwa kilomtjhini."
+
+msgid "Your words work too."
+msgstr "Amagama wakho nawo ayasebenza."
+
+msgid "awaiting resolution"
+msgstr "kulindelwe isisombululo"
+
+msgid "community members supporting this report"
+msgstr "amalunga womphakathi asekela umbiko lo"
+
+msgid "for Midrand."
+msgstr "ngeMidrand."
+
+msgid "matching reports"
+msgstr "imibiko ekhambelanako"
+
+msgid "metres away"
+msgstr "amamitha ukusuka lapha"
+
+msgid "open across Midrand"
+msgstr "evulekile kiyo yoke iMidrand"
+
+msgid "open in your neighbourhood"
+msgstr "evulekile endaweni yangekhenu"
+
+msgid "repairs for you to review"
+msgstr "ukulungiswa okufanele ukuhlole"
+
+msgid "reports have a location pin."
+msgstr "imibiko inetshwayo lendawo."
+
+msgid "resident-confirmed repairs"
+msgstr "ukulungiswa okuqinisekiswe bahlali"
+
+msgid "your open reports"
+msgstr "imibiko yakho evulekile"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Automatic"
+msgstr "Ngokuzenzakalelako"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Light"
+msgstr "Ukukhanya"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Dark"
+msgstr "Ubumnyama"

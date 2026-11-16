@@ -1,0 +1,6 @@
+{% load static i18n %}
+<div class="process-cards">
+  <article class="process-card process-cyan"><div class="process-card-art">{% include 'core/_civic_visual.html' with variant='capture' %}</div><span class="process-number">01 / {% translate 'SPOT' %}</span><h3>{% translate 'Show what you see.' %}</h3><p>{% translate 'Take a photo, leave a voice note or write a few words. A small detail can tell a useful story.' %}</p></article>
+  <article class="process-card process-peach"><div class="process-card-art">{% include 'core/_civic_visual.html' with variant='location' %}</div><span class="process-number">02 / {% translate 'REPORT' %}</span><h3>{% translate 'Put it on the map.' %}</h3><p>{% translate 'Confirm the location, choose a category and send. You get a reference as soon as your report is saved.' %}</p></article>
+  <article class="process-card process-lime"><div class="process-card-art">{% include 'core/_civic_visual.html' with variant='progress' %}</div><span class="process-number">03 / {% translate 'FOLLOW' %}</span><h3>{% translate 'Keep the story moving.' %}</h3><p>{% translate 'Follow recorded updates in My reports. When an issue is marked fixed, tell us if the repair has worked.' %}</p></article>
+</div>
