@@ -1,11 +1,11 @@
-# FixIt Jozi iteration history
+﻿# FixIt Jozi iteration history
 
 Keep one entry per completed iteration. Record the behavior, schema changes and
 actual validation. Regenerate [ERD.md](ERD.md) when models change, then run
 `python manage.py export_erd --check`. Iterations without a schema change still
 get a log entry; the ERD remains unchanged when it already matches the models.
 
-## 001 — Administrator priority assessment — 25 October 2026
+## 001 â€” Administrator priority assessment â€” 25 October 2026
 
 - Residents describe the issue and its impact. They no longer select priority.
   New reports await assessment; administrators choose Low, Medium or High in
@@ -30,7 +30,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   SVG diagrams were visually reviewed. Live hosting and external delivery were
   outside these local checks.
 
-## 002 — Community verification and repair-team workspace — 25 October 2026
+## 002 â€” Community verification and repair-team workspace â€” 25 October 2026
 
 - Neighbours can record, refresh or withdraw a recent still-here observation,
   independently of report support and the reporter's repair confirmation.
@@ -55,7 +55,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   pending translation; offline uploads and physical-location verification are
   outside this iteration.
 
-## 003 — Administrator analytics and QR assets — 25 October 2026
+## 003 â€” Administrator analytics and QR assets â€” 25 October 2026
 
 - Administrator-only analytics show current workloads, backlog age, oldest open
   reports, repeated reporting patterns and recorded mean/median resolution times.
@@ -82,7 +82,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   the updated reporting diagram were visually reviewed. Physical on-site labels
   and live deployment were outside these local checks.
 
-## 004 — Full offline drafts — 26 October 2026
+## 004 â€” Full offline drafts â€” 26 October 2026
 
 - Browser drafts now preserve text, location, three pictures and recordings,
   including saved evidence used during owner edits. A generic cached reporting
@@ -111,7 +111,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   reporting ERD were visually reviewed. Physical devices, private-mode storage
   guarantees and browser-closed delivery remain outside these checks.
 
-## 005 — Johannesburg palette and clearer feedback — 26 October 2026
+## 005 â€” Johannesburg palette and clearer feedback â€” 26 October 2026
 
 - Public and role portals share yellow, black and white with blue accents.
   Application SVG illustrations and shared controls follow the palette; labels
@@ -150,7 +150,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   escaped notification text, and readable deletion text/buttons. The related
   31 control, repair-experience and ERD tests pass again after the admin skin.
 
-## 006 — Lower data use, accessible controls and remembered themes — 26 October 2026
+## 006 â€” Lower data use, accessible controls and remembered themes â€” 26 October 2026
 
 - New resident and repair pictures are prepared locally before upload: sources
   up to 20 MB, a 1600px long edge and a smaller quality-80 JPEG where useful.
@@ -192,7 +192,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   pass. Fluent-speaker, physical-device and assistive-technology reviews remain
   outside these local browser checks; no full WCAG conformance is claimed.
 
-## 007 — Dark-mode visual correction — 26 October 2026
+## 007 â€” Dark-mode visual correction â€” 26 October 2026
 
 - Replaced large olive panels and harsh card outlines with neutral charcoal
   surfaces. Page, cards, raised menus and inset fields/uploads have distinct
@@ -218,7 +218,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   reviewed. No backend behavior changed; the full unit suite was not repeated
   for this styling correction.
 
-## 008 — Clearer sign-in, location and reporting stages — 27 October 2026
+## 008 â€” Clearer sign-in, location and reporting stages â€” 27 October 2026
 
 - Removed the terminal-delivery notice and request-success toast from the OTP
   screen, and kept the team sign-in link off the code-entry stage. Added a
@@ -261,7 +261,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   and whitespace checks passed. External geocoding coverage and live SMS delivery
   are not exercised by the isolated provider/browser fixtures.
 
-## 009 — Visible illustration animations — 27 October 2026
+## 009 â€” Visible illustration animations â€” 27 October 2026
 
 - Replaced the easy-to-miss load-time fades with moving icon compositions:
   floating cards and orbit icons, pin bounce, camera motion, ripple rings,
@@ -280,7 +280,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   ERD check and whitespace checks passed. The full unit suite was not repeated
   for this CSS/JavaScript presentation change.
 
-## 010 — Illustrated reporting scenes — 27 October 2026
+## 010 â€” Illustrated reporting scenes â€” 27 October 2026
 
 - Replaced the repeated floating icon card with four original vector scenes,
   informed by the My Smart City and Snap Send Solve references: neighbourhood
@@ -306,7 +306,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   checks passed. No new translatable copy; coverage remains 600 marked messages.
   Full unit tests were not repeated for this presentation-only iteration.
 
-## 011 — Explicit Platform Administrator access — 14 November 2026
+## 011 â€” Explicit Platform Administrator access â€” 14 November 2026
 
 - Added a separate technical workspace at `/platform/` with local database and
   configured-storage checks, privacy-safe security activity counts, read-only
@@ -343,7 +343,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   routing, internal due-date targets, backups, uptime monitoring and external COJ
   integrations remain unavailable or unconfigured; no official claims are made.
 
-## 012 — Department routing and operational configuration — 14 November 2026
+## 012 â€” Department routing and operational configuration â€” 14 November 2026
 
 - Added configurable service departments and category responsibility, optional
   department links for workers and reports, and an administrator routing action
@@ -376,7 +376,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   drafts awaiting fluent-speaker review; no official geography, SLA or dispatch
   integration is asserted.
 
-## 013 — Separate COJ operations from system administration — 14 November 2026
+## 013 â€” Separate COJ operations from system administration â€” 14 November 2026
 
 - Split the workspaces and server permissions. COJ Administrators retain report
   assessment, prioritisation, assignment, operational analytics and read-only
@@ -409,7 +409,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   audit and `git diff --check` passed. The test database applied both migrations;
   the configured development database was not migrated or modified.
 
-## 014 — System Administrator workspace redesign — 15 November 2026
+## 014 â€” System Administrator workspace redesign â€” 15 November 2026
 
 - Reorganized the explicit System Administrator workspace into five destinations:
   Overview, People & Access, Organisation, System & Security, and Settings. The
@@ -437,7 +437,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   smoke passed account creation, first-login password change, worker job
   completion, resident confirmation, and administrator deactivation.
 
-## 015 — System Administrator implementation audit — 15 November 2026
+## 015 â€” System Administrator implementation audit â€” 15 November 2026
 
 - Added a dedicated audit page documenting the System Administrator role
   boundary, five-section navigation, page inventory, governance safeguards,
@@ -451,7 +451,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   passed. Application tests were not rerun for this documentation-only update;
   the stated test and browser-smoke results are from iteration 014.
 
-## 016 — Remove redundant System Administrator sidebar menu — 16 November 2026
+## 016 â€” Remove redundant System Administrator sidebar menu â€” 16 November 2026
 
 - Removed the **Account & appearance** disclosure from the System Administrator
   sidebar and deleted its unused popover styles. The theme control remains in
@@ -463,7 +463,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   passed. Browser and Django tests were not rerun for this small navigation-only
   change.
 
-## 017 — Give monitoring entries dedicated pages — 16 November 2026
+## 017 â€” Give monitoring entries dedicated pages â€” 16 November 2026
 
 - Removed Performance and Application errors status panels from the System
   health page. Their System & Security navigation entries now open dedicated
@@ -475,7 +475,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   `manage.py export_erd --check`, and `git diff --check`. Django/browser tests
   were not run for this presentation and routing change.
 
-## 018 — Remove duplicate audit navigation link — 16 November 2026
+## 018 â€” Remove duplicate audit navigation link â€” 16 November 2026
 
 - Removed the duplicate **Account activity** link from People & Access. The
   single Audit logs destination remains under System & Security and continues
@@ -487,7 +487,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   Account activity link; `git diff --check` passed. Django and browser tests
   were not run for this navigation-only change.
 
-## 019 — Source-backed System & Security investigation — 16 November 2026
+## 019 â€” Source-backed System & Security investigation â€” 16 November 2026
 
 - Renamed the `/platform/health/` destination to Technical Operations. Added a
   point-in-time observation time, connected-source table, component checks, and
@@ -521,7 +521,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   error, permission-denied, and empty states. Representative screenshots were
   visually reviewed. No schema change; the ERD matches current models.
 
-## 020 — Improve monitoring visualization and text layout — 16 November 2026
+## 020 â€” Improve monitoring visualization and text layout â€” 16 November 2026
 
 - Added a source-backed coverage distribution bar to Technical Operations and
   wrapped its source details into the available panel width. Small-screen rows
@@ -543,7 +543,7 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   captures; source labels wrap as readable mobile rows and graph panels fit
   without horizontal clipping.
 
-## 021 — Render security activity as a real graph — 16 November 2026
+## 021 â€” Render security activity as a real graph â€” 16 November 2026
 
 - Replaced the fragile flex-bar rendering on Security Events with a responsive
   SVG grouped bar chart. It plots daily failed staff sign-ins and OTP challenges
@@ -554,5 +554,56 @@ get a log entry; the ERD remains unchanged when it already matches the models.
   multiple nonzero data points. The fixture database is temporary and deleted
   at capture exit; no demo rows are inserted into the application's database.
 - No production data, model, migration, or permission change.
-- Validation: pending focused tests, system/ERD checks, and refreshed visual
-  capture.
+- Validation: `manage.py test platformadmin.test_monitoring` passed (4 tests);
+  `manage.py check` passed; `manage.py export_erd --check` passed;
+  `git diff --check` exited successfully (with a line-ending notice only).
+  Refreshed 40 synthetic Security Events screenshots at desktop, tablet, 375 px,
+  and 320 px in light/dark themes, covering populated, loading, injected-error,
+  permission-denied, and empty states. The capture tool also generated its
+  governance missing-route
+  screenshot.
+  Reviewed desktop and 320 px populated
+  captures; the count axis and responsive chart are readable, with horizontal
+  scrolling available for the full small-screen date range.
+
+## 022 — Implement platform reliability and security requirements — 17 November 2026
+
+- Added privacy-limited request metrics, grouped server-error records, safe
+  rejection logging, freshness and health views, route-level percentiles, and
+  real request-volume, latency, and HTTP 5xx charts with exact-value tables.
+  Fixed the performance plots to display all time buckets at desktop and narrow
+  mobile widths; latency p50 and p95 now use separate visible series.
+- Added administrator workflows for access review, incident registration,
+  security event review, recovery evidence, privacy requests and assessments,
+  data-category registration, retention schedules and holds, release evidence,
+  and the specialist requirements register. Evidence begins unverified and
+  requires an independent reviewer; retention candidates are not deleted.
+- Added privacy-safe resident pseudonyms in platform views, audit details, and
+  exports. OTP verification and delivery states are separate; delivery remains
+  unknown without provider receipts. No synthetic telemetry was inserted into
+  the application's database.
+- Added an 80-item FR/NFR traceability register and implementation coverage
+  guide. Updated the isolated screenshot fixture so synthetic examples exist
+  only in its temporary SQLite database.
+- Added migrations `0020` through `0023` for telemetry/governance records,
+  OTP states, required incident evidence references, and positive retention
+  durations, and applied them to the local database with `manage.py migrate`.
+  Regenerated and reviewed `docs/ERD.md` and `docs/erd/`.
+- Validation: `manage.py test platformadmin.test_monitoring
+  platformadmin.test_governance platformadmin.test_requirements core.test_roles`
+  passed (38 tests); `manage.py check` reported no issues;
+  `manage.py makemigrations --check --dry-run` reported no changes;
+  `manage.py export_erd --check` matched current models; and `git diff --check`
+  exited successfully (Git reported LF-to-CRLF working-copy notices).
+  Captured 72 synthetic screenshots across governance, access review, data
+  governance, requirements, performance, errors, security, incidents, and
+  recovery at desktop and 320 px mobile in both themes. Final performance
+  captures were reviewed after the chart layout fix.
+
+## 023 — Add page references and reduce administrative page crowding — 17 November 2026
+
+- Added direct public reference-image links and page-specific layout patterns for all 29 System Administration URL routes in [ADMIN_PAGE_VISUAL_REFERENCES.md](platform/ADMIN_PAGE_VISUAL_REFERENCES.md).
+- Kept governance records visible while making secondary entry and row-action forms expandable. Added a narrow-screen table cue and keyboard-focusable table regions. Simplified the requirements catalogue to four visible columns with acceptance, verification, trace, and standards details available per row.
+- Corrected separator characters in account and access-review text.
+- No model or schema change; no migration was needed. The generated ERD remains current.
+- Validation: 38 focused Django tests passed; `manage.py check` reported no issues; `makemigrations --check --dry-run` found no changes; `export_erd --check` matched the models; and `git diff --check` exited successfully. Reviewed four synthetic populated screenshots of Privacy & Retention and Requirements at desktop and 320 px mobile widths. The temporary capture data stayed outside the repository.

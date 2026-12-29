@@ -28,6 +28,7 @@ EDGE = Path("C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe")
 
 VIEWPORTS = {
     "desktop": (1440, 1000),
+    "desktop-1024": (1024, 768),
     "tablet": (768, 1024),
     "mobile-375": (375, 812),
     "mobile-320": (320, 720),
@@ -45,8 +46,12 @@ def seed_accounts_and_console_data(*, populated, password):
     from django.contrib.auth.hashers import make_password
     from django.utils import timezone
     from core.models import (GeographicArea, InternalFollowUpRule, OTP,
-        PlatformAdministrator, PlatformAdministratorAudit, Report, ServiceDepartment,
-        Team, TeamAudit, TeamLoginAttempt, TeamMember)
+        PlatformAdministrator, PlatformAdministratorAudit, PlatformAuditEvent,
+        PlatformDataCategory, PlatformDataSubjectRequest, PlatformDispositionCandidate,
+        PlatformErrorEvent, PlatformEvidenceRecord, PlatformIncident,
+        PlatformPrivacyAssessment, PlatformRecoveryEvidence, PlatformRequestMetric,
+        PlatformRetentionRule, PlatformSecurityEvent, PlatformSecurityReview,
+        Report, ServiceDepartment, Team, TeamAudit, TeamLoginAttempt, TeamMember)
 
     User = get_user_model()
     bootstrap = User.objects.create_superuser(
@@ -92,6 +97,8 @@ def seed_accounts_and_console_data(*, populated, password):
     otp_events = []
     login_groups = []
     otp_groups = []
+    metric_groups = []
+    error_groups = []
     for days_ago, (login_count, otp_count) in enumerate(zip(login_counts, otp_counts)):
         event_time = captured_at - timedelta(days=days_ago, hours=2)
         login_hashes = []
@@ -113,6 +120,21 @@ def seed_accounts_and_console_data(*, populated, password):
                 created_at=event_time, is_verified=(sequence % 2 == 0)))
             otp_hashes.append(request_hash)
         otp_groups.append((event_time, otp_hashes))
+        metric_time = captured_at - timedelta(days=days_ago, hours=1)
+        metrics = []
+        for sequence, duration in enumerate((32, 46, 55, 85, 120, 210, 360)):
+            route = "reports:detail" if sequence % 2 == 0 else "platformadmin:accounts"
+            status = 500 if days_ago == 2 and sequence == 6 else 200
+            metrics.append(PlatformRequestMetric(route_id=route, method="GET",
+                status_code=status, duration_ms=duration + days_ago * 3))
+        PlatformRequestMetric.objects.bulk_create(metrics)
+        metric_groups.append((metric_time, metrics))
+        if days_ago in {1, 3, 5}:
+            errors = [PlatformErrorEvent(route_id="platformadmin:accounts",
+                exception_type="ValidationError", status_code=500,
+                fingerprint=hashlib.sha256(f"capture-error-{days_ago}".encode()).hexdigest())]
+            PlatformErrorEvent.objects.bulk_create(errors)
+            error_groups.append((metric_time, errors))
     TeamLoginAttempt.objects.bulk_create(login_events)
     OTP.objects.bulk_create(otp_events)
     # auto_now_add overrides supplied timestamps during bulk inserts. Restore
@@ -121,12 +143,49 @@ def seed_accounts_and_console_data(*, populated, password):
         TeamLoginAttempt.objects.filter(identity_hash__in=hashes).update(created_at=event_time)
     for event_time, hashes in otp_groups:
         OTP.objects.filter(request_ip_hash__in=hashes).update(created_at=event_time)
+    for event_time, metrics in metric_groups:
+        PlatformRequestMetric.objects.filter(pk__in=[item.pk for item in metrics]).update(created_at=event_time)
+    for event_time, errors in error_groups:
+        PlatformErrorEvent.objects.filter(pk__in=[item.pk for item in errors]).update(created_at=event_time)
 
     area = GeographicArea.objects.create(name="Synthetic Local Area",
         area_type="local_area", boundary_source="Synthetic fixture only",
         is_demonstration=True)
     rule = InternalFollowUpRule.objects.create(category="roads", priority="medium",
         follow_up_days=7, is_demonstration=True)
+    PlatformAuditEvent.objects.create(actor=bootstrap, subject=operator, category="account",
+        action="account_created", outcome="success", resource_type="staff_account",
+        summary="Synthetic governance audit event for the isolated capture fixture.")
+    PlatformSecurityEvent.objects.create(category="login_throttled", outcome="rejected",
+        route_id="accounts:team_login")
+    PlatformSecurityReview.objects.create(actor=operator, event_category="login_throttled",
+        decision="monitor")
+    PlatformIncident.objects.create(category="service_availability", classification="suspected",
+        severity="medium", status="investigating", evidence_reference="CAPTURE-INCIDENT-001",
+        created_by=operator, updated_by=operator)
+    retention = PlatformRetentionRule.objects.create(category="case-records", duration_days=90,
+        authority="Synthetic capture policy", effective_date=timezone.localdate() - timedelta(days=120),
+        approval_reference="CAPTURE-POLICY-001", approved_by=operator)
+    PlatformDispositionCandidate.objects.create(retention_rule=retention,
+        evidence_reference="CAPTURE-RECORD-001", record_created_at=timezone.localdate() - timedelta(days=90),
+        registered_by=operator)
+    PlatformDataCategory.objects.create(code="resident-contact", data_categories="Contact details",
+        purpose="Resident account access", responsible_function="Privacy governance",
+        safeguards="Role-limited access", status="documented")
+    PlatformDataSubjectRequest.objects.create(request_category="access",
+        responsible_function="Privacy governance", status="in_review", reviewer=operator)
+    PlatformPrivacyAssessment.objects.create(event_category="privacy_review",
+        classification="suspected", notification_state="unknown", reviewer=operator,
+        reviewed_at=captured_at)
+    PlatformEvidenceRecord.objects.create(record_type="requirement", record_code="FR-PLT-001",
+        result="passed", verification_method="Synthetic capture fixture",
+        evidence_reference="CAPTURE-EVIDENCE-001", recorded_by=bootstrap, reviewed_by=operator,
+        reviewed_at=captured_at)
+    for activity, scope in (("backup", "database"), ("backup", "media"),
+            ("restore_test", "database"), ("restore_test", "media")):
+        PlatformRecoveryEvidence.objects.create(activity=activity, scope=scope, result="passed",
+            operator=bootstrap, reviewer=operator, evidence_reference=f"CAPTURE-{activity}-{scope}",
+            reviewed_at=captured_at)
     return {"operator": operator, "bootstrap": bootstrap, "coj": coj,
         "worker": worker, "resident": resident, "department": department,
         "team": team, "area": area, "rule": rule, "password": password}
@@ -140,6 +199,9 @@ def route_specs(rows):
         ("performance", "/platform/performance/"),
         ("application-errors", "/platform/application-errors/"),
         ("incidents", "/platform/incidents/"),
+        ("governance", "/platform/governance/"),
+        ("access-review", "/platform/access-review/"),
+        ("data-governance", "/platform/data-governance/"),
         ("accounts", "/platform/accounts/"),
         ("account-create", "/platform/accounts/create/"),
         ("departments", "/platform/departments/"),
@@ -153,6 +215,7 @@ def route_specs(rows):
         ("security", "/platform/security/"),
         ("recovery", "/platform/recovery/"),
         ("compliance", "/platform/compliance/"),
+        ("requirements", "/platform/requirements/"),
         ("configuration", "/platform/about/"),
     ]
     if all(name in rows for name in ("worker", "department", "team", "area", "rule")):
@@ -170,19 +233,20 @@ STATIC_EMPTY_KEYS = {
     "overview", "health", "performance", "application-errors", "incidents", "accounts",
     "account-create", "departments", "department-create", "teams", "team-create",
     "memberships", "geography", "follow-ups", "audit", "security", "recovery",
-    "compliance", "configuration",
+    "compliance", "configuration", "governance", "access-review", "data-governance", "requirements",
 }
 DETAIL_KEYS = {"account-detail", "department-detail", "team-detail",
     "geography-detail", "follow-up-detail"}
 
 
 class Capture:
-    def __init__(self, *, browser, output, base_url, rows, index_rows):
+    def __init__(self, *, browser, output, base_url, rows, index_rows, states):
         self.browser = browser
         self.output = output
         self.base_url = base_url
         self.rows = rows
         self.index_rows = index_rows
+        self.states = states
 
     async def context(self, viewport, theme):
         width, height = viewport
@@ -225,15 +289,16 @@ class Capture:
         page = await self.sign_in(context, "synthetic-platform-admin")
         page.set_default_timeout(6000)
 
-        for slug, path in specs:
-            response = await page.goto(self.base_url + path, wait_until="load")
-            status = response.status if response else "no-response"
-            await self.save(page, slug=slug, path=path, role="Platform Administrator",
-                viewport_name=viewport_name, theme=theme, state="populated",
-                expected_status=status,
-                note="Synthetic fixture; no real people or reports.")
+        if "populated" in self.states:
+            for slug, path in specs:
+                response = await page.goto(self.base_url + path, wait_until="load")
+                status = response.status if response else "no-response"
+                await self.save(page, slug=slug, path=path, role="Platform Administrator",
+                    viewport_name=viewport_name, theme=theme, state="populated",
+                    expected_status=status,
+                    note="Synthetic fixture; no real people or reports.")
 
-        for slug, path in specs:
+        for slug, path in specs if "loading" in self.states else []:
             target = self.base_url + path
             await page.goto(self.base_url + "/platform/", wait_until="load")
             pattern = re.compile(r"^" + re.escape(target) + r"(?:\?.*)?$")
@@ -261,7 +326,7 @@ class Capture:
                 await pending
             await page.unroute(pattern, hold_navigation)
 
-        for slug, path in specs:
+        for slug, path in specs if "error" in self.states else []:
             target = self.base_url + path
             pattern = re.compile(r"^" + re.escape(target) + r"(?:\?.*)?$")
 
@@ -288,7 +353,7 @@ class Capture:
         context = await self.context(viewport, theme)
         page = await self.sign_in(context, "synthetic-coj-admin")
         page.set_default_timeout(6000)
-        for slug, path in specs:
+        for slug, path in specs if "permission-denied" in self.states else []:
             target = self.base_url + path
             pattern = re.compile(r"^" + re.escape(target) + r"(?:\?.*)?$")
 
@@ -320,7 +385,7 @@ class Capture:
         context = await self.context(viewport, theme)
         page = await self.sign_in(context, "synthetic-platform-admin")
         page.set_default_timeout(6000)
-        for slug, path in specs:
+        for slug, path in specs if "empty" in self.states else []:
             if slug in DETAIL_KEYS and not include_details:
                 continue
             if slug in STATIC_EMPTY_KEYS and include_details:
@@ -345,58 +410,60 @@ async def capture_matrix(args, base_url, rows, specs, output):
         browser = await playwright.chromium.launch(
             executable_path=str(args.browser), headless=True)
         capture = Capture(browser=browser, output=output, base_url=base_url,
-            rows=rows, index_rows=index_rows)
+            rows=rows, index_rows=index_rows, states=set(args.states))
         populated_specs = specs
-        for viewport_name, viewport in VIEWPORTS.items():
-            for theme in THEMES:
-                print(f"Capturing populated/loading/error/denied: {viewport_name} {theme}", flush=True)
-                await capture.populated(populated_specs, viewport_name, viewport, theme)
-                await capture.denied(populated_specs, viewport_name, viewport, theme)
+        for viewport_name, viewport in args.selected_viewports:
+            for theme in args.selected_themes:
+                print(f"Capturing selected states: {viewport_name} {theme}", flush=True)
+                if set(args.states) & {"populated", "loading", "error"}:
+                    await capture.populated(populated_specs, viewport_name, viewport, theme)
+                if "permission-denied" in args.states:
+                    await capture.denied(populated_specs, viewport_name, viewport, theme)
 
         # Empty-state capture starts after the populated set is complete. Flush
         # only the isolated SQLite database, then recreate the same synthetic
         # operator and minimum detail records required for focused edit pages.
-        from django.core.management import call_command
-        from django.db import connections
-        connections.close_all()
-        await asyncio.to_thread(run_db_worker, call_command, "flush",
-            interactive=False, verbosity=0)
-        empty_rows = await asyncio.to_thread(run_db_worker,
-            seed_accounts_and_console_data, populated=False, password=rows["password"])
-        selected_slugs = {slug for slug, _path in specs}
-        static_specs = [(slug, path) for slug, path in route_specs(empty_rows)
-            if slug not in DETAIL_KEYS and slug in selected_slugs]
-        if static_specs:
-            for viewport_name, viewport in VIEWPORTS.items():
-                for theme in THEMES:
-                    print(f"Capturing empty: {viewport_name} {theme}", flush=True)
-                    await capture.empty(static_specs, viewport_name, viewport, theme,
-                        include_details=False)
+        if "empty" in args.states:
+            from django.core.management import call_command
+            from django.db import connections
+            connections.close_all()
+            await asyncio.to_thread(run_db_worker, call_command, "flush",
+                interactive=False, verbosity=0)
+            empty_rows = await asyncio.to_thread(run_db_worker,
+                seed_accounts_and_console_data, populated=False, password=rows["password"])
+            selected_slugs = {slug for slug, _path in specs}
+            static_specs = [(slug, path) for slug, path in route_specs(empty_rows)
+                if slug not in DETAIL_KEYS and slug in selected_slugs]
+            if static_specs:
+                for viewport_name, viewport in args.selected_viewports:
+                    for theme in args.selected_themes:
+                        print(f"Capturing empty: {viewport_name} {theme}", flush=True)
+                        await capture.empty(static_specs, viewport_name, viewport, theme,
+                            include_details=False)
 
-        # The five focused edit/detail pages require a record. Capture their
-        # meaningful empty subpanels with one sparse synthetic detail fixture.
-        detail_rows = await asyncio.to_thread(run_db_worker, seed_empty_detail_records, empty_rows)
-        detail_specs = [(slug, path) for slug, path in route_specs(detail_rows)
-            if slug in DETAIL_KEYS and slug in selected_slugs]
-        if detail_specs:
-            for viewport_name, viewport in VIEWPORTS.items():
-                for theme in THEMES:
-                    print(f"Capturing empty detail states: {viewport_name} {theme}", flush=True)
-                    await capture.empty(detail_specs, viewport_name, viewport, theme,
-                        include_details=True)
+            # The five focused edit/detail pages require a record. Capture their
+            # meaningful empty subpanels with one sparse synthetic detail fixture.
+            detail_rows = await asyncio.to_thread(run_db_worker, seed_empty_detail_records, empty_rows)
+            detail_specs = [(slug, path) for slug, path in route_specs(detail_rows)
+                if slug in DETAIL_KEYS and slug in selected_slugs]
+            if detail_specs:
+                for viewport_name, viewport in args.selected_viewports:
+                    for theme in args.selected_themes:
+                        print(f"Capturing empty detail states: {viewport_name} {theme}", flush=True)
+                        await capture.empty(detail_specs, viewport_name, viewport, theme,
+                            include_details=True)
 
-        # The requested governance page is not routed in this checkout. Capture
-        # the actual missing-route response once, rather than multiplying a
-        # nonexistent screen across the visual-state matrix.
-        context = await capture.context(VIEWPORTS["desktop"], "light")
-        page = await capture.sign_in(context, "synthetic-platform-admin")
-        missing_path = "/platform/governance/"
-        response = await page.goto(base_url + missing_path, wait_until="load")
-        await capture.save(page, slug="governance", path=missing_path,
-            role="Platform Administrator", viewport_name="desktop", theme="light",
-            state="missing", expected_status=response.status if response else "no-response",
-            note="No governance URL is registered in platformadmin/urls.py.")
-        await context.close()
+        # Keep one true 404-state capture separate from the routed governance page.
+        if "missing" in args.states:
+            context = await capture.context(VIEWPORTS["desktop"], "light")
+            page = await capture.sign_in(context, "synthetic-platform-admin")
+            missing_path = "/platform/route-that-does-not-exist/"
+            response = await page.goto(base_url + missing_path, wait_until="load")
+            await capture.save(page, slug="not-found", path=missing_path,
+                role="Platform Administrator", viewport_name="desktop", theme="light",
+                state="missing", expected_status=response.status if response else "no-response",
+                note="Intentional unmatched route used to inspect the controlled 404 state.")
+            await context.close()
         await browser.close()
 
     return index_rows
@@ -442,12 +509,12 @@ def write_index(output, rows):
         "# Platform console current-state captures\n\n"
         f"Capture matrix contains **{count}** screenshots. See `index.csv` for each image's URL, role, viewport, theme, and state.\n\n"
         "All rows were generated from an isolated temporary SQLite database with synthetic accounts and records. "
-        "The Security Events chart uses synthetic seven-day failed-sign-in and OTP counts solely to exercise chart rendering; these rows exist only in that temporary database. "
+        "Security, request-performance, application-error, recovery, privacy, incident, and release-evidence visuals use synthetic fixtures only to exercise rendering; all rows exist only in that temporary database. "
         "Passwords are generated at runtime, never printed, and are deleted with the temporary directory.\n\n"
         "`loading` holds the destination document response and captures the browser during navigation; this checkout has no app loading skeleton. "
         "`error` injects an HTTP 500 response in Playwright and explicitly does not represent a FixIt Jozi error screen. "
         "`permission-denied` makes a direct request as a synthetic COJ Administrator, preserves the app's HTTP status, and replaces DEBUG request metadata with a privacy-safe capture body.\n\n"
-        "The governance URL is missing from the current URL configuration and is recorded once with state `missing`.\n",
+        "The governance and requirements pages are routed. One unmatched URL is recorded once with state `missing` as a controlled 404 reference.\n",
         encoding="utf-8")
 
 
@@ -456,13 +523,34 @@ def main():
     parser.add_argument("--port", type=int, default=8776)
     parser.add_argument("--browser", type=Path, default=EDGE)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--viewports", default=",".join(VIEWPORTS),
+        help="Comma-separated viewport names: " + ", ".join(VIEWPORTS))
+    parser.add_argument("--themes", default=",".join(THEMES),
+        help="Comma-separated themes: light,dark")
+    parser.add_argument("--states", default="populated,loading,error,permission-denied,empty,missing",
+        help="Comma-separated states: populated,loading,error,permission-denied,empty,missing")
     parser.add_argument("--limit", type=int, default=0,
         help="Capture only the first N routed pages (for script checks; default is all pages).")
     parser.add_argument("--pages", help="Comma-separated route slugs to capture, for example health,performance,audit.")
     args = parser.parse_args()
     if not args.browser.is_file():
         raise SystemExit("Installed Edge was not found. Pass --browser with a Chromium executable path.")
+    selected_viewports = [name.strip() for name in args.viewports.split(",") if name.strip()]
+    selected_themes = [name.strip() for name in args.themes.split(",") if name.strip()]
+    selected_states = [name.strip() for name in args.states.split(",") if name.strip()]
+    if not selected_viewports or any(name not in VIEWPORTS for name in selected_viewports):
+        raise SystemExit("Unknown or empty --viewports selection.")
+    if not selected_themes or any(name not in THEMES for name in selected_themes):
+        raise SystemExit("Unknown or empty --themes selection.")
+    valid_states = {"populated", "loading", "error", "permission-denied", "empty", "missing"}
+    if not selected_states or any(name not in valid_states for name in selected_states):
+        raise SystemExit("Unknown or empty --states selection.")
+    args.selected_viewports = [(name, VIEWPORTS[name]) for name in selected_viewports]
+    args.selected_themes = selected_themes
+    args.states = selected_states
     output = args.output.resolve()
+    if output.exists() and any(output.iterdir()):
+        raise SystemExit(f"Output directory is not empty; refusing to overwrite: {output}")
     output.mkdir(parents=True, exist_ok=True)
     base_url = f"http://127.0.0.1:{args.port}"
     server = None

@@ -1,6 +1,7 @@
 from django.urls import path
 from . import views
 from . import governance
+from . import operations
 
 app_name = "platformadmin"
 urlpatterns = [
@@ -9,6 +10,9 @@ urlpatterns = [
     path("performance/", views.performance, name="performance"),
     path("application-errors/", views.application_errors, name="application_errors"),
     path("incidents/", views.incidents, name="incidents"),
+    path("governance/", operations.governance, name="governance"),
+    path("access-review/", operations.access_review, name="access_review"),
+    path("data-governance/", operations.data_governance, name="data_governance"),
     path("accounts/", governance.accounts, name="accounts"),
     path("accounts/create/", governance.account_create, name="account_create"),
     path("accounts/<int:user_id>/", governance.account_edit, name="account_edit"),
@@ -25,7 +29,9 @@ urlpatterns = [
     path("follow-ups/<int:rule_id>/", governance.follow_ups, name="follow_up_edit"),
     path("audit/", views.audit, name="audit"),
     path("security/", views.security, name="security"),
-    path("recovery/", views.recovery, name="recovery"),
-    path("compliance/", views.compliance, name="compliance"),
+    path("recovery/", operations.recovery, name="recovery"),
+    path("compliance/", operations.requirements, name="compliance"),
+    path("requirements/", operations.requirements, name="requirements"),
     path("about/", views.about, name="about"),
+    path("audit/<int:event_id>/", views.audit_event, name="audit_event"),
 ]

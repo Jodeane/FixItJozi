@@ -18,6 +18,8 @@ from administration.services import (create_team_account, require_system_admin, 
 from core.models import (DepartmentAssignmentAudit, ExternalHandoff, GeographicArea, InternalFollowUpRule,
     PlatformAdministratorAudit, Report, ServiceDepartment, Team, TeamAudit, TeamMember, WorkerExpertise)
 from core.roles import is_system_administrator
+from core.audit import record_platform_audit
+from core.privacy import safe_account_label
 
 
 def _audit(actor, action, summary):
@@ -40,7 +42,9 @@ def accounts(request):
         "team_member__department", "platform_administrator").order_by("username")
     query = request.GET.get("q", "").strip()[:120]
     if query:
-        users = users.filter(Q(username__icontains=query) | Q(first_name__icontains=query)
+        # Resident usernames are phone numbers; omit them from directory search.
+        residents = Q(is_staff=False, is_superuser=False, platform_administrator__isnull=True, team_member__isnull=True)
+        users = users.exclude(residents).filter(Q(username__icontains=query) | Q(first_name__icontains=query)
             | Q(last_name__icontains=query) | Q(email__icontains=query))
     role_filter = request.GET.get("role", "all")
     if role_filter == "system":
@@ -83,6 +87,8 @@ def accounts(request):
             "role_label": {"system": "System Administrator", "admin": "COJ Administrator",
                 "worker": "Worker", "resident": "Resident"}.get(role, "Resident"),
             "editable": not user.is_superuser and not is_system and (user.is_staff or member is not None),
+            "display_name": f"Resident account {user.pk}" if role == "resident" else user.get_full_name() or safe_account_label(user),
+            "display_username": "" if role == "resident" else user.get_username(),
         })
     return render(request, "platformadmin/accounts_manage.html", {
         "form": form, "members": members, "query": query, "role_filter": role_filter,
@@ -320,6 +326,8 @@ def geographic_areas(request, area_id=None):
     if request.method == "POST" and form.is_valid():
         area = form.save()
         _audit(request.user, "geography_area", f"Saved {area.area_type} area {area.name}.")
+        record_platform_audit(actor=request.user, category="organisation", action="geography_saved",
+            outcome="success", resource_type="geographic_area", summary="Geographic routing configuration saved.")
         messages.success(request, "Geographic area saved.")
         return redirect("platformadmin:geography")
     areas = GeographicArea.objects.select_related("parent").annotate(
@@ -338,6 +346,8 @@ def follow_ups(request, rule_id=None):
     if request.method == "POST" and form.is_valid():
         form.save()
         _audit(request.user, "followup_rule", "Configured an internal report follow-up target.")
+        record_platform_audit(actor=request.user, category="organisation", action="follow_up_saved",
+            outcome="success", resource_type="follow_up_rule", summary="Internal follow-up target saved.")
         messages.success(request, "Internal follow-up rule saved.")
         return redirect("platformadmin:follow_ups")
     rules = InternalFollowUpRule.objects.order_by("category", "priority")

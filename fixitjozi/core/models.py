@@ -138,6 +138,8 @@ class JWTSession(models.Model):
 
 
 class OTP(models.Model):
+    VERIFICATION_STATES = [("pending", "Pending"), ("verified", "Code verified"),
+        ("invalidated", "Invalidated"), ("unknown", "Unknown (legacy outcome)")]
     phone = models.CharField(max_length=15, db_index=True)
     code = models.CharField(max_length=128)
     session_key = models.CharField(max_length=40, blank=True)
@@ -145,6 +147,8 @@ class OTP(models.Model):
     request_ip_hash = models.CharField(max_length=64, blank=True, db_index=True)
     created_at = models.DateTimeField(auto_now_add=True)
     is_verified = models.BooleanField(default=False)
+    verification_status = models.CharField(max_length=12, choices=VERIFICATION_STATES, default="pending", db_index=True)
+    delivery_status = models.CharField(max_length=12, choices=[("unknown", "Unknown"), ("failed", "Failed")], default="unknown")
 
     def __str__(self):
         return f"OTP request #{self.pk}"
@@ -280,6 +284,270 @@ class PlatformAdministratorAudit(models.Model):
 
     def __str__(self):
         return f"{self.action} platform access"
+
+
+class PlatformRequestMetric(models.Model):
+    """Privacy-safe HTTP sample. Never stores the request path or query string."""
+    route_id = models.CharField(max_length=100, db_index=True)
+    method = models.CharField(max_length=8)
+    status_code = models.PositiveSmallIntegerField()
+    duration_ms = models.PositiveIntegerField()
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        indexes = [models.Index(fields=["created_at", "route_id"], name="plt_metric_time_route")]
+
+
+class PlatformErrorEvent(models.Model):
+    """An occurrence marker; deliberately excludes messages and stack traces."""
+    route_id = models.CharField(max_length=100, db_index=True)
+    exception_type = models.CharField(max_length=80)
+    status_code = models.PositiveSmallIntegerField(default=500)
+    fingerprint = models.CharField(max_length=64, db_index=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        indexes = [models.Index(fields=["created_at", "route_id"], name="plt_error_time_route")]
+
+
+class PlatformAuditEvent(models.Model):
+    """Append-oriented, allowlisted record for privileged governance actions."""
+    CATEGORIES = [(value, value.replace("_", " ").title()) for value in (
+        "account", "organisation", "security", "audit", "recovery", "privacy", "configuration", "release")]
+    OUTCOMES = [(value, value.title()) for value in ("success", "rejected", "failure")]
+    actor = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="platform_audit_actions")
+    subject = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="platform_audit_changes")
+    category = models.CharField(max_length=20, choices=CATEGORIES, db_index=True)
+    action = models.CharField(max_length=40, db_index=True)
+    outcome = models.CharField(max_length=12, choices=OUTCOMES, db_index=True)
+    resource_type = models.CharField(max_length=40)
+    resource_ref = models.CharField(max_length=80, blank=True)
+    summary = models.CharField(max_length=240)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        indexes = [models.Index(fields=["created_at", "category", "outcome"], name="plt_audit_time_cat_out")]
+
+
+class PlatformSecurityEvent(models.Model):
+    CATEGORIES = [(value, value.replace("_", " ").title()) for value in (
+        "login_throttled", "authentication_rejected", "otp_throttled", "otp_verification_rejected",
+        "otp_delivery_unavailable")]
+    OUTCOMES = [(value, value.replace("_", " ").title()) for value in (
+        "rejected", "unavailable")]
+    category = models.CharField(max_length=32, choices=CATEGORIES, db_index=True)
+    outcome = models.CharField(max_length=16, choices=OUTCOMES)
+    route_id = models.CharField(max_length=100, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        indexes = [models.Index(fields=["created_at", "category"], name="plt_sec_time_cat")]
+
+
+class PlatformSecurityReview(models.Model):
+    DECISIONS = [(value, value.replace("_", " ").title()) for value in (
+        "monitor", "benign", "escalated", "not_established")]
+    actor = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_security_reviews")
+    event_category = models.CharField(max_length=32)
+    decision = models.CharField(max_length=20, choices=DECISIONS)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+
+
+class PlatformIncident(models.Model):
+    CATEGORIES = [(value, value.replace("_", " ").title()) for value in (
+        "authentication", "service_availability", "privacy", "data_integrity", "other_security")]
+    CLASSIFICATIONS = [(value, value.replace("_", " ").title()) for value in (
+        "suspected", "confirmed", "not_established")]
+    SEVERITIES = [(value, value.title()) for value in ("low", "medium", "high", "critical")]
+    STATES = [(value, value.replace("_", " ").title()) for value in (
+        "open", "investigating", "contained", "resolved", "closed")]
+    reference = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+    category = models.CharField(max_length=32, choices=CATEGORIES, db_index=True)
+    classification = models.CharField(max_length=20, choices=CLASSIFICATIONS, default="suspected", db_index=True)
+    severity = models.CharField(max_length=12, choices=SEVERITIES, default="medium")
+    status = models.CharField(max_length=16, choices=STATES, default="open", db_index=True)
+    evidence_reference = models.CharField(max_length=160, blank=True)
+    created_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_incidents_created")
+    updated_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_incidents_updated")
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    resolved_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-updated_at", "-pk"]
+
+
+class PlatformRecoveryEvidence(models.Model):
+    SCOPES = [(value, value.title()) for value in ("database", "media", "database_media")]
+    ACTIVITIES = [("backup", "Backup"), ("restore_test", "Restore test")]
+    RESULTS = [(value, value.replace("_", " ").title()) for value in (
+        "recorded", "passed", "failed", "unverified")]
+    activity = models.CharField(max_length=16, choices=ACTIVITIES)
+    scope = models.CharField(max_length=16, choices=SCOPES)
+    result = models.CharField(max_length=16, choices=RESULTS, default="unverified")
+    operator = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_recovery_entries")
+    evidence_reference = models.CharField(max_length=160, blank=True)
+    reviewer = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="platform_recovery_reviews")
+    recorded_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    reviewed_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-recorded_at", "-pk"]
+
+    @property
+    def verified(self):
+        return bool(self.result == "passed" and self.evidence_reference and self.reviewer_id and self.reviewed_at)
+
+
+class PlatformRetentionRule(models.Model):
+    category = models.SlugField(max_length=60, unique=True)
+    duration_days = models.PositiveIntegerField(null=True, blank=True)
+    authority = models.CharField(max_length=160, blank=True)
+    effective_date = models.DateField(null=True, blank=True)
+    approval_reference = models.CharField(max_length=160, blank=True)
+    approved_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="approved_retention_rules")
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [models.CheckConstraint(condition=(models.Q(duration_days__isnull=True)
+            | models.Q(duration_days__gt=0)), name="positive_retention_duration")]
+
+    @property
+    def is_approved(self):
+        return bool(self.duration_days is not None and self.authority and self.effective_date
+            and self.approval_reference and self.approved_by_id)
+
+
+class PlatformDispositionCandidate(models.Model):
+    """Privacy-safe inventory reference used only to evaluate authorised retention."""
+    retention_rule = models.ForeignKey(PlatformRetentionRule, on_delete=models.PROTECT,
+        related_name="disposition_candidates")
+    evidence_reference = models.CharField(max_length=160)
+    record_created_at = models.DateField()
+    registered_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_disposition_candidates")
+    registered_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["record_created_at", "pk"]
+
+
+class PlatformPreservationHold(models.Model):
+    REASONS = [(value, value.replace("_", " ").title()) for value in (
+        "legal_hold", "investigation", "contractual", "operational", "other")]
+    candidate = models.ForeignKey(PlatformDispositionCandidate, on_delete=models.CASCADE,
+        related_name="preservation_holds")
+    reason = models.CharField(max_length=20, choices=REASONS)
+    authority_reference = models.CharField(max_length=160)
+    evidence_reference = models.CharField(max_length=160)
+    recorded_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_preservation_holds_recorded")
+    recorded_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    released_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="platform_preservation_holds_released")
+    released_at = models.DateTimeField(null=True, blank=True)
+    release_reference = models.CharField(max_length=160, blank=True)
+
+    class Meta:
+        ordering = ["-recorded_at", "-pk"]
+
+    @property
+    def active(self):
+        return self.released_at is None
+
+
+class PlatformDataCategory(models.Model):
+    STATUS = [(value, value.replace("_", " ").title()) for value in ("draft", "documented", "approved")]
+    code = models.SlugField(max_length=60, unique=True)
+    data_categories = models.CharField(max_length=240)
+    purpose = models.CharField(max_length=240)
+    responsible_function = models.CharField(max_length=120)
+    safeguards = models.CharField(max_length=240)
+    status = models.CharField(max_length=12, choices=STATUS, default="draft")
+    authority = models.CharField(max_length=160, blank=True)
+    approval_reference = models.CharField(max_length=160, blank=True)
+    reviewed_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="reviewed_data_categories")
+    updated_at = models.DateTimeField(auto_now=True)
+
+
+class PlatformDataSubjectRequest(models.Model):
+    CATEGORIES = [(value, value.replace("_", " ").title()) for value in (
+        "access", "correction", "deletion", "objection", "other")]
+    STATUSES = [(value, value.replace("_", " ").title()) for value in (
+        "received", "in_review", "awaiting_information", "completed", "declined")]
+    reference = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+    request_category = models.CharField(max_length=20, choices=CATEGORIES)
+    responsible_function = models.CharField(max_length=120)
+    status = models.CharField(max_length=24, choices=STATUSES, default="received")
+    received_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    reviewer = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="reviewed_data_subject_requests")
+    processed_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ["-received_at", "-pk"]
+
+
+class PlatformPrivacyAssessment(models.Model):
+    CLASSIFICATIONS = [(value, value.replace("_", " ").title()) for value in (
+        "suspected", "confirmed", "not_established")]
+    NOTIFICATION_STATES = [(value, value.replace("_", " ").title()) for value in (
+        "unknown", "not_required", "pending", "notified")]
+    reference = models.UUIDField(default=uuid.uuid4, unique=True, editable=False)
+    event_category = models.CharField(max_length=40)
+    classification = models.CharField(max_length=20, choices=CLASSIFICATIONS, default="suspected")
+    notification_state = models.CharField(max_length=16, choices=NOTIFICATION_STATES, default="unknown")
+    evidence_reference = models.CharField(max_length=160, blank=True)
+    reviewer = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="privacy_assessments")
+    reviewed_at = models.DateTimeField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+
+
+class PlatformEvidenceRecord(models.Model):
+    TYPES = [("requirement", "Requirement"), ("release_check", "Release check")]
+    RESULTS = [(value, value.replace("_", " ").title()) for value in (
+        "unverified", "partial", "passed", "failed", "blocked")]
+    record_type = models.CharField(max_length=20, choices=TYPES)
+    record_code = models.CharField(max_length=40, db_index=True)
+    result = models.CharField(max_length=16, choices=RESULTS, default="unverified")
+    verification_method = models.CharField(max_length=80)
+    evidence_reference = models.CharField(max_length=200, blank=True)
+    recorded_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, related_name="platform_evidence_records")
+    reviewed_by = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.SET_NULL,
+        null=True, blank=True, related_name="reviewed_platform_evidence")
+    reviewed_at = models.DateTimeField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+
+    class Meta:
+        ordering = ["-created_at", "-pk"]
+        indexes = [models.Index(fields=["record_type", "record_code", "created_at"], name="plt_evidence_type_code")]
+
+    @property
+    def supported_pass(self):
+        return self.result == "passed" and bool(self.evidence_reference and self.verification_method
+            and self.recorded_by_id and self.reviewed_by_id and self.reviewed_at
+            and self.reviewed_by_id != self.recorded_by_id)
 
 
 class ServiceDepartment(models.Model):

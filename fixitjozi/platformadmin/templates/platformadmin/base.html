@@ -16,18 +16,20 @@
       <a class="sa-primary-link{% if request.resolver_match.url_name == 'dashboard' %} is-active{% endif %}" href="{% url 'platformadmin:dashboard' %}" title="Overview" {% if request.resolver_match.url_name == 'dashboard' %}aria-current="page"{% endif %}>
         {% include 'core/_icon.html' with name='chart' %}<span>Overview</span>
       </a>
-      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'accounts account_create account_edit' %}open{% endif %}>
+      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'accounts account_create account_edit access_review' %}open{% endif %}>
         <summary title="People &amp; Access">{% include 'core/_icon.html' with name='community' %}<span>People &amp; Access</span>{% include 'core/_icon.html' with name='chevron-down' icon_class='sa-disclosure-icon' %}</summary>
         <div class="sa-subnav" aria-label="People and access pages">
           <a href="{% url 'platformadmin:accounts' %}" {% if request.resolver_match.url_name in 'accounts account_create account_edit' and not request.GET.role and not request.GET.status %}aria-current="page"{% endif %}>All users</a>
+          <a href="{% url 'platformadmin:access_review' %}" {% if request.resolver_match.url_name == 'access_review' %}aria-current="page"{% endif %}>Role and access review</a>
           <a href="{% url 'platformadmin:accounts' %}?role=staff" {% if request.GET.role == 'staff' %}aria-current="page"{% endif %}>Staff accounts</a>
           <a href="{% url 'platformadmin:accounts' %}?role=admin">Roles &amp; permissions</a>
           <a href="{% url 'platformadmin:accounts' %}?status=inactive" {% if request.GET.status == 'inactive' %}aria-current="page"{% endif %}>Access reviews · inactive accounts</a>
         </div>
       </details>
-      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'departments department_create department_edit teams team_edit team_create memberships geography geography_edit follow_ups follow_up_edit' %}open{% endif %}>
+      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'governance departments department_create department_edit teams team_edit team_create memberships geography geography_edit follow_ups follow_up_edit' %}open{% endif %}>
         <summary title="Organisation">{% include 'core/_icon.html' with name='roads' %}<span>Organisation</span>{% include 'core/_icon.html' with name='chevron-down' icon_class='sa-disclosure-icon' %}</summary>
         <div class="sa-subnav" aria-label="Organisation pages">
+          <a href="{% url 'platformadmin:governance' %}" {% if request.resolver_match.url_name == 'governance' %}aria-current="page"{% endif %}>Governance overview</a>
           <a href="{% url 'platformadmin:departments' %}" {% if request.resolver_match.url_name == 'departments' or request.resolver_match.url_name == 'department_edit' %}aria-current="page"{% endif %}>Departments</a>
           <a href="{% url 'platformadmin:teams' %}" {% if request.resolver_match.url_name == 'teams' or request.resolver_match.url_name == 'team_edit' or request.resolver_match.url_name == 'team_create' %}aria-current="page"{% endif %}>Teams</a>
           <a href="{% url 'platformadmin:memberships' %}" {% if request.resolver_match.url_name == 'memberships' %}aria-current="page"{% endif %}>Worker membership &amp; expertise</a>
@@ -35,7 +37,7 @@
           <a href="{% url 'platformadmin:follow_ups' %}">Follow-up configuration</a>
         </div>
       </details>
-      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'health performance application_errors security incidents recovery audit' %}open{% endif %}>
+      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'health performance application_errors security incidents recovery audit audit_event' %}open{% endif %}>
         <summary title="System &amp; Security">{% include 'core/_icon.html' with name='shield' %}<span>System &amp; Security</span>{% include 'core/_icon.html' with name='chevron-down' icon_class='sa-disclosure-icon' %}</summary>
         <div class="sa-subnav" aria-label="System and security pages">
           <a href="{% url 'platformadmin:health' %}" {% if request.resolver_match.url_name == 'health' %}aria-current="page"{% endif %}>Technical Operations</a>
@@ -47,11 +49,12 @@
           <a href="{% url 'platformadmin:audit' %}" {% if request.resolver_match.url_name == 'audit' %}aria-current="page"{% endif %}>Audit logs</a>
         </div>
       </details>
-      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'about compliance' %}open{% endif %}>
+      <details class="sa-nav-group" {% if request.resolver_match.url_name in 'about compliance requirements data_governance' %}open{% endif %}>
         <summary title="Settings">{% include 'core/_icon.html' with name='appearance' %}<span>Settings</span>{% include 'core/_icon.html' with name='chevron-down' icon_class='sa-disclosure-icon' %}</summary>
         <div class="sa-subnav" aria-label="Settings pages">
           <a href="{% url 'platformadmin:about' %}" {% if request.resolver_match.url_name == 'about' %}aria-current="page"{% endif %}>General configuration</a>
           <a href="{% url 'platformadmin:compliance' %}" {% if request.resolver_match.url_name == 'compliance' %}aria-current="page"{% endif %}>Requirements catalogue</a>
+          <a href="{% url 'platformadmin:data_governance' %}" {% if request.resolver_match.url_name == 'data_governance' %}aria-current="page"{% endif %}>Privacy and retention</a>
         </div>
       </details>
     </nav>
@@ -66,7 +69,7 @@
   <button class="sa-drawer-scrim" type="button" data-drawer-close aria-label="Close navigation"></button>
   <header class="sa-topbar">
     <button class="sa-mobile-menu" type="button" data-drawer-open aria-controls="sa-sidebar" aria-expanded="false" aria-label="Open system navigation">{% include 'core/_icon.html' with name='menu' %}</button>
-    <nav class="sa-breadcrumb" aria-label="Breadcrumb"><a href="{% url 'platformadmin:dashboard' %}">System Administration</a><span aria-hidden="true">/</span><span>{% if request.resolver_match.url_name == 'dashboard' %}Overview{% elif request.resolver_match.url_name in 'accounts account_create account_edit' %}People &amp; Access{% elif request.resolver_match.url_name in 'departments department_create department_edit teams team_edit team_create memberships geography geography_edit follow_ups follow_up_edit' %}Organisation{% elif request.resolver_match.url_name in 'about compliance' %}Settings{% else %}System &amp; Security{% endif %}</span></nav>
+      <nav class="sa-breadcrumb" aria-label="Breadcrumb"><a href="{% url 'platformadmin:dashboard' %}">System Administration</a><span aria-hidden="true">/</span><span>{% if request.resolver_match.url_name == 'dashboard' %}Overview{% elif request.resolver_match.url_name in 'accounts account_create account_edit access_review' %}People &amp; Access{% elif request.resolver_match.url_name in 'governance departments department_create department_edit teams team_edit team_create memberships geography geography_edit follow_ups follow_up_edit' %}Organisation{% elif request.resolver_match.url_name in 'about compliance requirements data_governance' %}Settings{% else %}System &amp; Security{% endif %}</span></nav>
     <div class="sa-topbar-actions">{% include 'core/_theme_picker.html' %}</div>
   </header>
 {% endblock %}

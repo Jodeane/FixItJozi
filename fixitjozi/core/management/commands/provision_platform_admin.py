@@ -8,6 +8,7 @@ from django.db import transaction
 from django.utils import timezone
 
 from core.models import PlatformAdministrator, PlatformAdministratorAudit, TeamAudit
+from core.audit import record_platform_audit
 from core.roles import is_platform_administrator
 
 
@@ -86,5 +87,8 @@ class Command(BaseCommand):
 
         audit_action = "granted" if options["action"] in {"grant", "create"} else "revoked"
         PlatformAdministratorAudit.objects.create(actor=actor, subject=subject, action=audit_action)
+        record_platform_audit(actor=actor, subject=subject, category="account", action=f"platform_access_{audit_action}",
+            outcome="success", resource_type="platform_membership",
+            summary=f"Explicit Platform Administrator membership {audit_action}.")
         verb = "Created" if options["action"] == "create" else options["action"].title()
         self.stdout.write(self.style.SUCCESS(f"{verb} recorded for {subject.get_username()}."))

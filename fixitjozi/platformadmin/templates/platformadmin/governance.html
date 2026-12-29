@@ -1,0 +1,18 @@
+{% extends 'platformadmin/base.html' %}
+{% block title %}Platform governance · FixIt Jozi{% endblock %}
+{% block content %}<div class="sa-page">
+  <header class="sa-page-heading"><div><span class="sa-eyebrow">Organisation</span><h1>Platform governance</h1><p>Review access, privacy controls, recovery evidence, and release readiness from one place.</p></div></header>
+  <section class="sa-kpis sa-section" aria-label="Governance evidence coverage">
+    <article class="sa-kpi"><span class="sa-kpi-label">Retention rules</span><strong class="sa-kpi-value">{{ retention_count }}</strong><span class="sa-kpi-note">{{ unapproved_retention }} lack complete recorded approval</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Data register entries</span><strong class="sa-kpi-value">{{ data_category_count }}</strong><span class="sa-kpi-note">Entries are not approved unless authority is recorded</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Data-subject requests</span><strong class="sa-kpi-value">{{ privacy_request_count }}</strong><span class="sa-kpi-note">Tracked without storing underlying personal data</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Privacy assessments</span><strong class="sa-kpi-value">{{ privacy_assessment_count }}</strong><span class="sa-kpi-note">Suspected events remain distinct from confirmed breaches</span></article>
+  </section>
+  <section class="sa-card sa-section"><div class="sa-section-heading"><h2>Governance workspaces</h2><span class="sa-status" data-state="warning">Evidence-led</span></div><div class="sa-ops-grid">
+    <article><h3>Identity and access</h3><p>Review active accounts, effective roles, organisation membership, and recorded changes.</p><a href="{% url 'platformadmin:access_review' %}">Open access review</a></article>
+    <article><h3>Privacy and retention</h3><p>Record approved schedules, data categories, request tracking, and privacy assessments.</p><a href="{% url 'platformadmin:data_governance' %}">Open data governance</a></article>
+    <article><h3>Recovery</h3><p>Record backup and restore evidence with a separate reviewer for any passing result.</p><a href="{% url 'platformadmin:recovery' %}">Review recovery evidence</a></article>
+    <article><h3>Release evidence</h3><p>Inspect requirement statuses and record evidence without implying a pass.</p><a href="{% url 'platformadmin:compliance' %}">Open requirements catalogue</a></article>
+  </div></section>
+  {% if unknown_policy %}<p class="sa-hint sa-section">No approved retention schedule is recorded. Expiry and deletion eligibility are therefore Unknown.</p>{% endif %}
+</div>{% endblock %}

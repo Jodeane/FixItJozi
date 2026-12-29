@@ -1,0 +1,802 @@
+[
+    {
+        "id":  "FR-PLT-001",
+        "description":  "When the Platform Administrator opens System Health, the system shall display the available component-check results, observation timestamps and explicit unavailable states.",
+        "rationale":  "Monitoring accuracy (Google, 2016).",
+        "criterion":  "Database and configured storage checks appear with timestamps; unmeasured host uptime remains Unknown.",
+        "verification":  "Test, demonstration",
+        "priority":  "Must",
+        "standard":  "Google SRE",
+        "trace":  "UC-PLT-01 / T-MON-01"
+    },
+    {
+        "id":  "FR-PLT-002",
+        "description":  "When a monitoring period is selected, the system shall display recorded request traffic, error counts and latency measurements for that period.",
+        "rationale":  "Four golden signals (Google, 2016).",
+        "criterion":  "Counts and measurements match the selected source dataset; absent data produces Insufficient data.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "Google SRE",
+        "trace":  "UC-PLT-02 / T-MON-02"
+    },
+    {
+        "id":  "FR-PLT-003",
+        "description":  "Where request-duration observations are available, the system shall calculate the median and 95th-percentile response times from the recorded samples.",
+        "rationale":  "Latency interpretation (Google, 2016).",
+        "criterion":  "p50 and p95 match independently calculated percentiles; units and sample count are displayed.",
+        "verification":  "Test, analysis",
+        "priority":  "Should",
+        "standard":  "Google SRE",
+        "trace":  "UC-PLT-02 / T-MON-03"
+    },
+    {
+        "id":  "FR-PLT-004",
+        "description":  "When an administrator opens a monitored endpoint summary, the system shall display a non-sensitive route identifier rather than a raw request URL.",
+        "rationale":  "Privacy-safe logging (OWASP, n.d.-a).",
+        "criterion":  "No personal identifier, query string or report reference is displayed.",
+        "verification":  "Inspection, test",
+        "priority":  "Must",
+        "standard":  "OWASP Logging",
+        "trace":  "UC-PLT-03 / T-MON-04"
+    },
+    {
+        "id":  "FR-PLT-005",
+        "description":  "When monitoring cannot provide a requested measurement, the system shall display its measurement-availability state and last available observation.",
+        "rationale":  "Prevents unsupported health conclusions (Google, 2016).",
+        "criterion":  "Zero events, unavailable instrumentation and successful health checks remain distinguishable.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "Google SRE",
+        "trace":  "UC-PLT-01 / T-MON-05"
+    },
+    {
+        "id":  "NFR-PLT-001",
+        "description":  "The system shall provide a measurement source, period, unit and freshness indicator for every numeric monitoring result.",
+        "rationale":  "Measurement interpretability (ISO, 2023; Google, 2016).",
+        "criterion":  "100% of numeric monitoring indicators contain all applicable metadata across the test dashboard dataset (ET).",
+        "verification":  "Inspection, test",
+        "priority":  "Must",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-01"
+    },
+    {
+        "id":  "NFR-PLT-002",
+        "description":  "The system shall limit monitoring-collection overhead during the defined local benchmark.",
+        "rationale":  "Resource efficiency (ISO, 2023).",
+        "criterion":  "Additional p95 request latency ≤ 10 ms, comparing matched instrumented and uninstrumented runs on the same documented local host and workload (ET).",
+        "verification":  "Performance test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-02"
+    },
+    {
+        "id":  "NFR-PLT-003",
+        "description":  "When current telemetry collection is enabled, the system shall make newly aggregated observations visible within the defined refresh interval.",
+        "rationale":  "Operational visibility (Google, 2016).",
+        "criterion":  "At least 95% of successfully collected observations appear within 60 seconds of collection under the documented local benchmark (ET).",
+        "verification":  "Integration test",
+        "priority":  "Should",
+        "standard":  "Google SRE",
+        "trace":  "NFR-T-03"
+    },
+    {
+        "id":  "FR-PLT-006",
+        "description":  "When an authorised Platform Administrator opens the account directory, the system shall display permitted account-governance information across the four application roles.",
+        "rationale":  "Centralised identity oversight (OWASP, 2025).",
+        "criterion":  "Directory supports role, status and authorised organisational filters without exposing resident phone numbers.",
+        "verification":  "Test, demonstration",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "UC-PLT-04 / T-IAM-01"
+    },
+    {
+        "id":  "FR-PLT-007",
+        "description":  "When an authorised account administrator creates a staff account, the system shall assign its approved operational role and enforce the established first-password-change control.",
+        "rationale":  "Controlled account provisioning (OWASP, 2025).",
+        "criterion":  "New staff account cannot bypass first-password change; ordinary account creation cannot grant Platform Administrator membership.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "UC-PLT-05 / T-IAM-02"
+    },
+    {
+        "id":  "FR-PLT-008",
+        "description":  "When a user\u0027s operational role or active status changes, the system shall revoke authentication credentials and sessions previously issued under the superseded account state.",
+        "rationale":  "Restricts outdated privileges (OWASP, n.d.-b).",
+        "criterion":  "Previously issued JWTs fail authorisation after the relevant state change.",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "Least privilege",
+        "trace":  "UC-PLT-06 / T-IAM-03"
+    },
+    {
+        "id":  "FR-PLT-009",
+        "description":  "When a worker\u0027s organisational membership changes, the system shall record the new department/team membership without silently changing existing report assignments.",
+        "rationale":  "Separates identity governance from dispatch (OWASP, n.d.-b).",
+        "criterion":  "Membership updates do not create, close or reassign infrastructure reports.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "Separation of duties",
+        "trace":  "UC-PLT-07 / T-IAM-04"
+    },
+    {
+        "id":  "FR-PLT-010",
+        "description":  "When a Platform Administrator requests an access review, the system shall present account status, effective roles, privileged access and available change history.",
+        "rationale":  "Supports periodic privilege assessment (NIST, 2020/2025).",
+        "criterion":  "Reviewer can identify privileged accounts and recorded role changes; missing review evidence is marked Unknown.",
+        "verification":  "Test, inspection",
+        "priority":  "Should",
+        "standard":  "NIST access control",
+        "trace":  "UC-PLT-08 / T-IAM-05"
+    },
+    {
+        "id":  "NFR-PLT-004",
+        "description":  "The system shall enforce authentication, authorisation and applicable CSRF protection on every privileged account-management request.",
+        "rationale":  "Defence against unauthorised changes (OWASP, 2025).",
+        "criterion":  "100% of tested privileged state-changing endpoints reject unauthorised requests and forged cross-site submissions (ET: zero accepted violations).",
+        "verification":  "Automated security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-04"
+    },
+    {
+        "id":  "NFR-PLT-005",
+        "description":  "The system shall return filtered account-directory responses within the defined local performance target.",
+        "rationale":  "Administrative task efficiency (ISO, 2023).",
+        "criterion":  "p95 server response ≤ 1.5 seconds for a directory containing 100 synthetic registered accounts and five concurrent administrative sessions on a documented local host (ET).",
+        "verification":  "Load test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-05"
+    },
+    {
+        "id":  "NFR-PLT-006",
+        "description":  "The system shall reject authentication tokens issued before a completed operational role or account-active-state change.",
+        "rationale":  "Prevents stale permission use (OWASP, 2025).",
+        "criterion":  "Zero previously issued tokens remain authorised across 30 representative role-change, deactivation and reactivation test cases (ET).",
+        "verification":  "Integration and security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-06"
+    },
+    {
+        "id":  "FR-PLT-011",
+        "description":  "When a privileged account or organisational change succeeds or fails, the system shall record a sanitised audit event containing the action, actor, affected resource, outcome and timestamp.",
+        "rationale":  "Administrative accountability (NIST, 2006).",
+        "criterion":  "Account activation, deactivation, role changes and team changes produce attributable records.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "NIST log management",
+        "trace":  "UC-PLT-09 / T-AUD-01"
+    },
+    {
+        "id":  "FR-PLT-012",
+        "description":  "When the Platform Administrator requests audit history, the system shall display chronological records with filters for date, event category, actor and recorded outcome.",
+        "rationale":  "Efficient incident investigation (NIST, 2006).",
+        "criterion":  "Supported filters return the correct events and preserve recorded timestamps.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "NIST SP 800-92",
+        "trace":  "UC-PLT-10 / T-AUD-02"
+    },
+    {
+        "id":  "FR-PLT-013",
+        "description":  "When an audit event is selected, the system shall display its recorded non-sensitive details without exposing authentication secrets or personal report content.",
+        "rationale":  "Logging data minimisation (OWASP, n.d.-a).",
+        "criterion":  "Detail view contains only authorised allowlisted fields.",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "OWASP Logging",
+        "trace":  "UC-PLT-10 / T-AUD-03"
+    },
+    {
+        "id":  "FR-PLT-014",
+        "description":  "When an authorised audit export is requested, the system shall generate a filtered export using the same privacy restrictions as the interactive audit view.",
+        "rationale":  "Accountability with restricted disclosure (POPIA, 2013).",
+        "criterion":  "Export rows correspond to selected filters; prohibited data fields are absent.",
+        "verification":  "Test, inspection",
+        "priority":  "Should",
+        "standard":  "POPIA; OWASP",
+        "trace":  "UC-PLT-11 / T-AUD-04"
+    },
+    {
+        "id":  "FR-PLT-015",
+        "description":  "When a user attempts to modify or delete an existing audit record through ordinary platform administration, the system shall reject that operation.",
+        "rationale":  "Maintains audit integrity (NIST, 2020/2025).",
+        "criterion":  "Ordinary administrator routes cannot alter historical audit-event content.",
+        "verification":  "Negative security test",
+        "priority":  "Must",
+        "standard":  "NIST audit and accountability",
+        "trace":  "UC-PLT-10 / T-AUD-05"
+    },
+    {
+        "id":  "NFR-PLT-007",
+        "description":  "The system shall produce complete required audit fields for every applicable privileged operation in the audit test suite.",
+        "rationale":  "Record completeness (NIST, 2006).",
+        "criterion":  "100% of 50 defined successful and rejected test operations contain the required event attributes (ET).",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "NIST SP 800-92",
+        "trace":  "NFR-T-07"
+    },
+    {
+        "id":  "NFR-PLT-008",
+        "description":  "The system shall exclude prohibited sensitive fields from audit records, audit views and exports.",
+        "rationale":  "Personal-data minimisation (POPIA, 2013; OWASP, n.d.-a).",
+        "criterion":  "Zero resident phone numbers, raw IP addresses, passwords, tokens, request bodies or report contents across 50 synthetic test cases (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "POPIA; OWASP",
+        "trace":  "NFR-T-08"
+    },
+    {
+        "id":  "NFR-PLT-009",
+        "description":  "The system shall complete an indexed audit search within the specified local benchmark time.",
+        "rationale":  "Operational efficiency (ISO, 2023).",
+        "criterion":  "p95 response ≤ 2 seconds over 10,000 synthetic audit events, five concurrent administrative sessions and documented local hardware (ET).",
+        "verification":  "Load test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-09"
+    },
+    {
+        "id":  "FR-PLT-016",
+        "description":  "When the administrator selects a security-event period, the system shall display recorded sign-in failures, throttling events and OTP challenge activity for that period.",
+        "rationale":  "Supports security observation (OWASP, n.d.-a).",
+        "criterion":  "Counts match recorded event categories; missing event sources are explicitly identified.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "OWASP Logging",
+        "trace":  "UC-PLT-12 / T-SEC-01"
+    },
+    {
+        "id":  "FR-PLT-017",
+        "description":  "When an OTP-related metric is displayed, the system shall distinguish recorded challenge activity from independently verified message delivery.",
+        "rationale":  "Prevents unsupported service claims (Google, 2016).",
+        "criterion":  "SMS delivery success remains Unknown when no provider delivery evidence exists.",
+        "verification":  "Test, inspection",
+        "priority":  "Must",
+        "standard":  "Observability integrity",
+        "trace":  "UC-PLT-12 / T-SEC-02"
+    },
+    {
+        "id":  "FR-PLT-018",
+        "description":  "When a security event is selected, the system shall display its event type, outcome, recorded time and permitted pseudonymous context.",
+        "rationale":  "Enables investigation without identity disclosure (OWASP, n.d.-a).",
+        "criterion":  "Raw IP addresses, request bodies, tokens and OTP values are absent.",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "OWASP Logging",
+        "trace":  "UC-PLT-13 / T-SEC-03"
+    },
+    {
+        "id":  "FR-PLT-019",
+        "description":  "When an authorised security review decision is recorded, the system shall preserve the decision, reviewer, timestamp and linked event category in an audit record.",
+        "rationale":  "Traceability of administrative decisions (NIST, 2006).",
+        "criterion":  "Recorded review actions appear in the audit history without copying restricted event data.",
+        "verification":  "Integration test",
+        "priority":  "Should",
+        "standard":  "NIST SP 800-92",
+        "trace":  "UC-PLT-14 / T-SEC-04"
+    },
+    {
+        "id":  "FR-PLT-020",
+        "description":  "When the administrator opens the security overview, the system shall distinguish observed security events, confirmed incidents and unavailable detection capabilities.",
+        "rationale":  "Prevents false assurance (OWASP, 2025).",
+        "criterion":  "Missing monitoring does not display as zero threats or as a healthy security status.",
+        "verification":  "Inspection, test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "UC-PLT-12 / T-SEC-05"
+    },
+    {
+        "id":  "NFR-PLT-010",
+        "description":  "The system shall prevent security-event views and exports from disclosing defined prohibited information.",
+        "rationale":  "Information confidentiality (POPIA, 2013).",
+        "criterion":  "Zero prohibited-field disclosures across 50 representative synthetic events and export tests (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "POPIA; OWASP",
+        "trace":  "NFR-T-10"
+    },
+    {
+        "id":  "NFR-PLT-011",
+        "description":  "The system shall preserve existing authentication throttling under the defined repeated-attempt test scenarios.",
+        "rationale":  "Resistance to authentication abuse (OWASP, 2025).",
+        "criterion":  "100% of 30 test sequences exceeding the currently configured throttling rules are rejected as specified, with no bypass through alternate staff endpoints (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-11"
+    },
+    {
+        "id":  "NFR-PLT-012",
+        "description":  "The system shall label security metrics according to the actual evidence available from their sources.",
+        "rationale":  "Measurement validity (Google, 2016).",
+        "criterion":  "100% of OTP delivery-related and authentication-security indicators use the correct evidence category across the test dataset (ET).",
+        "verification":  "Inspection, test",
+        "priority":  "Must",
+        "standard":  "Google SRE",
+        "trace":  "NFR-T-12"
+    },
+    {
+        "id":  "FR-PLT-021",
+        "description":  "When no verified backup evidence exists, the system shall display the backup state as Not configured or No verified backup.",
+        "rationale":  "Honest continuity reporting (NIST, 2010).",
+        "criterion":  "Local baseline does not display a successful backup timestamp or a fabricated recovery status.",
+        "verification":  "Demonstration",
+        "priority":  "Must",
+        "standard":  "NIST SP 800-34",
+        "trace":  "UC-PLT-15 / T-BAK-01"
+    },
+    {
+        "id":  "FR-PLT-022",
+        "description":  "When an authorised operator records a backup activity, the system shall retain its scope, recorded time, responsible operator and declared verification outcome.",
+        "rationale":  "Recovery accountability (NIST, 2010).",
+        "criterion":  "Entries identify database, media or both; unsupported claims are not automatically marked verified.",
+        "verification":  "Test",
+        "priority":  "Should",
+        "standard":  "NIST contingency planning",
+        "trace":  "UC-PLT-16 / T-BAK-02"
+    },
+    {
+        "id":  "FR-PLT-023",
+        "description":  "When a restore-test result is recorded, the system shall distinguish the test outcome from the existence of a backup file.",
+        "rationale":  "Restoration evidence (NIST, 2010).",
+        "criterion":  "A backup-entry record alone cannot produce a successful restore-test indicator.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "NIST contingency planning",
+        "trace":  "UC-PLT-17 / T-BAK-03"
+    },
+    {
+        "id":  "FR-PLT-024",
+        "description":  "When the Platform Administrator opens recovery guidance, the system shall display the approved recovery procedure and the latest available verification evidence.",
+        "rationale":  "Supports continuity response (NIST, 2010).",
+        "criterion":  "Guidance distinguishes database restoration, uploaded media and verification; absent procedures are identified as unavailable.",
+        "verification":  "Inspection, demonstration",
+        "priority":  "Must",
+        "standard":  "NIST SP 800-34",
+        "trace":  "UC-PLT-18 / T-BAK-04"
+    },
+    {
+        "id":  "FR-PLT-025",
+        "description":  "When recovery readiness is requested, the system shall report independently evidenced database, media and restore-test states.",
+        "rationale":  "Prevents incomplete recovery claims (NIST, 2010).",
+        "criterion":  "Missing evidence for any required component prevents an overall Verified recovery state.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "Continuity assurance",
+        "trace":  "UC-PLT-15 / T-BAK-05"
+    },
+    {
+        "id":  "NFR-PLT-013",
+        "description":  "The system shall prevent unverified recovery activities from being represented as successful in the console.",
+        "rationale":  "Integrity of operational status (ISO, 2023).",
+        "criterion":  "Zero false-positive Verified statuses across 20 missing, partial, failed and successful synthetic evidence scenarios (ET).",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-13"
+    },
+    {
+        "id":  "NFR-PLT-014",
+        "description":  "The system shall preserve the defined evidence fields in every operator-recorded backup and restore-test entry.",
+        "rationale":  "Traceability of recovery evidence (NIST, 2010).",
+        "criterion":  "100% of 30 accepted test entries contain operator, timestamp, activity scope and verification status (ET).",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "NIST SP 800-34",
+        "trace":  "NFR-T-14"
+    },
+    {
+        "id":  "NFR-PLT-015",
+        "description":  "The system shall present newly saved recovery evidence within the defined local refresh target.",
+        "rationale":  "Timely administrative visibility (ISO, 2023).",
+        "criterion":  "At least 95% of correctly saved test entries become visible within 5 seconds following refresh on the reference local environment (ET).",
+        "verification":  "Integration test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-15"
+    },
+    {
+        "id":  "FR-PLT-026",
+        "description":  "When the Platform Administrator reviews data retention, the system shall display the approved retention rule associated with each governed record category.",
+        "rationale":  "Retention limitation (POPIA, 2013).",
+        "criterion":  "Each configured category displays its approved duration, authority and effective date; unsupplied values are explicitly identified.",
+        "verification":  "Inspection, test",
+        "priority":  "Must",
+        "standard":  "POPIA, section 14",
+        "trace":  "UC-PLT-19 / T-PRV-01"
+    },
+    {
+        "id":  "FR-PLT-027",
+        "description":  "When the administrator opens the data-governance register, the system shall display the recorded personal-data categories, purposes, responsible functions and applicable safeguards.",
+        "rationale":  "Purpose specification and accountability (POPIA, 2013).",
+        "criterion":  "Governed categories identify their documented purpose and owner; unavailable records do not appear approved.",
+        "verification":  "Inspection, demonstration",
+        "priority":  "Should",
+        "standard":  "POPIA",
+        "trace":  "UC-PLT-20 / T-PRV-02"
+    },
+    {
+        "id":  "FR-PLT-028",
+        "description":  "When a record reaches its configured retention expiry, the system shall identify it as eligible for authorised disposition subject to recorded preservation restrictions.",
+        "rationale":  "Retention and restriction (POPIA, 2013).",
+        "criterion":  "Eligibility calculation uses the approved schedule; expiry alone does not silently delete records under a valid hold.",
+        "verification":  "Test, analysis",
+        "priority":  "Should",
+        "standard":  "POPIA, section 14",
+        "trace":  "UC-PLT-21 / T-PRV-03"
+    },
+    {
+        "id":  "FR-PLT-029",
+        "description":  "When an authorised data-subject request is registered, the system shall record its request category, received date, responsible reviewer and processing status without placing the underlying personal data in the governance log.",
+        "rationale":  "Data-subject participation (POPIA, 2013).",
+        "criterion":  "Request record supports controlled tracking without exposing resident telephone numbers or report content.",
+        "verification":  "Security test",
+        "priority":  "Should",
+        "standard":  "POPIA, sections 23–25",
+        "trace":  "UC-PLT-22 / T-PRV-04"
+    },
+    {
+        "id":  "FR-PLT-030",
+        "description":  "When a potential personal-information compromise is submitted for governance review, the system shall record the assessment status and available notification evidence for the responsible party.",
+        "rationale":  "Supports breach assessment and notification accountability (POPIA, 2013).",
+        "criterion":  "Dashboard distinguishes Suspected, Confirmed and Not established; a recorded event is not automatically represented as a completed statutory notification.",
+        "verification":  "Test, inspection",
+        "priority":  "Must",
+        "standard":  "POPIA, section 22",
+        "trace":  "UC-PLT-23 / T-PRV-05"
+    },
+    {
+        "id":  "NFR-PLT-016",
+        "description":  "The system shall exclude prohibited personal information from platform monitoring, security logs and audit exports.",
+        "rationale":  "Data minimisation and safeguards (POPIA, 2013).",
+        "criterion":  "Zero exposed resident phone numbers, raw IP addresses, tokens, request bodies or report content across 50 privacy test scenarios (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "POPIA, sections 9–14 and 19",
+        "trace":  "NFR-T-16"
+    },
+    {
+        "id":  "NFR-PLT-017",
+        "description":  "The system shall evaluate retention eligibility against the approved schedule applicable to each tested record category.",
+        "rationale":  "Compliance evidence (POPIA, 2013).",
+        "criterion":  "100% of 30 boundary-date and preservation-hold test cases match the supplied approved retention rules (ET).",
+        "verification":  "Test, analysis",
+        "priority":  "Must",
+        "standard":  "POPIA, section 14",
+        "trace":  "NFR-T-17"
+    },
+    {
+        "id":  "NFR-PLT-018",
+        "description":  "The system shall preserve authorised traceability for all recorded privacy-governance decisions.",
+        "rationale":  "Accountability (POPIA, 2013).",
+        "criterion":  "100% of 30 approved privacy-governance test actions record the responsible actor, decision category and timestamp without copying prohibited content (ET).",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "POPIA; NIST log management",
+        "trace":  "NFR-T-18"
+    },
+    {
+        "id":  "FR-PLT-031",
+        "description":  "When the Platform Administrator opens configuration information, the system shall display only approved, non-sensitive environment and application settings.",
+        "rationale":  "Configuration confidentiality (OWASP, 2025).",
+        "criterion":  "No secret environment values, credentials, signing keys or database passwords appear.",
+        "verification":  "Inspection, security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "UC-PLT-24 / T-CFG-01"
+    },
+    {
+        "id":  "FR-PLT-032",
+        "description":  "When release metadata is available, the system shall display the recorded application version, build identifier and release timestamp.",
+        "rationale":  "Release traceability (ISO, 2018).",
+        "criterion":  "Fields reflect the available build record; unavailable metadata appears as Unknown.",
+        "verification":  "Test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC/IEEE 29148",
+        "trace":  "UC-PLT-25 / T-CFG-02"
+    },
+    {
+        "id":  "FR-PLT-033",
+        "description":  "When an authorised administrator changes an approved configuration setting, the system shall record the permitted change details and decision outcome in the audit history.",
+        "rationale":  "Change accountability (NIST, 2020/2025).",
+        "criterion":  "Event contains actor, setting identifier, time and outcome without storing a secret value.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "NIST configuration management",
+        "trace":  "UC-PLT-26 / T-CFG-03"
+    },
+    {
+        "id":  "FR-PLT-034",
+        "description":  "When release readiness is reviewed, the system shall display the recorded outcomes and outstanding evidence for the approved release checklist.",
+        "rationale":  "Prevents unsupported release approval (ISO, 2018).",
+        "criterion":  "Missing checks remain Unverified; the console does not automatically infer approval from successful page rendering.",
+        "verification":  "Inspection, test",
+        "priority":  "Should",
+        "standard":  "Requirements traceability",
+        "trace":  "UC-PLT-27 / T-CFG-04"
+    },
+    {
+        "id":  "FR-PLT-035",
+        "description":  "When a platform requirement is selected, the system shall display its identifier, approved description, verification method and recorded evidence status.",
+        "rationale":  "Requirements-to-test traceability (ISO, 2018).",
+        "criterion":  "Requirements without test evidence do not display as Passed.",
+        "verification":  "Test, demonstration",
+        "priority":  "Must",
+        "standard":  "ISO/IEC/IEEE 29148",
+        "trace":  "UC-PLT-28 / T-CFG-05"
+    },
+    {
+        "id":  "NFR-PLT-019",
+        "description":  "The system shall prevent disclosure of defined application secrets through configuration pages and associated responses.",
+        "rationale":  "Information security (OWASP, 2025).",
+        "criterion":  "Zero exposed secret values across 30 representative configuration-view and endpoint tests (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-19"
+    },
+    {
+        "id":  "NFR-PLT-020",
+        "description":  "The system shall maintain a complete audit trail of accepted administrative configuration changes.",
+        "rationale":  "Change accountability (NIST, 2020/2025).",
+        "criterion":  "100% of 30 accepted test changes produce the required actor, configuration identifier, timestamp and outcome (ET).",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "NIST configuration management",
+        "trace":  "NFR-T-20"
+    },
+    {
+        "id":  "NFR-PLT-021",
+        "description":  "The system shall prevent requirements and release indicators from showing a passing status without recorded supporting evidence.",
+        "rationale":  "Verification integrity (ISO, 2018).",
+        "criterion":  "Zero unsupported Passed or Approved indicators across 30 synthetic missing, partial and complete evidence cases (ET).",
+        "verification":  "Test, inspection",
+        "priority":  "Must",
+        "standard":  "ISO/IEC/IEEE 29148",
+        "trace":  "NFR-T-21"
+    },
+    {
+        "id":  "FR-PLT-036",
+        "description":  "When an administrator navigates to a platform section, the system shall identify the current section and provide access to its authorised functions.",
+        "rationale":  "Supports orientation and navigation (W3C, 2024).",
+        "criterion":  "Current section is identified programmatically and visually; unauthorised functions are not accessible.",
+        "verification":  "Demonstration, test",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2",
+        "trace":  "UC-PLT-29 / T-UX-01"
+    },
+    {
+        "id":  "FR-PLT-037",
+        "description":  "When the administrator operates the navigation or a dialog using a keyboard, the system shall provide equivalent access to its supported actions.",
+        "rationale":  "Keyboard operability (W3C, 2024).",
+        "criterion":  "Main navigation, menus, forms and dialogs support appropriate keyboard activation and focus management.",
+        "verification":  "Accessibility test",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2",
+        "trace":  "UC-PLT-30 / T-UX-02"
+    },
+    {
+        "id":  "FR-PLT-038",
+        "description":  "When a console data request is loading, empty or unsuccessful, the system shall present an identifiable state and an appropriate available next action.",
+        "rationale":  "System status visibility (ISO, 2023).",
+        "criterion":  "Loading, Empty, Error and Unavailable states are distinguishable; retry is offered where safe.",
+        "verification":  "Demonstration, test",
+        "priority":  "Must",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "UC-PLT-31 / T-UX-03"
+    },
+    {
+        "id":  "FR-PLT-039",
+        "description":  "When a chart presents administrative measurements, the system shall provide an accessible text or tabular representation of the same supported data.",
+        "rationale":  "Accessible information alternatives (W3C, 2024).",
+        "criterion":  "A keyboard and screen-reader user can obtain the plotted values or equivalent summary.",
+        "verification":  "Accessibility test",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2",
+        "trace":  "UC-PLT-32 / T-UX-04"
+    },
+    {
+        "id":  "FR-PLT-040",
+        "description":  "When an administrator initiates a high-impact account or configuration action, the system shall present its consequences and require explicit confirmation before execution.",
+        "rationale":  "Error prevention and recovery (ISO, 2023).",
+        "criterion":  "Deactivation, privileged role changes and other designated actions require informed confirmation.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "Usability and error prevention",
+        "trace":  "UC-PLT-33 / T-UX-05"
+    },
+    {
+        "id":  "NFR-PLT-022",
+        "description":  "The system shall satisfy all applicable WCAG 2.2 Level A and Level AA success criteria across the designated Platform Administrator pages and states.",
+        "rationale":  "Accessible web interaction (W3C, 2024).",
+        "criterion":  "100% of applicable Level A/AA criteria pass at desktop and mobile viewports, including 320 CSS px reflow and keyboard testing (STD: WCAG 2.2 AA).",
+        "verification":  "Automated and manual accessibility audit",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2 AA",
+        "trace":  "NFR-T-22"
+    },
+    {
+        "id":  "NFR-PLT-023",
+        "description":  "The system shall provide pointer targets that meet WCAG 2.2\u0027s applicable minimum target-size requirement.",
+        "rationale":  "Reduces activation errors (W3C, 2024).",
+        "criterion":  "Target dimensions are at least 24 × 24 CSS px, or satisfy an explicit permitted exception (STD: WCAG 2.2, SC 2.5.8).",
+        "verification":  "Inspection, accessibility test",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2",
+        "trace":  "NFR-T-23"
+    },
+    {
+        "id":  "NFR-PLT-024",
+        "description":  "The system shall maintain the required contrast for applicable text and meaningful non-text interface elements.",
+        "rationale":  "Perceivability (W3C, 2024).",
+        "criterion":  "Normal text ≥ 4.5:1; large text ≥ 3:1; applicable non-text components ≥ 3:1, subject to WCAG exceptions, in light and dark themes (STD: WCAG 2.2 AA).",
+        "verification":  "Contrast analysis, accessibility test",
+        "priority":  "Must",
+        "standard":  "WCAG 2.2",
+        "trace":  "NFR-T-24"
+    },
+    {
+        "id":  "FR-PLT-041",
+        "description":  "When a platform directory or audit query exceeds the supported page size, the system shall return a bounded result page and navigation to additional records.",
+        "rationale":  "Limits resource consumption (ISO, 2023).",
+        "criterion":  "Results are paginated without duplicate or missing records under stable ordering.",
+        "verification":  "Test",
+        "priority":  "Must",
+        "standard":  "Performance efficiency",
+        "trace":  "UC-PLT-34 / T-REL-01"
+    },
+    {
+        "id":  "FR-PLT-042",
+        "description":  "When a required data source is unavailable, the system shall present a controlled unavailable state rather than a misleading zero-valued or successful result.",
+        "rationale":  "Failure transparency (Google, 2016).",
+        "criterion":  "Unavailable telemetry, backups and external services are not displayed as healthy.",
+        "verification":  "Fault-injection test",
+        "priority":  "Must",
+        "standard":  "Reliability; observability",
+        "trace":  "UC-PLT-35 / T-REL-02"
+    },
+    {
+        "id":  "FR-PLT-043",
+        "description":  "When an administrative data query fails, the system shall display a sanitised error response without exposing internal database or application diagnostics.",
+        "rationale":  "Failure containment (OWASP, 2025).",
+        "criterion":  "Internal exception details are absent from user-facing responses.",
+        "verification":  "Fault-injection and security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "UC-PLT-35 / T-REL-03"
+    },
+    {
+        "id":  "FR-PLT-044",
+        "description":  "When an administrator retries an unsuccessful account-management operation, the system shall prevent unintended duplicate effects from the repeated submission.",
+        "rationale":  "Transaction integrity (ISO, 2023).",
+        "criterion":  "Repeated submission does not create duplicate staff accounts or duplicate intended role changes.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "Reliability; data integrity",
+        "trace":  "UC-PLT-36 / T-REL-04"
+    },
+    {
+        "id":  "FR-PLT-045",
+        "description":  "When the administrator refreshes a read-only platform summary, the system shall retrieve current available evidence without creating a new operational event solely because the page was viewed.",
+        "rationale":  "Avoids misleading activity counts (Google, 2016).",
+        "criterion":  "Refresh does not alter account, audit, backup or incident business records, apart from separately identified access telemetry.",
+        "verification":  "Integration test",
+        "priority":  "Should",
+        "standard":  "Data integrity",
+        "trace":  "UC-PLT-37 / T-REL-05"
+    },
+    {
+        "id":  "NFR-PLT-025",
+        "description":  "The system shall meet the defined local response-time target for Platform Administrator read-only pages.",
+        "rationale":  "Performance efficiency (ISO, 2023).",
+        "criterion":  "p95 HTTP response ≤ 2 seconds with 100 registered synthetic accounts, five concurrent administrator sessions and a documented local benchmark host (ET).",
+        "verification":  "Load test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-25"
+    },
+    {
+        "id":  "NFR-PLT-026",
+        "description":  "The system shall complete expected administrative read requests at the defined success rate during a controlled local endurance test.",
+        "rationale":  "Operational reliability (ISO, 2023).",
+        "criterion":  "At least 99% of 200 scripted read requests over 30 minutes return their expected response class on the stable local test environment (ET; not a production uptime SLA).",
+        "verification":  "Endurance test",
+        "priority":  "Should",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-26"
+    },
+    {
+        "id":  "NFR-PLT-027",
+        "description":  "The system shall preserve the intended final account state during the defined repeated-submission and concurrent-update test suite.",
+        "rationale":  "Data consistency (ISO, 2023).",
+        "criterion":  "Zero unintended duplicate account creations or lost accepted state changes across 30 repeated/concurrent test scenarios using SQLite (ET).",
+        "verification":  "Concurrency test",
+        "priority":  "Must",
+        "standard":  "ISO/IEC 25010",
+        "trace":  "NFR-T-27"
+    },
+    {
+        "id":  "FR-PLT-046",
+        "description":  "When a user without active explicit Platform Administrator membership requests a platform-governance function, the system shall deny access regardless of unrelated operational roles or Django superuser status.",
+        "rationale":  "Default-deny authorisation (OWASP, n.d.-b).",
+        "criterion":  "Resident, Worker, COJ Administrator and unprovisioned superuser test accounts cannot enter protected platform routes.",
+        "verification":  "Negative security test",
+        "priority":  "Must",
+        "standard":  "OWASP authorisation",
+        "trace":  "UC-PLT-38 / T-ROL-01"
+    },
+    {
+        "id":  "FR-PLT-047",
+        "description":  "When an account possessing only Platform Administrator authority requests report triage, priority assessment, dispatch or repair operations, the system shall deny the requested operational action.",
+        "rationale":  "Separation of duties (OWASP, n.d.-b).",
+        "criterion":  "Platform-only accounts cannot assess, assign, close or otherwise operate infrastructure reports.",
+        "verification":  "Negative security test",
+        "priority":  "Must",
+        "standard":  "Least privilege",
+        "trace":  "UC-PLT-39 / T-ROL-02"
+    },
+    {
+        "id":  "FR-PLT-048",
+        "description":  "When authorised provisioning changes Platform Administrator membership, the system shall apply the explicit membership change and record its actor, target, operation and timestamp.",
+        "rationale":  "Controlled privileged access (NIST, 2020/2025).",
+        "criterion":  "Membership is not grantable through ordinary user forms; recorded grants and revocations are auditable.",
+        "verification":  "Integration test",
+        "priority":  "Must",
+        "standard":  "Privileged access governance",
+        "trace":  "UC-PLT-40 / T-ROL-03"
+    },
+    {
+        "id":  "FR-PLT-049",
+        "description":  "When a privileged-membership revocation would remove the last authorised recovery-capable administrator, the system shall reject the change until an approved recovery path exists.",
+        "rationale":  "Prevents administrative lockout (NIST, 2020/2025).",
+        "criterion":  "Last-administrator and self-revocation test scenarios cannot leave the platform without a supported recovery authority.",
+        "verification":  "Negative security test",
+        "priority":  "Must",
+        "standard":  "Continuity; access governance",
+        "trace":  "UC-PLT-41 / T-ROL-04"
+    },
+    {
+        "id":  "FR-PLT-050",
+        "description":  "When a user attempts an unauthorised administrative operation through a direct URL, API request or alternative HTTP method, the system shall enforce the same role boundary as the corresponding authorised workflow.",
+        "rationale":  "Prevents interface-bypass attacks (OWASP, n.d.-b).",
+        "criterion":  "Permission decisions do not depend on hidden navigation or disabled browser controls.",
+        "verification":  "Penetration and integration test",
+        "priority":  "Must",
+        "standard":  "OWASP authorisation",
+        "trace":  "UC-PLT-42 / T-ROL-05"
+    },
+    {
+        "id":  "NFR-PLT-028",
+        "description":  "The system shall enforce the approved role-action matrix across all identified privileged routes and supported request methods.",
+        "rationale":  "Consistent access control (OWASP, 2025).",
+        "criterion":  "100% of tested role, endpoint and method combinations produce the expected authorisation decision (ET).",
+        "verification":  "Automated authorisation matrix test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-28"
+    },
+    {
+        "id":  "NFR-PLT-029",
+        "description":  "The system shall make completed privileged-membership revocations effective on subsequent protected application requests.",
+        "rationale":  "Prevents continued privileged access (OWASP, 2025).",
+        "criterion":  "A revoked administrator is denied on the first subsequent protected request, including requests using previously issued credentials (ET).",
+        "verification":  "Integration and security test",
+        "priority":  "Must",
+        "standard":  "OWASP ASVS",
+        "trace":  "NFR-T-29"
+    },
+    {
+        "id":  "NFR-PLT-030",
+        "description":  "The system shall prevent cross-role privilege escalation through ordinary account-management and report-operation interfaces.",
+        "rationale":  "Defence against privilege escalation (OWASP, n.d.-b).",
+        "criterion":  "Zero unauthorised role grants or cross-role operational changes across 50 defined abuse-case tests (ET).",
+        "verification":  "Security test",
+        "priority":  "Must",
+        "standard":  "OWASP authorisation",
+        "trace":  "NFR-T-30"
+    }
+]

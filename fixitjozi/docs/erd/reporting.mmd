@@ -36,6 +36,24 @@ erDiagram
     User |o--o{ PlatformAdministrator : "granted_by"
     User |o--o{ PlatformAdministratorAudit : "actor"
     User |o--o{ PlatformAdministratorAudit : "subject"
+    User |o--o{ PlatformAuditEvent : "actor"
+    User |o--o{ PlatformAuditEvent : "subject"
+    User |o--o{ PlatformDataCategory : "reviewed_by"
+    User |o--o{ PlatformDataSubjectRequest : "reviewer"
+    PlatformRetentionRule ||--o{ PlatformDispositionCandidate : "retention_rule"
+    User |o--o{ PlatformDispositionCandidate : "registered_by"
+    User |o--o{ PlatformEvidenceRecord : "recorded_by"
+    User |o--o{ PlatformEvidenceRecord : "reviewed_by"
+    User |o--o{ PlatformIncident : "created_by"
+    User |o--o{ PlatformIncident : "updated_by"
+    PlatformDispositionCandidate ||--o{ PlatformPreservationHold : "candidate"
+    User |o--o{ PlatformPreservationHold : "recorded_by"
+    User |o--o{ PlatformPreservationHold : "released_by"
+    User |o--o{ PlatformPrivacyAssessment : "reviewer"
+    User |o--o{ PlatformRecoveryEvidence : "operator"
+    User |o--o{ PlatformRecoveryEvidence : "reviewer"
+    User |o--o{ PlatformRetentionRule : "approved_by"
+    User |o--o{ PlatformSecurityReview : "actor"
     Report ||--o{ ReportAreaClassification : "report"
     GeographicArea ||--o{ ReportAreaClassification : "area"
     User |o--o{ ReportAreaClassification : "classified_by"
@@ -231,6 +249,149 @@ erDiagram
         ForeignKey actor_id FK
         ForeignKey subject_id FK
         Char action
+        DateTime created_at
+    }
+    PlatformAuditEvent {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        ForeignKey subject_id FK
+        Char category
+        Char action
+        Char outcome
+        Char resource_type
+        Char resource_ref
+        Char summary
+        DateTime created_at
+    }
+    PlatformDataCategory {
+        BigAuto id PK
+        Slug code UK
+        Char data_categories
+        Char purpose
+        Char responsible_function
+        Char safeguards
+        Char status
+        Char authority
+        Char approval_reference
+        ForeignKey reviewed_by_id FK
+        DateTime updated_at
+    }
+    PlatformDataSubjectRequest {
+        BigAuto id PK
+        UUID reference UK
+        Char request_category
+        Char responsible_function
+        Char status
+        DateTime received_at
+        ForeignKey reviewer_id FK
+        DateTime processed_at
+    }
+    PlatformDispositionCandidate {
+        BigAuto id PK
+        ForeignKey retention_rule_id FK
+        Char evidence_reference
+        Date record_created_at
+        ForeignKey registered_by_id FK
+        DateTime registered_at
+    }
+    PlatformErrorEvent {
+        BigAuto id PK
+        Char route_id
+        Char exception_type
+        PositiveSmallInteger status_code
+        Char fingerprint
+        DateTime created_at
+    }
+    PlatformEvidenceRecord {
+        BigAuto id PK
+        Char record_type
+        Char record_code
+        Char result
+        Char verification_method
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        ForeignKey reviewed_by_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformIncident {
+        BigAuto id PK
+        UUID reference UK
+        Char category
+        Char classification
+        Char severity
+        Char status
+        Char evidence_reference
+        ForeignKey created_by_id FK
+        ForeignKey updated_by_id FK
+        DateTime created_at
+        DateTime updated_at
+        DateTime resolved_at
+    }
+    PlatformPreservationHold {
+        BigAuto id PK
+        ForeignKey candidate_id FK
+        Char reason
+        Char authority_reference
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        DateTime recorded_at
+        ForeignKey released_by_id FK
+        DateTime released_at
+        Char release_reference
+    }
+    PlatformPrivacyAssessment {
+        BigAuto id PK
+        UUID reference UK
+        Char event_category
+        Char classification
+        Char notification_state
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformRecoveryEvidence {
+        BigAuto id PK
+        Char activity
+        Char scope
+        Char result
+        ForeignKey operator_id FK
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime recorded_at
+        DateTime reviewed_at
+    }
+    PlatformRequestMetric {
+        BigAuto id PK
+        Char route_id
+        Char method
+        PositiveSmallInteger status_code
+        PositiveInteger duration_ms
+        DateTime created_at
+    }
+    PlatformRetentionRule {
+        BigAuto id PK
+        Slug category UK
+        PositiveInteger duration_days
+        Char authority
+        Date effective_date
+        Char approval_reference
+        ForeignKey approved_by_id FK
+        DateTime updated_at
+    }
+    PlatformSecurityEvent {
+        BigAuto id PK
+        Char category
+        Char outcome
+        Char route_id
+        DateTime created_at
+    }
+    PlatformSecurityReview {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        Char event_category
+        Char decision
         DateTime created_at
     }
     ReportAreaClassification {

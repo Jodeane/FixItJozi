@@ -79,9 +79,9 @@ class UserProfileAdmin(admin.ModelAdmin):
 
 @admin.register(OTP)
 class OTPAdmin(admin.ModelAdmin):
-    list_display = ("id", "phone", "created_at", "attempts", "is_verified")
-    exclude = ("code", "session_key")
-    readonly_fields = ("phone", "created_at", "attempts", "is_verified")
+    list_display = ("id", "created_at", "attempts", "verification_status", "delivery_status")
+    exclude = ("code", "session_key", "phone", "request_ip_hash")
+    readonly_fields = ("created_at", "attempts", "is_verified", "verification_status", "delivery_status")
 
     def has_add_permission(self, request):
         return False

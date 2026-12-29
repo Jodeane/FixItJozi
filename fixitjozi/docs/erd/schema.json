@@ -1339,6 +1339,62 @@
         "primary_key": false,
         "type": "BooleanField",
         "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "pending",
+            "Pending"
+          ],
+          [
+            "verified",
+            "Code verified"
+          ],
+          [
+            "invalidated",
+            "Invalidated"
+          ],
+          [
+            "unknown",
+            "Unknown (legacy outcome)"
+          ]
+        ],
+        "column": "verification_status",
+        "default": "pending",
+        "indexed": true,
+        "max_length": 12,
+        "name": "verification_status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "unknown",
+            "Unknown"
+          ],
+          [
+            "failed",
+            "Failed"
+          ]
+        ],
+        "column": "delivery_status",
+        "default": "unknown",
+        "indexed": false,
+        "max_length": 12,
+        "name": "delivery_status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
       }
     ],
     "indexes": [],
@@ -1559,6 +1615,2313 @@
     "label": "core.PlatformAdministratorAudit",
     "name": "PlatformAdministratorAudit",
     "table": "core_platformadministratoraudit",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "subject_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "subject",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "account",
+            "Account"
+          ],
+          [
+            "organisation",
+            "Organisation"
+          ],
+          [
+            "security",
+            "Security"
+          ],
+          [
+            "audit",
+            "Audit"
+          ],
+          [
+            "recovery",
+            "Recovery"
+          ],
+          [
+            "privacy",
+            "Privacy"
+          ],
+          [
+            "configuration",
+            "Configuration"
+          ],
+          [
+            "release",
+            "Release"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": true,
+        "max_length": 20,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "action",
+        "default": null,
+        "indexed": true,
+        "max_length": 40,
+        "name": "action",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "success",
+            "Success"
+          ],
+          [
+            "rejected",
+            "Rejected"
+          ],
+          [
+            "failure",
+            "Failure"
+          ]
+        ],
+        "column": "outcome",
+        "default": null,
+        "indexed": true,
+        "max_length": 12,
+        "name": "outcome",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "resource_type",
+        "default": null,
+        "indexed": false,
+        "max_length": 40,
+        "name": "resource_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "resource_ref",
+        "default": null,
+        "indexed": false,
+        "max_length": 80,
+        "name": "resource_ref",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "summary",
+        "default": null,
+        "indexed": false,
+        "max_length": 240,
+        "name": "summary",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [
+      "<Index: fields=['created_at', 'category', 'outcome'] name='plt_audit_time_cat_out'>"
+    ],
+    "label": "core.PlatformAuditEvent",
+    "name": "PlatformAuditEvent",
+    "table": "core_platformauditevent",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "code",
+        "default": null,
+        "indexed": true,
+        "max_length": 60,
+        "name": "code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "SlugField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "data_categories",
+        "default": null,
+        "indexed": false,
+        "max_length": 240,
+        "name": "data_categories",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "purpose",
+        "default": null,
+        "indexed": false,
+        "max_length": 240,
+        "name": "purpose",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "responsible_function",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "responsible_function",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "safeguards",
+        "default": null,
+        "indexed": false,
+        "max_length": 240,
+        "name": "safeguards",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "draft",
+            "Draft"
+          ],
+          [
+            "documented",
+            "Documented"
+          ],
+          [
+            "approved",
+            "Approved"
+          ]
+        ],
+        "column": "status",
+        "default": "draft",
+        "indexed": false,
+        "max_length": 12,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "authority",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "authority",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "approval_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "approval_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewed_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "reviewed_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformDataCategory",
+    "name": "PlatformDataCategory",
+    "table": "core_platformdatacategory",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "reference",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "access",
+            "Access"
+          ],
+          [
+            "correction",
+            "Correction"
+          ],
+          [
+            "deletion",
+            "Deletion"
+          ],
+          [
+            "objection",
+            "Objection"
+          ],
+          [
+            "other",
+            "Other"
+          ]
+        ],
+        "column": "request_category",
+        "default": null,
+        "indexed": false,
+        "max_length": 20,
+        "name": "request_category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "responsible_function",
+        "default": null,
+        "indexed": false,
+        "max_length": 120,
+        "name": "responsible_function",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "received",
+            "Received"
+          ],
+          [
+            "in_review",
+            "In Review"
+          ],
+          [
+            "awaiting_information",
+            "Awaiting Information"
+          ],
+          [
+            "completed",
+            "Completed"
+          ],
+          [
+            "declined",
+            "Declined"
+          ]
+        ],
+        "column": "status",
+        "default": "received",
+        "indexed": false,
+        "max_length": 24,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "received_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "received_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewer_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "reviewer",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "processed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "processed_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformDataSubjectRequest",
+    "name": "PlatformDataSubjectRequest",
+    "table": "core_platformdatasubjectrequest",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "retention_rule_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "retention_rule",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "PROTECT",
+          "one_to_one": false,
+          "target": "PlatformRetentionRule"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "record_created_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "record_created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "registered_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "registered_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "registered_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "registered_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformDispositionCandidate",
+    "name": "PlatformDispositionCandidate",
+    "table": "core_platformdispositioncandidate",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "route_id",
+        "default": null,
+        "indexed": true,
+        "max_length": 100,
+        "name": "route_id",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "exception_type",
+        "default": null,
+        "indexed": false,
+        "max_length": 80,
+        "name": "exception_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "status_code",
+        "default": 500,
+        "indexed": false,
+        "max_length": null,
+        "name": "status_code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveSmallIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "fingerprint",
+        "default": null,
+        "indexed": true,
+        "max_length": 64,
+        "name": "fingerprint",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [
+      "<Index: fields=['created_at', 'route_id'] name='plt_error_time_route'>"
+    ],
+    "label": "core.PlatformErrorEvent",
+    "name": "PlatformErrorEvent",
+    "table": "core_platformerrorevent",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "requirement",
+            "Requirement"
+          ],
+          [
+            "release_check",
+            "Release check"
+          ]
+        ],
+        "column": "record_type",
+        "default": null,
+        "indexed": false,
+        "max_length": 20,
+        "name": "record_type",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "record_code",
+        "default": null,
+        "indexed": true,
+        "max_length": 40,
+        "name": "record_code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "unverified",
+            "Unverified"
+          ],
+          [
+            "partial",
+            "Partial"
+          ],
+          [
+            "passed",
+            "Passed"
+          ],
+          [
+            "failed",
+            "Failed"
+          ],
+          [
+            "blocked",
+            "Blocked"
+          ]
+        ],
+        "column": "result",
+        "default": "unverified",
+        "indexed": false,
+        "max_length": 16,
+        "name": "result",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "verification_method",
+        "default": null,
+        "indexed": false,
+        "max_length": 80,
+        "name": "verification_method",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 200,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "recorded_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "recorded_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewed_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "reviewed_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "reviewed_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [
+      "<Index: fields=['record_type', 'record_code', 'created_at'] name='plt_evidence_type_code'>"
+    ],
+    "label": "core.PlatformEvidenceRecord",
+    "name": "PlatformEvidenceRecord",
+    "table": "core_platformevidencerecord",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "reference",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "authentication",
+            "Authentication"
+          ],
+          [
+            "service_availability",
+            "Service Availability"
+          ],
+          [
+            "privacy",
+            "Privacy"
+          ],
+          [
+            "data_integrity",
+            "Data Integrity"
+          ],
+          [
+            "other_security",
+            "Other Security"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": true,
+        "max_length": 32,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "suspected",
+            "Suspected"
+          ],
+          [
+            "confirmed",
+            "Confirmed"
+          ],
+          [
+            "not_established",
+            "Not Established"
+          ]
+        ],
+        "column": "classification",
+        "default": "suspected",
+        "indexed": true,
+        "max_length": 20,
+        "name": "classification",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "low",
+            "Low"
+          ],
+          [
+            "medium",
+            "Medium"
+          ],
+          [
+            "high",
+            "High"
+          ],
+          [
+            "critical",
+            "Critical"
+          ]
+        ],
+        "column": "severity",
+        "default": "medium",
+        "indexed": false,
+        "max_length": 12,
+        "name": "severity",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "open",
+            "Open"
+          ],
+          [
+            "investigating",
+            "Investigating"
+          ],
+          [
+            "contained",
+            "Contained"
+          ],
+          [
+            "resolved",
+            "Resolved"
+          ],
+          [
+            "closed",
+            "Closed"
+          ]
+        ],
+        "column": "status",
+        "default": "open",
+        "indexed": true,
+        "max_length": 16,
+        "name": "status",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "created_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "updated_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "updated_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "resolved_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "resolved_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformIncident",
+    "name": "PlatformIncident",
+    "table": "core_platformincident",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "candidate_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "candidate",
+        "nullable": false,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "CASCADE",
+          "one_to_one": false,
+          "target": "PlatformDispositionCandidate"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "legal_hold",
+            "Legal Hold"
+          ],
+          [
+            "investigation",
+            "Investigation"
+          ],
+          [
+            "contractual",
+            "Contractual"
+          ],
+          [
+            "operational",
+            "Operational"
+          ],
+          [
+            "other",
+            "Other"
+          ]
+        ],
+        "column": "reason",
+        "default": null,
+        "indexed": false,
+        "max_length": 20,
+        "name": "reason",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "authority_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "authority_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "recorded_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "recorded_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "recorded_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "recorded_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "released_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "released_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "released_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "released_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "release_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "release_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformPreservationHold",
+    "name": "PlatformPreservationHold",
+    "table": "core_platformpreservationhold",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "reference",
+        "default": "uuid.uuid4",
+        "indexed": false,
+        "max_length": 32,
+        "name": "reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "UUIDField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "event_category",
+        "default": null,
+        "indexed": false,
+        "max_length": 40,
+        "name": "event_category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "suspected",
+            "Suspected"
+          ],
+          [
+            "confirmed",
+            "Confirmed"
+          ],
+          [
+            "not_established",
+            "Not Established"
+          ]
+        ],
+        "column": "classification",
+        "default": "suspected",
+        "indexed": false,
+        "max_length": 20,
+        "name": "classification",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "unknown",
+            "Unknown"
+          ],
+          [
+            "not_required",
+            "Not Required"
+          ],
+          [
+            "pending",
+            "Pending"
+          ],
+          [
+            "notified",
+            "Notified"
+          ]
+        ],
+        "column": "notification_state",
+        "default": "unknown",
+        "indexed": false,
+        "max_length": 16,
+        "name": "notification_state",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewer_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "reviewer",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "reviewed_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformPrivacyAssessment",
+    "name": "PlatformPrivacyAssessment",
+    "table": "core_platformprivacyassessment",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "backup",
+            "Backup"
+          ],
+          [
+            "restore_test",
+            "Restore test"
+          ]
+        ],
+        "column": "activity",
+        "default": null,
+        "indexed": false,
+        "max_length": 16,
+        "name": "activity",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "database",
+            "Database"
+          ],
+          [
+            "media",
+            "Media"
+          ],
+          [
+            "database_media",
+            "Database_Media"
+          ]
+        ],
+        "column": "scope",
+        "default": null,
+        "indexed": false,
+        "max_length": 16,
+        "name": "scope",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "recorded",
+            "Recorded"
+          ],
+          [
+            "passed",
+            "Passed"
+          ],
+          [
+            "failed",
+            "Failed"
+          ],
+          [
+            "unverified",
+            "Unverified"
+          ]
+        ],
+        "column": "result",
+        "default": "unverified",
+        "indexed": false,
+        "max_length": 16,
+        "name": "result",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "operator_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "operator",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "evidence_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "evidence_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewer_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "reviewer",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "recorded_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "recorded_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "reviewed_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "reviewed_at",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformRecoveryEvidence",
+    "name": "PlatformRecoveryEvidence",
+    "table": "core_platformrecoveryevidence",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "route_id",
+        "default": null,
+        "indexed": true,
+        "max_length": 100,
+        "name": "route_id",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "method",
+        "default": null,
+        "indexed": false,
+        "max_length": 8,
+        "name": "method",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "status_code",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "status_code",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveSmallIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "duration_ms",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "duration_ms",
+        "nullable": false,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [
+      "<Index: fields=['created_at', 'route_id'] name='plt_metric_time_route'>"
+    ],
+    "label": "core.PlatformRequestMetric",
+    "name": "PlatformRequestMetric",
+    "table": "core_platformrequestmetric",
+    "unique_together": []
+  },
+  {
+    "constraints": [
+      "<CheckConstraint: condition=(OR: ('duration_days__isnull', True), ('duration_days__gt', 0)) name='positive_retention_duration'>"
+    ],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "category",
+        "default": null,
+        "indexed": true,
+        "max_length": 60,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "SlugField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "duration_days",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "duration_days",
+        "nullable": true,
+        "primary_key": false,
+        "type": "PositiveIntegerField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "authority",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "authority",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "effective_date",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "effective_date",
+        "nullable": true,
+        "primary_key": false,
+        "type": "DateField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "approval_reference",
+        "default": null,
+        "indexed": false,
+        "max_length": 160,
+        "name": "approval_reference",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "approved_by_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "approved_by",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": true,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "updated_at",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "updated_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformRetentionRule",
+    "name": "PlatformRetentionRule",
+    "table": "core_platformretentionrule",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "login_throttled",
+            "Login Throttled"
+          ],
+          [
+            "authentication_rejected",
+            "Authentication Rejected"
+          ],
+          [
+            "otp_throttled",
+            "Otp Throttled"
+          ],
+          [
+            "otp_verification_rejected",
+            "Otp Verification Rejected"
+          ],
+          [
+            "otp_delivery_unavailable",
+            "Otp Delivery Unavailable"
+          ]
+        ],
+        "column": "category",
+        "default": null,
+        "indexed": true,
+        "max_length": 32,
+        "name": "category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "rejected",
+            "Rejected"
+          ],
+          [
+            "unavailable",
+            "Unavailable"
+          ]
+        ],
+        "column": "outcome",
+        "default": null,
+        "indexed": false,
+        "max_length": 16,
+        "name": "outcome",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "route_id",
+        "default": null,
+        "indexed": false,
+        "max_length": 100,
+        "name": "route_id",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [
+      "<Index: fields=['created_at', 'category'] name='plt_sec_time_cat'>"
+    ],
+    "label": "core.PlatformSecurityEvent",
+    "name": "PlatformSecurityEvent",
+    "table": "core_platformsecurityevent",
+    "unique_together": []
+  },
+  {
+    "constraints": [],
+    "fields": [
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": true,
+        "choices": [],
+        "column": "id",
+        "default": null,
+        "indexed": false,
+        "max_length": null,
+        "name": "id",
+        "nullable": false,
+        "primary_key": true,
+        "type": "BigAutoField",
+        "unique": true
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "actor_id",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "actor",
+        "nullable": true,
+        "primary_key": false,
+        "relation": {
+          "on_delete": "SET_NULL",
+          "one_to_one": false,
+          "target": "User"
+        },
+        "type": "ForeignKey",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [],
+        "column": "event_category",
+        "default": null,
+        "indexed": false,
+        "max_length": 32,
+        "name": "event_category",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": false,
+        "blank": false,
+        "choices": [
+          [
+            "monitor",
+            "Monitor"
+          ],
+          [
+            "benign",
+            "Benign"
+          ],
+          [
+            "escalated",
+            "Escalated"
+          ],
+          [
+            "not_established",
+            "Not Established"
+          ]
+        ],
+        "column": "decision",
+        "default": null,
+        "indexed": false,
+        "max_length": 20,
+        "name": "decision",
+        "nullable": false,
+        "primary_key": false,
+        "type": "CharField",
+        "unique": false
+      },
+      {
+        "auto_now": false,
+        "auto_now_add": true,
+        "blank": true,
+        "choices": [],
+        "column": "created_at",
+        "default": null,
+        "indexed": true,
+        "max_length": null,
+        "name": "created_at",
+        "nullable": false,
+        "primary_key": false,
+        "type": "DateTimeField",
+        "unique": false
+      }
+    ],
+    "indexes": [],
+    "label": "core.PlatformSecurityReview",
+    "name": "PlatformSecurityReview",
+    "table": "core_platformsecurityreview",
     "unique_together": []
   },
   {

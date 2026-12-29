@@ -3,6 +3,7 @@ from django.core.exceptions import PermissionDenied
 from django.db import transaction
 from django.utils import timezone
 from core.models import JWTSession, Team, TeamAudit, TeamMember, WorkerExpertise
+from core.audit import record_platform_audit
 from core.roles import is_coj_administrator, is_system_administrator, apply_role
 
 
@@ -38,6 +39,9 @@ def create_team_account(actor, form):
     apply_role(user, role)
     TeamAudit.objects.create(actor=actor, subject=user, action="created",
         summary=f"Created {role} account; team: {team.code if team else 'unassigned'}.")
+    record_platform_audit(actor=actor, subject=user, category="account", action="account_created",
+        outcome="success", resource_type="staff_account",
+        summary="Staff account provisioned with a required first password change.")
     return user
 
 
@@ -47,6 +51,8 @@ def save_department(actor, form):
     department = form.save()
     TeamAudit.objects.create(actor=actor, action="department_changed",
         summary=f"Saved department configuration {department.code}.")
+    record_platform_audit(actor=actor, category="organisation", action="department_saved",
+        outcome="success", resource_type="department", summary="Department configuration saved.")
     return department
 
 
@@ -55,6 +61,8 @@ def save_team(actor, form):
     require_system_admin(actor)
     team = form.save()
     TeamAudit.objects.create(actor=actor, action="team_changed", summary=f"Saved team configuration {team.code}.")
+    record_platform_audit(actor=actor, category="organisation", action="team_saved",
+        outcome="success", resource_type="team", summary="Team configuration saved.")
     return team
 
 
@@ -81,6 +89,8 @@ def update_worker_membership(actor, form):
         summary=(f"Worker membership: {previous_team}/{previous_department} -> "
             f"{team.code}/{team.department.code if team.department else 'unassigned'}; "
             f"expertise {','.join(previous_expertise) or 'none'} -> {','.join(new_expertise) or 'none'}."))
+    record_platform_audit(actor=actor, subject=member.user, category="organisation", action="membership_changed",
+        outcome="success", resource_type="worker_membership", summary="Worker team membership and expertise updated.")
     return member
 
 
@@ -96,6 +106,8 @@ def reset_team_password(actor, target, form):
     JWTSession.objects.filter(user=user, revoked_at__isnull=True).update(revoked_at=timezone.now())
     TeamAudit.objects.create(actor=actor, subject=user, action="password_reset",
         summary="Initial password reset; account holder must change it at sign-in.")
+    record_platform_audit(actor=actor, subject=user, category="account", action="password_reset",
+        outcome="success", resource_type="staff_account", summary="Password reset; existing JWT sessions revoked.")
 
 
 @transaction.atomic
@@ -124,3 +136,5 @@ def update_team_account(actor, target, data):
         summary=(f"Role: {before_role} -> {role}; active: {before_active} -> {target.is_active}; "
             f"team: {before_team} -> {team_code or 'unassigned'}; department: {before_department} -> "
             f"{team.department.code if team and team.department else 'unassigned'}."))
+    record_platform_audit(actor=actor, subject=target, category="account", action="account_updated",
+        outcome="success", resource_type="staff_account", summary="Account role, status, or contact fields updated.")

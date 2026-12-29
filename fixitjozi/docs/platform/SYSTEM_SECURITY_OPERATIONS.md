@@ -1,87 +1,121 @@
 # System & Security operations
 
-## Current monitoring sources
+## Monitoring and error observations
 
-The System & Security console intentionally distinguishes a measured zero from
-an unavailable source. The current code has no request-performance store,
-sanitized application-error store, incident register, backup inventory, restore
-evidence, external uptime provider, background-job monitor, or OTP delivery
-receipt source.
+`RequestObservationMiddleware` stores one privacy-limited measurement for each
+eligible request while `PLATFORM_TELEMETRY_ENABLED` is enabled. It records a
+named route, method, response status, elapsed milliseconds, and timestamp. It
+does not store request paths, query strings, bodies, IP addresses, user IDs,
+report references, phone numbers, or credentials. Health, performance, and
+application-error pages are excluded to avoid measuring their own refreshes.
 
-| Page | Current source | Meaning |
-|---|---|---|
-| Technical Operations | Database `SELECT 1`, configured storage `exists()` check, source inventory | Database/storage are point-in-time probes. They do not establish uptime, capacity, backup state, or job health. |
-| Performance | No source | Request volume, p50/p95, 5xx rate and slow routes are not measured. |
-| Application Errors | Django console logging only | There is no retained, searchable, grouped safe error event. |
-| Security Events | `TeamLoginAttempt`, `OTP` | Counts are aggregated by date. OTP challenges do not mean an SMS was delivered. |
-| Audit Logs | `PlatformAdministratorAudit`, `TeamAudit` | Search and date/action filters are applied to these records; free-form audit summaries are not displayed or searched. |
-| Incidents | No source | No incident record is fabricated from unavailable monitors. |
-| Backups & Recovery | No source | No backup success or restore readiness is claimed. |
+Performance views use stored samples for the selected 24-hour, 7-day, or
+30-day window. Overall and per-route p50 use the median; p95 uses the nearest
+rank. Error rate is measured 5xx responses divided by all recorded requests.
+Charts include equivalent data tables. With no denominator, the page reports
+Insufficient data rather than a zero error rate. Route summaries show route
+names and never raw URLs.
 
-The Technical Operations coverage bar counts the inventory entries marked
-available, unavailable, and unknown. It summarizes the current source
-configuration; it is not a time series or uptime percentage. Performance and
-application-error pages show labeled chart frames without plotted values while
-their sources are absent. Their axes state the requested units and time period.
-Audit and security graphs plot only filtered database records. Recovery and
-incident diagrams show process steps; they do not imply completed events.
-The browser-capture tool seeds a varied seven-day security series in its
-temporary SQLite database to exercise the SVG graph. That fixture is synthetic,
-is deleted at capture exit, and is never added to the application's database.
+Unexpected errors on `/platform/` return a generic response even when Django
+debug mode is on. The error store contains route name, exception class, status,
+timestamp, and a grouping fingerprint; it excludes exception messages, stack
+traces, and request data. Normal 403 and 404 responses retain their status.
 
-## Privacy and access
+This is local synchronous database instrumentation. The deployment owner must
+run the specified local load and endurance benchmarks before production use.
+The project has not been given an approved retention period for these
+observations, so the retention owner must set and review one before production
+retention is considered complete. External uptime, background-job, and error
+aggregation providers are not connected.
 
-Every `/platform/` view, including monitoring pages, requires explicit active
-`PlatformAdministrator` membership. A Django staff/superuser flag alone is not
-enough. The role does not grant COJ report dispatch or worker repair access.
-Authentication hashes, OTP phone/code fields, request bodies, tokens, audit
-summaries, and report data are not rendered in these pages. Audit usernames are
-limited to authorized administration views.
+## Security and audit records
 
-Date filters default to the last seven local dates, normalize inverted ranges,
-and cap one query to 91 dates. Audit sources paginate independently at 20 rows
-per page. Security event views show daily aggregate tables and charts; they do
-not reveal event identifiers or identity/network hashes.
+Security Events aggregates existing failed staff sign-in records, OTP challenge
+states, and recorded authentication throttle or availability events. OTP
+verification and delivery are separate: legacy challenge outcomes are marked
+Unknown because the old boolean could not distinguish verification from
+invalidation; message delivery remains Unknown without provider receipt data.
+Security views never render OTP values, phone numbers, identity hashes, network
+hashes, or request content.
 
-## Required setup before enabling telemetry
+Privileged account, organisation, recovery, privacy, incident, audit, and
+release actions write allowlisted `PlatformAuditEvent` rows. Rejected or failed
+privileged POST requests record a route identifier and outcome without copying
+the submitted form. Historical sources remain visible with generic summaries.
+Audit records have no ordinary edit or delete controls. They are
+application-level append-oriented records, not cryptographically tamper-proof
+and not forwarded to a separate audit service.
 
-1. Select an internal aggregation design or external monitoring provider.
-2. Approve event fields, route allowlist, sampling/aggregation, retention,
-   access controls, and whether information may leave the deployment.
-3. Instrument request status class and monotonic elapsed duration without
-   storing URL parameters, request bodies, IP addresses, report identifiers,
-   phone numbers, or credentials. Avoid synchronous per-request SQLite writes.
-4. Validate percentile and error-rate calculations on synthetic requests. Use
-   `p95 = duration at the nearest-rank ceil(0.95 × n) position after sorting`
-   and `5xx rate = measured 5xx responses / all measured requests × 100`.
-   Publish an insufficient-sample state until the owner approves a minimum.
-5. Add an error collector only after sanitization rules and retention are
-   reviewed. Persist classifications, safe component/route identifiers,
-   timestamps, and counts, not traceback locals or request content.
-6. Configure real backup metadata and restore-drill evidence from protected
-   operations tooling. Do not create a browser action that overwrites production.
+Resident phone-based account names are pseudonymised in directory, audit, and
+export views. Resident names and account contact fields are not copied into
+security metrics or platform audit summaries.
 
-## Schema approval request: incident management
+## Account and role changes
 
-Persistent incidents cannot be implemented using current models. Approval is
-required before any protected database structure is altered. The proposed
-additive change is:
+System Administrator access requires active explicit `PlatformAdministrator`
+membership. Django staff and superuser flags alone do not grant platform
+governance access. Platform Administrators do not receive COJ report triage,
+dispatch, or repair authority.
 
-- `PlatformIncident`: title (bounded), severity choice, component choice,
-  sanitized description, status choice (`open`, `investigating`, `resolved`),
-  nullable owner foreign key with `SET_NULL`, required resolution summary when
-  resolved, and created/updated/resolved timestamps.
-- `PlatformIncidentEvent`: foreign key to incident, nullable actor foreign key
-  with `SET_NULL`, allowlisted event type, bounded sanitized note and timestamp;
-  rows are append-only in the application and exposed read-only in the console.
-- One new additive migration, admin POST forms/views protected by the existing
-  explicit Platform Administrator policy, and tests for role denial, status
-  transitions, audit event persistence, and unsafe-content exclusion.
-- New directory and detail routes under `/platform/incidents/`; no automatic
-  incident creation from missing monitoring providers.
+Staff account changes remain server-authorised and CSRF-protected. Role or
+active-state changes revoke the user's issued JWT sessions. Worker team and
+department changes are audited separately from report assignments. Platform
+membership grants and revocations use the interactive provisioning command;
+the last active System Administrator cannot be removed.
 
-No incident model or migration was created in this iteration. Performance and
-application-error persistence likewise need an approved source/schema decision.
+## Incidents and recovery
+
+The incident register accepts human assessments only. Each entry needs an
+opaque evidence reference; a Confirmed classification also needs explicit
+confirmation. Authentication events and missing monitoring providers do not
+create incidents automatically. Automated detection and an externally managed
+incident workflow are not configured.
+
+Recovery entries distinguish backup activity from restore tests. Operators can
+record evidence, but a different administrator must review it before the
+console labels it verified. Readiness requires reviewed database and media
+backup evidence plus database and media restore-test evidence. No backup
+provider, approved recovery runbook, RPO, or RTO was supplied, so deployment
+readiness remains unverified until those inputs are recorded.
+
+## Privacy, retention, and release evidence
+
+The data-governance page holds retention rules, data categories, privacy
+assessments, and data-subject request workflow records without storing request
+contents or the underlying person's contact details. A request starts in
+Received and follows explicit status transitions; completed and declined
+requests are final in this workflow.
+
+Retention eligibility is calculated only for opaque record references that an
+administrator registers against an approved rule. The result checks the rule's
+authority, approval, effective date, retention duration, and recorded
+preservation holds. Records dated before the schedule's effective date remain
+Unknown until applicability is established. Eligibility is advisory: the
+console does not scan or delete underlying records. Hold release requires a
+different administrator and an evidence reference. No statutory retention
+schedule or privacy notification policy was supplied.
+
+The requirements catalogue contains all 80 supplied functional and
+non-functional requirements, their acceptance criteria, verification method,
+priority, standard, and trace. Requirement and release evidence starts
+Unverified. A separate administrator and an opaque evidence reference are
+required before a result can be shown as Passed. A catalogue entry alone is
+not proof that its acceptance criterion passed.
+
+## Remaining external inputs
+
+- Approved record categories, retention periods, policy authority, and hold
+  rules for the deployment.
+- SMS delivery provider and independently verifiable delivery receipts.
+- Production uptime and background-job monitoring sources.
+- Protected database and media backup sources, recovery procedure, RPO, and RTO.
+- Deployment version/build metadata and release owner approval.
+- Numeric local benchmark thresholds and a controlled endurance-test profile.
+- A formal WCAG 2.2 Level A/AA audit across the specified pages and states.
+
+Until these inputs exist, the console uses Unknown, Unavailable, or
+Insufficient data states and does not claim production readiness or formal
+compliance.
 
 ## Validation commands
 
@@ -93,7 +127,7 @@ Run from `fixitjozi/`:
 ..\.venv\Scripts\python.exe manage.py export_erd --check
 ```
 
-The screenshot capture tool uses an isolated temporary SQLite database and
-synthetic records. Set an output directory outside `docs/screenshots/platform/current`
-to preserve existing captures.
-
+The platform screenshot tool creates an isolated temporary SQLite database and
+uses synthetic fixtures only. Its temporary database and generated runtime
+credentials are removed when capture ends; no fixture rows are added to the
+application database.

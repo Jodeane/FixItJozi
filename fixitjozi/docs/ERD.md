@@ -2,7 +2,7 @@
 
 Generated from the Django models. Do not edit generated files by hand.
 
-Schema fingerprint: `f2bd7d5c684a14089cf5e5f007a94dbef272bcc3e2d0c016be585c9d795a0e7e`.
+Schema fingerprint: `777aaaf71b867a5bec4be715b511e86a8b98e49c97d8b4cc5974442211434b5b`.
 
 ## Scope and update process
 
@@ -55,6 +55,24 @@ erDiagram
     User |o--o{ PlatformAdministrator : "granted_by"
     User |o--o{ PlatformAdministratorAudit : "actor"
     User |o--o{ PlatformAdministratorAudit : "subject"
+    User |o--o{ PlatformAuditEvent : "actor"
+    User |o--o{ PlatformAuditEvent : "subject"
+    User |o--o{ PlatformDataCategory : "reviewed_by"
+    User |o--o{ PlatformDataSubjectRequest : "reviewer"
+    PlatformRetentionRule ||--o{ PlatformDispositionCandidate : "retention_rule"
+    User |o--o{ PlatformDispositionCandidate : "registered_by"
+    User |o--o{ PlatformEvidenceRecord : "recorded_by"
+    User |o--o{ PlatformEvidenceRecord : "reviewed_by"
+    User |o--o{ PlatformIncident : "created_by"
+    User |o--o{ PlatformIncident : "updated_by"
+    PlatformDispositionCandidate ||--o{ PlatformPreservationHold : "candidate"
+    User |o--o{ PlatformPreservationHold : "recorded_by"
+    User |o--o{ PlatformPreservationHold : "released_by"
+    User |o--o{ PlatformPrivacyAssessment : "reviewer"
+    User |o--o{ PlatformRecoveryEvidence : "operator"
+    User |o--o{ PlatformRecoveryEvidence : "reviewer"
+    User |o--o{ PlatformRetentionRule : "approved_by"
+    User |o--o{ PlatformSecurityReview : "actor"
     Report ||--o{ ReportAreaClassification : "report"
     GeographicArea ||--o{ ReportAreaClassification : "area"
     User |o--o{ ReportAreaClassification : "classified_by"
@@ -252,6 +270,149 @@ erDiagram
         Char action
         DateTime created_at
     }
+    PlatformAuditEvent {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        ForeignKey subject_id FK
+        Char category
+        Char action
+        Char outcome
+        Char resource_type
+        Char resource_ref
+        Char summary
+        DateTime created_at
+    }
+    PlatformDataCategory {
+        BigAuto id PK
+        Slug code UK
+        Char data_categories
+        Char purpose
+        Char responsible_function
+        Char safeguards
+        Char status
+        Char authority
+        Char approval_reference
+        ForeignKey reviewed_by_id FK
+        DateTime updated_at
+    }
+    PlatformDataSubjectRequest {
+        BigAuto id PK
+        UUID reference UK
+        Char request_category
+        Char responsible_function
+        Char status
+        DateTime received_at
+        ForeignKey reviewer_id FK
+        DateTime processed_at
+    }
+    PlatformDispositionCandidate {
+        BigAuto id PK
+        ForeignKey retention_rule_id FK
+        Char evidence_reference
+        Date record_created_at
+        ForeignKey registered_by_id FK
+        DateTime registered_at
+    }
+    PlatformErrorEvent {
+        BigAuto id PK
+        Char route_id
+        Char exception_type
+        PositiveSmallInteger status_code
+        Char fingerprint
+        DateTime created_at
+    }
+    PlatformEvidenceRecord {
+        BigAuto id PK
+        Char record_type
+        Char record_code
+        Char result
+        Char verification_method
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        ForeignKey reviewed_by_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformIncident {
+        BigAuto id PK
+        UUID reference UK
+        Char category
+        Char classification
+        Char severity
+        Char status
+        Char evidence_reference
+        ForeignKey created_by_id FK
+        ForeignKey updated_by_id FK
+        DateTime created_at
+        DateTime updated_at
+        DateTime resolved_at
+    }
+    PlatformPreservationHold {
+        BigAuto id PK
+        ForeignKey candidate_id FK
+        Char reason
+        Char authority_reference
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        DateTime recorded_at
+        ForeignKey released_by_id FK
+        DateTime released_at
+        Char release_reference
+    }
+    PlatformPrivacyAssessment {
+        BigAuto id PK
+        UUID reference UK
+        Char event_category
+        Char classification
+        Char notification_state
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformRecoveryEvidence {
+        BigAuto id PK
+        Char activity
+        Char scope
+        Char result
+        ForeignKey operator_id FK
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime recorded_at
+        DateTime reviewed_at
+    }
+    PlatformRequestMetric {
+        BigAuto id PK
+        Char route_id
+        Char method
+        PositiveSmallInteger status_code
+        PositiveInteger duration_ms
+        DateTime created_at
+    }
+    PlatformRetentionRule {
+        BigAuto id PK
+        Slug category UK
+        PositiveInteger duration_days
+        Char authority
+        Date effective_date
+        Char approval_reference
+        ForeignKey approved_by_id FK
+        DateTime updated_at
+    }
+    PlatformSecurityEvent {
+        BigAuto id PK
+        Char category
+        Char outcome
+        Char route_id
+        DateTime created_at
+    }
+    PlatformSecurityReview {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        Char event_category
+        Char decision
+        DateTime created_at
+    }
     ReportAreaClassification {
         BigAuto id PK
         ForeignKey report_id FK
@@ -341,6 +502,8 @@ erDiagram
         Char request_ip_hash
         DateTime created_at
         Boolean is_verified
+        Char verification_status
+        Char delivery_status
     }
     TeamLoginAttempt {
         BigAuto id PK
@@ -508,6 +671,8 @@ Constraints:
 | `request_ip_hash` | CharField(64) | — | No | — |
 | `created_at` | DateTimeField | — | No | creation time |
 | `is_verified` | BooleanField | — | No | default `False` |
+| `verification_status` | CharField(12) | — | No | default `pending`; `pending` / `verified` / `invalidated` / `unknown` |
+| `delivery_status` | CharField(12) | — | No | default `unknown`; `unknown` / `failed` |
 
 ### PlatformAdministrator — `core_platformadministrator`
 
@@ -528,6 +693,195 @@ Constraints:
 | `actor_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
 | `subject_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
 | `action` | CharField(12) | — | No | `granted` / `revoked` |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformAuditEvent — `core_platformauditevent`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `actor_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `subject_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `category` | CharField(20) | — | No | `account` / `organisation` / `security` / `audit` / `recovery` / `privacy` / `configuration` / `release` |
+| `action` | CharField(40) | — | No | — |
+| `outcome` | CharField(12) | — | No | `success` / `rejected` / `failure` |
+| `resource_type` | CharField(40) | — | No | — |
+| `resource_ref` | CharField(80) | — | No | — |
+| `summary` | CharField(240) | — | No | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformDataCategory — `core_platformdatacategory`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `code` | SlugField(60) | UNIQUE | No | — |
+| `data_categories` | CharField(240) | — | No | — |
+| `purpose` | CharField(240) | — | No | — |
+| `responsible_function` | CharField(120) | — | No | — |
+| `safeguards` | CharField(240) | — | No | — |
+| `status` | CharField(12) | — | No | default `draft`; `draft` / `documented` / `approved` |
+| `authority` | CharField(160) | — | No | — |
+| `approval_reference` | CharField(160) | — | No | — |
+| `reviewed_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `updated_at` | DateTimeField | — | No | auto-updated time |
+
+### PlatformDataSubjectRequest — `core_platformdatasubjectrequest`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `reference` | UUIDField(32) | UNIQUE | No | default `uuid.uuid4` |
+| `request_category` | CharField(20) | — | No | `access` / `correction` / `deletion` / `objection` / `other` |
+| `responsible_function` | CharField(120) | — | No | — |
+| `status` | CharField(24) | — | No | default `received`; `received` / `in_review` / `awaiting_information` / `completed` / `declined` |
+| `received_at` | DateTimeField | — | No | creation time |
+| `reviewer_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `processed_at` | DateTimeField | — | Yes | — |
+
+### PlatformDispositionCandidate — `core_platformdispositioncandidate`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `retention_rule_id` | ForeignKey | FK → PlatformRetentionRule; PROTECT | No | — |
+| `evidence_reference` | CharField(160) | — | No | — |
+| `record_created_at` | DateField | — | No | — |
+| `registered_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `registered_at` | DateTimeField | — | No | creation time |
+
+### PlatformErrorEvent — `core_platformerrorevent`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `route_id` | CharField(100) | — | No | — |
+| `exception_type` | CharField(80) | — | No | — |
+| `status_code` | PositiveSmallIntegerField | — | No | default `500` |
+| `fingerprint` | CharField(64) | — | No | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformEvidenceRecord — `core_platformevidencerecord`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `record_type` | CharField(20) | — | No | `requirement` / `release_check` |
+| `record_code` | CharField(40) | — | No | — |
+| `result` | CharField(16) | — | No | default `unverified`; `unverified` / `partial` / `passed` / `failed` / `blocked` |
+| `verification_method` | CharField(80) | — | No | — |
+| `evidence_reference` | CharField(200) | — | No | — |
+| `recorded_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `reviewed_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `reviewed_at` | DateTimeField | — | Yes | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformIncident — `core_platformincident`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `reference` | UUIDField(32) | UNIQUE | No | default `uuid.uuid4` |
+| `category` | CharField(32) | — | No | `authentication` / `service_availability` / `privacy` / `data_integrity` / `other_security` |
+| `classification` | CharField(20) | — | No | default `suspected`; `suspected` / `confirmed` / `not_established` |
+| `severity` | CharField(12) | — | No | default `medium`; `low` / `medium` / `high` / `critical` |
+| `status` | CharField(16) | — | No | default `open`; `open` / `investigating` / `contained` / `resolved` / `closed` |
+| `evidence_reference` | CharField(160) | — | No | — |
+| `created_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `updated_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `created_at` | DateTimeField | — | No | creation time |
+| `updated_at` | DateTimeField | — | No | auto-updated time |
+| `resolved_at` | DateTimeField | — | Yes | — |
+
+### PlatformPreservationHold — `core_platformpreservationhold`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `candidate_id` | ForeignKey | FK → PlatformDispositionCandidate; CASCADE | No | — |
+| `reason` | CharField(20) | — | No | `legal_hold` / `investigation` / `contractual` / `operational` / `other` |
+| `authority_reference` | CharField(160) | — | No | — |
+| `evidence_reference` | CharField(160) | — | No | — |
+| `recorded_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `recorded_at` | DateTimeField | — | No | creation time |
+| `released_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `released_at` | DateTimeField | — | Yes | — |
+| `release_reference` | CharField(160) | — | No | — |
+
+### PlatformPrivacyAssessment — `core_platformprivacyassessment`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `reference` | UUIDField(32) | UNIQUE | No | default `uuid.uuid4` |
+| `event_category` | CharField(40) | — | No | — |
+| `classification` | CharField(20) | — | No | default `suspected`; `suspected` / `confirmed` / `not_established` |
+| `notification_state` | CharField(16) | — | No | default `unknown`; `unknown` / `not_required` / `pending` / `notified` |
+| `evidence_reference` | CharField(160) | — | No | — |
+| `reviewer_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `reviewed_at` | DateTimeField | — | Yes | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformRecoveryEvidence — `core_platformrecoveryevidence`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `activity` | CharField(16) | — | No | `backup` / `restore_test` |
+| `scope` | CharField(16) | — | No | `database` / `media` / `database_media` |
+| `result` | CharField(16) | — | No | default `unverified`; `recorded` / `passed` / `failed` / `unverified` |
+| `operator_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `evidence_reference` | CharField(160) | — | No | — |
+| `reviewer_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `recorded_at` | DateTimeField | — | No | creation time |
+| `reviewed_at` | DateTimeField | — | Yes | — |
+
+### PlatformRequestMetric — `core_platformrequestmetric`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `route_id` | CharField(100) | — | No | — |
+| `method` | CharField(8) | — | No | — |
+| `status_code` | PositiveSmallIntegerField | — | No | — |
+| `duration_ms` | PositiveIntegerField | — | No | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformRetentionRule — `core_platformretentionrule`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `category` | SlugField(60) | UNIQUE | No | — |
+| `duration_days` | PositiveIntegerField | — | Yes | — |
+| `authority` | CharField(160) | — | No | — |
+| `effective_date` | DateField | — | Yes | — |
+| `approval_reference` | CharField(160) | — | No | — |
+| `approved_by_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `updated_at` | DateTimeField | — | No | auto-updated time |
+
+Constraints:
+
+- `<CheckConstraint: condition=(OR: ('duration_days__isnull', True), ('duration_days__gt', 0)) name='positive_retention_duration'>`
+
+### PlatformSecurityEvent — `core_platformsecurityevent`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `category` | CharField(32) | — | No | `login_throttled` / `authentication_rejected` / `otp_throttled` / `otp_verification_rejected` / `otp_delivery_unavailable` |
+| `outcome` | CharField(16) | — | No | `rejected` / `unavailable` |
+| `route_id` | CharField(100) | — | No | — |
+| `created_at` | DateTimeField | — | No | creation time |
+
+### PlatformSecurityReview — `core_platformsecurityreview`
+
+| Column | Type | Keys / relationship | Null | Default / choices |
+| --- | --- | --- | --- | --- |
+| `id` | BigAutoField | PK | No | — |
+| `actor_id` | ForeignKey | FK → User; SET_NULL | Yes | — |
+| `event_category` | CharField(32) | — | No | — |
+| `decision` | CharField(20) | — | No | `monitor` / `benign` / `escalated` / `not_established` |
 | `created_at` | DateTimeField | — | No | creation time |
 
 ### RegisteredAsset — `core_registeredasset`

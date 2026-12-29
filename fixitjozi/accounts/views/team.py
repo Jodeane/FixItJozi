@@ -15,6 +15,8 @@ from django.views.decorators.http import require_http_methods
 from accounts.forms import TeamLoginForm
 from accounts.tokens import clear_cookies, revoke_login, start_login
 from core.models import JWTSession, TeamAudit, TeamLoginAttempt, TeamMember
+from core.monitoring import record_security_event
+from core.audit import record_platform_audit
 from core.roles import home_for, is_platform_administrator, role_for
 
 
@@ -32,6 +34,7 @@ def team_login(request):
         ip = salted_hmac("team-login-ip", request.META.get("REMOTE_ADDR", "unknown")).hexdigest()
         attempts = TeamLoginAttempt.objects.filter(created_at__gte=now-timedelta(minutes=15))
         if attempts.filter(identity_hash=identity).count() >= 8 or attempts.filter(ip_hash=ip).count() >= 30:
+            record_security_event("login_throttled", "rejected", "accounts:team_login")
             form = TeamLoginForm(request)
             form.initial["username"] = request.POST.get("username", "")
             messages.error(request,"Too many sign-in attempts. Try again in 15 minutes.")
@@ -66,6 +69,8 @@ def team_password(request):
             TeamMember.objects.filter(user=user).update(must_change_password=False)
             JWTSession.objects.filter(user=user,revoked_at__isnull=True).update(revoked_at=timezone.now())
             TeamAudit.objects.create(actor=user,subject=user,action="password_changed",summary="Password changed; existing JWT sessions revoked.")
+            record_platform_audit(actor=user, subject=user, category="account", action="password_changed",
+                outcome="success", resource_type="account", summary="Password changed and existing JWT sessions revoked.")
         logout(request)
         messages.success(request,"Password updated. Sign in again with your new password.")
         return clear_cookies(redirect("accounts:team_login"))

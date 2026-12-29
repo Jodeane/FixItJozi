@@ -72,10 +72,13 @@ class PlatformMonitoringViewsTests(TestCase):
                 response = self.client.get(reverse(f"platformadmin:{name}"))
                 self.assertEqual(response.status_code, 200)
         health = self.client.get(reverse("platformadmin:health"))
-        self.assertEqual([item["count"] for item in health.context["coverage_summary"]], [2, 2, 1])
+        coverage = {item["label"]: item["count"] for item in health.context["coverage_summary"]}
+        self.assertEqual(sum(coverage.values()), health.context["coverage_total"])
+        self.assertEqual(coverage["Connected"], 4)
+        self.assertEqual(coverage["Unknown"], 1)
         performance = self.client.get(reverse("platformadmin:performance"))
-        for label in ("Insufficient data", "Request volume", "Response time", "HTTP 5xx error rate", "No request samples"):
+        for label in ("Insufficient data", "Request volume", "Response-time percentiles", "HTTP 5xx error rate", "Recorded requests"):
             self.assertContains(performance, label)
         errors = self.client.get(reverse("platformadmin:application_errors"))
         self.assertContains(errors, "Error occurrences over time")
-        self.assertContains(errors, "No error samples")
+        self.assertContains(errors, "No server-error occurrences were recorded")

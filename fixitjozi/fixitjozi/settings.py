@@ -21,7 +21,9 @@ MIDDLEWARE = ["django.middleware.security.SecurityMiddleware", "whitenoise.middl
     "django.middleware.csp.ContentSecurityPolicyMiddleware", "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.locale.LocaleMiddleware", "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware", "django.contrib.auth.middleware.AuthenticationMiddleware",
-    "accounts.tokens.JWTAuthenticationMiddleware", "accounts.middleware.TeamAccessMiddleware", "django.contrib.messages.middleware.MessageMiddleware", "django.middleware.clickjacking.XFrameOptionsMiddleware"]
+    "accounts.tokens.JWTAuthenticationMiddleware", "accounts.middleware.TeamAccessMiddleware", "django.contrib.messages.middleware.MessageMiddleware", "django.middleware.clickjacking.XFrameOptionsMiddleware",
+    "core.monitoring.RequestObservationMiddleware"]
+PLATFORM_TELEMETRY_ENABLED = os.environ.get("PLATFORM_TELEMETRY_ENABLED", "1").strip().lower() not in {"0", "false", "no"}
 ROOT_URLCONF = "fixitjozi.urls"
 TEMPLATES = [{"BACKEND": "django.template.backends.django.DjangoTemplates", "DIRS": [BASE_DIR / "templates"], "APP_DIRS": True,
     "OPTIONS": {"context_processors": ["django.template.context_processors.request",

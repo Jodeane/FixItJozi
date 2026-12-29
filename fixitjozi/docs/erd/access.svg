@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1010" viewBox="0 0 1540 1010" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1022" viewBox="0 0 1540 1022" role="img" aria-labelledby="title desc">
 <title id="title">FixIt Jozi · authentication and operations</title>
 <desc id="desc">Entity relationship diagram generated from Django models. PK: primary key, FK: foreign key, UK: unique key. Lines connect a parent to its child foreign key; cardinalities appear beside each key.</desc>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#187865"/></marker></defs>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#153c37}.heading{font-size:27px;font-weight:700}.sub{font-size:14px;fill:#526e68}.name{font-size:19px;font-weight:700;fill:white}.table{font-size:12px;fill:#c0e7dc}.field{font-family:Consolas,monospace;font-size:13px}.key{fill:#08765d;font-weight:700}.edge{fill:none;stroke:#23856e;stroke-width:1.7;opacity:.8;marker-end:url(#arrow)}.box{fill:#fff;stroke:#b9d3ca;stroke-width:1.4}</style>
-<rect width="1540" height="1010" fill="#f3f8f5"/>
+<rect width="1540" height="1022" fill="#f3f8f5"/>
 <text x="45" y="40" class="heading">FixIt Jozi · authentication and operations</text>
-<text x="45" y="68" class="sub">Model-generated ERD · schema f2bd7d5c684a · keys and workflow fields shown</text>
+<text x="45" y="68" class="sub">Model-generated ERD · schema 777aaaf71b86 · keys and workflow fields shown</text>
 <path class="edge" d="M455,170 H475 V208 H540"><title>User (1) → JWTSession.user (0..*); CASCADE</title></path>
 <path class="edge" d="M455,184 H484 V799 H1045 V208 H1080"><title>User (0..1) → TeamAudit.actor (0..*); SET_NULL</title></path>
 <path class="edge" d="M455,198 H493 V807 H1045 V233 H1080"><title>User (0..1) → TeamAudit.subject (0..*); SET_NULL</title></path>
@@ -55,7 +55,7 @@
 <text x="1123" y="288" class="field">summary : Char</text>
 <text x="1092" y="313" class="field key"></text>
 <text x="1123" y="313" class="field">created_at : DateTime</text>
-<rect class="box" x="45" y="590" width="410" height="277" rx="12"/>
+<rect class="box" x="45" y="590" width="410" height="327" rx="12"/>
 <path d="M57,590 H443 Q455,590 455,602 V644 H45 V602 Q45,590 57,590" fill="#164c40"/>
 <text x="61" y="614" class="name">OTP</text>
 <text x="61" y="633" class="table">core_otp</text>
@@ -75,6 +75,10 @@
 <text x="88" y="818" class="field">created_at : DateTime</text>
 <text x="57" y="843" class="field key"></text>
 <text x="88" y="843" class="field">is_verified : Boolean</text>
+<text x="57" y="868" class="field key"></text>
+<text x="88" y="868" class="field">verification_status : Char</text>
+<text x="57" y="893" class="field key"></text>
+<text x="88" y="893" class="field">delivery_status : Char</text>
 <rect class="box" x="540" y="590" width="410" height="177" rx="12"/>
 <path d="M552,590 H938 Q950,590 950,602 V644 H540 V602 Q540,590 552,590" fill="#164c40"/>
 <text x="556" y="614" class="name">TeamLoginAttempt</text>
@@ -95,7 +99,7 @@
 <text x="1123" y="668" class="field">name : Char</text>
 <text x="1092" y="693" class="field key"></text>
 <text x="1123" y="693" class="field">next_allowed_at : DateTime</text>
-<text x="45" y="940" class="sub">PK primary key · FK foreign key · UK unique key · [1] required parent · [0..1] optional parent</text>
-<text x="45" y="963" class="sub">A parent can have 0..* child rows; OneToOne links (UserProfile / TeamMember) allow 0..1. Hover a line for its relationship.</text>
-<text x="45" y="986" class="sub">Full columns, constraints, deletion rules and Mermaid diagrams: docs/ERD.md. Refresh: python manage.py export_erd</text>
+<text x="45" y="952" class="sub">PK primary key · FK foreign key · UK unique key · [1] required parent · [0..1] optional parent</text>
+<text x="45" y="975" class="sub">A parent can have 0..* child rows; OneToOne links (UserProfile / TeamMember) allow 0..1. Hover a line for its relationship.</text>
+<text x="45" y="998" class="sub">Full columns, constraints, deletion rules and Mermaid diagrams: docs/ERD.md. Refresh: python manage.py export_erd</text>
 </svg>

@@ -1,6 +1,6 @@
 # Platform console current-state captures
 
-Capture matrix contains **281** screenshots. See `index.csv` for each image's URL, role, viewport, theme, and state.
+Capture matrix contains **41** screenshots. See `index.csv` for each image's URL, role, viewport, theme, and state.
 
 All rows were generated from an isolated temporary SQLite database with synthetic accounts and records. The Security Events chart uses synthetic seven-day failed-sign-in and OTP counts solely to exercise chart rendering; these rows exist only in that temporary database. Passwords are generated at runtime, never printed, and are deleted with the temporary directory.
 
