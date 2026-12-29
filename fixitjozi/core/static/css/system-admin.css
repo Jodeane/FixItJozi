@@ -1,0 +1,12 @@
+@media (min-width: 761px) {
+  .system-admin-portal .header-inner,
+  .coj-admin-portal .header-inner { flex-wrap: wrap; gap: 8px 24px; padding-block: 10px; }
+  .system-admin-portal .main-nav,
+  .coj-admin-portal .main-nav { flex: 1 0 100%; order: 3; justify-content: center; flex-wrap: wrap; gap: 0 20px; margin: 0; }
+  .system-admin-portal .main-nav a,
+  .coj-admin-portal .main-nav a { padding-block: 7px; }
+  .system-admin-portal .main-nav a[aria-current]::after,
+  .coj-admin-portal .main-nav a[aria-current]::after { bottom: 1px; }
+  .system-admin-portal .header-actions,
+  .coj-admin-portal .header-actions { margin-left: auto; }
+}

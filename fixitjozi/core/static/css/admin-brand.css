@@ -1,0 +1,58 @@
+/* Keep Django's data administration within the same brand and native controls. */
+:root,html[data-theme="light"],html[data-theme="dark"] { --accent:#ACC5A6; }
+:root, html[data-theme="light"] {
+  --primary:var(--ink); --secondary:var(--ink); --header-bg:var(--ink);
+  --header-color:#fff; --header-link-color:#fff; --header-branding-color:var(--accent);
+  --breadcrumbs-bg:var(--accent-soft); --breadcrumbs-fg:var(--ink); --breadcrumbs-link-fg:var(--link);
+  --body-bg:var(--surface); --body-fg:var(--ink); --body-quiet-color:var(--muted); --body-loud-color:var(--ink);
+  --link-fg:var(--link); --link-hover-color:var(--ink); --link-selected-fg:var(--link);
+  --hairline-color:var(--border); --border-color:var(--border); --darkened-bg:#f4f4f1;
+  --selected-bg:var(--mint); --selected-row:var(--accent-soft);
+  --button-fg:var(--action-text); --button-bg:var(--action-bg); --button-hover-bg:var(--action-hover);
+  --default-button-bg:var(--action-bg); --default-button-hover-bg:var(--action-hover);
+  --close-button-bg:var(--ink); --close-button-hover-bg:#323232;
+  --delete-button-bg:#930031; --delete-button-hover-bg:#720026;
+  --object-tools-fg:var(--action-text); --object-tools-bg:var(--action-bg); --object-tools-hover-bg:var(--action-hover);
+  --message-success-bg:var(--mint); --message-warning-bg:var(--accent-soft); --message-error-bg:#fff0f5;
+  --error-fg:var(--danger);
+}
+html[data-theme="dark"] {
+  --primary:var(--accent); --secondary:var(--ink); --header-bg:var(--ink);
+  --header-color:#fff; --header-link-color:#fff; --header-branding-color:var(--accent);
+  --breadcrumbs-bg:var(--surface-raised); --breadcrumbs-fg:var(--accent); --breadcrumbs-link-fg:var(--link);
+  --body-bg:var(--bg); --body-fg:var(--text); --body-quiet-color:var(--muted); --body-loud-color:var(--text);
+  --link-fg:var(--link); --link-hover-color:var(--accent); --link-selected-fg:var(--link);
+  --hairline-color:var(--border); --border-color:var(--border); --darkened-bg:var(--surface-raised);
+  --selected-bg:var(--surface-raised); --selected-row:var(--surface-hover);
+  --error-fg:#ffb4cb;
+}
+#site-name .admin-site-brand { display:flex; align-items:center; flex-wrap:wrap; gap:10px; font-weight:700; font-size:23px; color:var(--accent); }
+#site-name { display:flex; align-items:center; gap:14px; }
+.admin-site-brand .brand-mark { display:inline-flex; color:var(--accent); }
+.admin-site-brand .icon { width:28px; height:28px; fill:none; stroke:currentColor; stroke-width:1.7; }
+.admin-brand-caption { color:white; font-size:12px; font-weight:400; }
+.theme-toggle { display:none !important; }#user-tools .theme-picker { display:inline-block; margin-left:12px; vertical-align:middle; text-align:left; text-transform:none; }
+.module h2,.module caption,.inline-group h2 { background:var(--ink); color:white; }
+.module caption a.section:link,.module caption a.section:visited { color:white; }
+.button.default,input[type="submit"].default,.submit-row input.default { color:var(--action-text); }
+.deletelink { color:var(--error-fg); }
+#content .submit-row input.deletelink,#content .submit-row a.deletelink { color:white; }
+.toast-region { --header-h:60px; }.toast,.toast * { box-sizing:border-box; }
+.toast-message { margin:0; }.toast button { cursor:pointer; }.toast svg { fill:none; stroke:currentColor; stroke-width:1.7; }
+/* Reuse Django's icon shapes with theme colours, without changing vendor assets. */
+@supports(mask-image:url("")) {
+  .module .addlink,.module .changelink,.module .deletelink { background-image:none; position:relative; }
+  .module :is(.addlink,.changelink,.deletelink)::before { content:""; position:absolute; left:0; top:.2em; width:12px; height:12px; background:currentColor; mask-position:center; mask-repeat:no-repeat; mask-size:contain; }
+  .module .addlink::before { mask-image:url("../admin/img/icon-addlink.svg"); }
+  .module .changelink::before { mask-image:url("../admin/img/icon-changelink.svg"); }
+  .module .deletelink::before { mask-image:url("../admin/img/icon-deletelink.svg"); }
+  .object-tools a.addlink { background-image:none; }
+  .related-widget-wrapper-link { position:relative; display:inline-block; vertical-align:middle; }
+  .related-widget-wrapper-link img { opacity:0; }
+  .related-widget-wrapper-link::before { content:""; position:absolute; inset:0; background:var(--link-fg); mask-position:center; mask-repeat:no-repeat; mask-size:20px 20px; }
+  .related-widget-wrapper-link.add-related::before { mask-image:url("../admin/img/icon-addlink.svg"); }
+  .related-widget-wrapper-link.change-related::before { mask-image:url("../admin/img/icon-changelink.svg"); }
+  .related-widget-wrapper-link.view-related::before { mask-image:url("../admin/img/icon-viewlink.svg"); }
+  .related-widget-wrapper-link.delete-related::before { background:var(--error-fg); mask-image:url("../admin/img/icon-deletelink.svg"); }
+}
+@media(max-width:767px) { #site-name .admin-site-brand { font-size:20px; }.admin-brand-caption { font-size:11px; } }

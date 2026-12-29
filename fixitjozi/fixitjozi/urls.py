@@ -1,23 +1,27 @@
-"""
-URL configuration for fixitjozi project.
-
-The `urlpatterns` list routes URLs to views. For more information please see:
-    https://docs.djangoproject.com/en/6.0/topics/http/urls/
-Examples:
-Function views
-    1. Add an import:  from my_app import views
-    2. Add a URL to urlpatterns:  path('', views.home, name='home')
-Class-based views
-    1. Add an import:  from other_app.views import Home
-    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
-Including another URLconf
-    1. Import the include() function: from django.urls import include, path
-    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
-"""
+"""One site: public pages, three role portals and shared accounts."""
 from django.contrib import admin
 from django.urls import path, include
+from django.conf import settings
+from django.conf.urls.static import static
+from residents import offline_views
+
+handler400 = 'core.errors.bad_request'
+handler403 = 'core.errors.forbidden'
+handler404 = 'core.errors.not_found'
+handler500 = 'core.errors.server_error'
 
 urlpatterns = [
+    path('offline/report/', offline_views.report_shell, name='offline_report'),
+    path('offline-worker.js', offline_views.worker, name='offline_worker'),
     path('admin/', admin.site.urls),
+    path('i18n/', include('django.conf.urls.i18n')),
+    path('accounts/', include('accounts.urls')),
+    path('resident/', include('residents.urls')),
+    path('administration/', include('administration.urls')),
+    path('platform/', include('platformadmin.urls')),
+    path('worker/', include('workers.urls')),
+    path('', include('fixitjozi.legacy_urls')),
     path('', include('core.urls'))
 ]
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

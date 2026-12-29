@@ -1,0 +1,10 @@
+{% load i18n %}
+<article class="report-card">
+  <div class="card-top"><span class="category-icon category-{{ report.issue_type }}">{% include 'core/_icon.html' with name=report.issue_type %}</span><span class="status status-{{ report.status }}">{{ report.get_status_display }}</span></div>
+  {% if report.status == 'resolved' %}<p class="resolution-chip">{% include 'core/_icon.html' with name='shield' %}{% if report.resident_confirmed %}{% translate 'Resident confirmed' %}{% else %}{% translate 'Awaiting resident confirmation' %}{% endif %}</p>{% endif %}
+  {% if report.community_count %}<p class="community-chip">{% include 'core/_icon.html' with name='community' %}{{ report.community_count }} recent still-here observation{{ report.community_count|pluralize }}{% if report.status == 'resolved' %} · Review needed{% endif %}</p>{% endif %}
+  <span class="category-label">{{ report.get_issue_type_display }}</span>
+  <h3><a href="{% url 'report_detail' report.reference_number %}">{{ report.title }}</a></h3>
+  <p class="report-location">{% include 'core/_icon.html' with name='pin' %}<span>{{ report.address|default:'Location pin provided' }}</span></p>
+  <div class="card-bottom"><span>{{ report.created_at|date:'d M Y' }}</span><span>{% include 'core/_icon.html' with name='community' %}{{ report.vote_count|default:0 }}</span><a href="{% url 'report_detail' report.reference_number %}" aria-label="{% translate 'View report' %}: {{ report.title }}">{% include 'core/_icon.html' with name='arrow-right' %}</a></div>
+</article>

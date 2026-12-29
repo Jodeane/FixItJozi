@@ -1,0 +1,5 @@
+<section class="panel insight-panel accessible-chart" aria-labelledby="{{ chart_id }}">
+  <h2 id="{{ chart_id }}">{{ chart_title }}</h2>
+  <p class="small muted">{{ chart_description }}</p>
+  {% if chart_rows %}<ul class="ageing-bars chart-bars">{% for row in chart_rows %}<li><div class="bar-caption"><span>{{ row.label }}</span><strong>{{ row.total }} reports</strong></div><div class="insight-bar" role="img" aria-label="{{ row.label }}: {{ row.total }} reports"><span style="width:{{ row.percent }}%"></span></div></li>{% endfor %}</ul>{% else %}<p class="notice notice-info">No reports match these filters.</p>{% endif %}
+</section>

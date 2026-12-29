@@ -1,0 +1,140 @@
+0|IMidrand lencono.|IMidrand engcono.
+1|Sitfombe lesicacile setinkinga letibhaliswe emphakatsini wakho.|Isithombe esicacileko semiraro ebulungwe emphakathini wakho.
+2|Indlela lecacile yekunakekela|Indlela ecacileko yokutjheja
+3|Lilunga lemphakatsi lihlola sibuyeketo sembiko|Ilunga lomphakathi lihlola ukubuyekezwa kombiko
+4|I-API ye-JSON lenemibhalo lechaza kuyisebentisa, yemibiko lefanako naleyo loyibonako kulewebhusayithi.|I-API ye-JSON enomtlolo ohlathulula ukusetjenziswa kwayo, yemibiko efanako naleyo oyibona kuwebhusayithi le.
+5|Lokusalungiswa akukatfunyelwa. Xhuma futsi ku-inthanethi ngembi kwekutfumela umbiko wakho.|Umtlolo wokuthoma awukathunyelwa. Xhuma godu ku-inthanethi ngaphambi kokuthumela umbiko wakho.
+6|Imibuto lembalwa lelusito.|Imibuzo embalwa elisizo.
+7|Tintfo letimbalwa lokufanele utati nge-FixIt Jozi.|Izinto ezimbalwa ekufuze uzazi nge-FixIt Jozi.
+8|Senta ncono kancane, sindzawonye.|Senza ngcono kancani, sisoke.
+9|Kunakekela lokuncane kwendzawo lesiyibita ngekhaya.|Ukutjheja okuncani indawo esiyibiza ngekhaya.
+10|Sondzela kancane emphakatsini wakho.|Tjhidela kancani emphakathini wakho.
+11|Lusito loluncane lwenta umehluko lomkhulu.|Isizo elincani lenza umehluko omkhulu.
+12|Kunakekela lokuncane kwasendzaweni. Ematfuba lamanyenti.|Ukutjheja okuncani kwendawo. Amathuba amanengi.
+13|Lucingo lutfwebula bufakazi benkinga yasendzaweni|Ifowuni ithatha ubufakazi bomraro wendawo
+14|Lucingo, sandla lesisitako nendzawo yekuhlala lencono|Ifowuni, isandla esisizako nendawo yokuhlala engcono
+15|Sitfombe siyasita, kodvwa asiphocelelekile. Ungachaza inkinga noma unamatselise umlayeto welivi esikhundleni saso. Faka likheli noma luphawu lwendzawo kuze inkinga itfolakale.|Isithombe siyasiza, kodwana asikateleli. Ungahlathulula umraro namkha unamathisele umlayezo welizwi esikhundleni saso. Faka isiphande namkha itshwayo lendawo bona umraro utholakale.
+16|Sitfombe sisicalo lesihle.|Isithombe sisithomo esihle.
+17|Umgodzi emgwacweni lowusebentisako. Lipayipi lelivutako phansi kwemgwaco. Gucula tintfo lotibonako tibe yimibiko lengalandzelwa bomakhelwane bakho.|Umgodi endleleni oyisebenzisako. Ipayipi elivuzako phasi kwendlela. Tjhugulula izinto ozibonako zibe mibiko abomakhelwana bakho abangayilandela.
+18|Umbiko lonendzawo yawo nemininingwane yenkinga|Umbiko onendawo yawo nemininingwana yomraro
+19|Umbiko longabuyela kuwo.|Umbiko ongabuyela kiwo.
+20|Sitfombe lesabelana ngaso setindzawo lesihlala kuto. Luphawu ngalunye lungumbiko logciniwe.|Isithombe esabelana ngaso seendawo zethu zokuhlala. Itshwayo ngalinye limbiko obulungiweko.
+21|Sitfombe lesabelana ngaso semigwaco yetfu|Isithombe esabelana ngaso seendlela zethu
+22|Sibuyeketo sebasebenti sikhombisa kutsi umsebenti uyachubeka.|Ukubuyekeza kwabasebenzi kutjengisa bona umsebenzi usaragela phambili.
+23|Faka sitfombe noma umlayeto welivi, noma uchubeke ngenchazelo lebhaliwe.|Faka isithombe namkha umlayezo welizwi, namkha uragele phambili ngehlathululo etloliweko.
+24|Faka sitfombe sangemuva kwekulungiswa bese uchaza umsebenti. Loku kuphawula umbiko njengalolungisiwe bese kucela lobikile kutsi awuhlole. Lirekhodi lelisha lekulungisa lidzinga sicinisekiso lesisha semhlali.|Faka isithombe sangemva kokulungisa bese uhlathulula umsebenzi. Lokhu kutshwaya umbiko njengolungisiweko bese kubawa obikileko bona awuhlole. Irekhodi elitjha lokulungisa litlhoga isiqinisekiso esitjha somhlali.
+25|Ngemuva · basebenti bephrojekthi|Ngemva · abasebenzi bephrojekthi
+26|Iphrojekthi yemphakatsi letimele. Imibiko ayitfunyelwa ngekutentekela eDolobheni.|Iphrojekthi yomphakathi ezijameleko. Imibiko ayithunyelwa ngokuzenzakalelako eDorobheni.
+27|Wabelwe noma uyachubeka: licembu lephrojekthi liyawunakekela.|Wabelwe namkha usaragela phambili: isiqhema sephrojekthi siyawusingatha.
+28|Kusekelwe emibikweni yemphakatsi legciniwe.|Kusekelwe emibikweni yomphakathi ebulungiweko.
+29|Yiba yincenye yesinyatselo lesilandzelako.|Yiba yingcenye yegadango elilandelako.
+30|Ngembi · umbiko wemhlali|Ngaphambi · umbiko womhlali
+31|Umphakatsi ubalulekile. Umtamo mncane.|Umphakathi uqakathekile. Umzamo mncani.
+32|Yakha ngemibiko yemphakatsi.|Yakha ngemibiko yomphakathi.
+33|Ngingawulungisa yini umbiko wami?|Ngingawulungisa umbiko wami?
+34|Cala uhlole kutsi umbiko sewuvele ukhona yini|Thoma uhlole bona umbiko sele ukhona na
+35|Hlola ireferensi, noma ufune imibiko yemphakatsi ngesihloko noma ngendzawo.|Hlola ireferensi, namkha urhubhulule imibiko yomphakathi ngesihloko namkha ngendawo.
+36|Khetsa sigaba bese ufaka sihloko lesifushane nemininingwane lelusito.|Khetha umkhakha bese ufaka isihloko esifitjhani nemininingwana elisizo.
+38|Khetsa yinye yetindzawo taseMidrand letisohlwini.|Khetha yinye yeendawo zeMidrand eziserhelweni.
+39|Khetsa indzawo lohlala kuyo bese wenta lesikhala sibe sakho.|Khetha indawo ohlala kiyo bese wenza isikhala lesi sibe ngesakho.
+40|Imibiko yemphakatsi itawubonakala lapha nayifakwa.|Imibiko yomphakathi izokuvela lapha nayifakwako.
+41|Catsanisa bufakazi bekucala nesitfombe lesifakwe basebenti bephrojekthi. Umhlali lobikile ucinisekisa kutsi kulungisa kusebentile yini.|Madanisa ubufakazi bokuthoma nesithombe esifakwe basebenzi bephrojekthi. Umhlali obikileko uqinisekisa bona ukulungisa kusebenzile na.
+42|Cinisekisa indzawo, ukhetse sigaba bese utfumela. Utfola ireferensi ngekushesha nje umbiko wakho nawugciniwe.|Qinisekisa indawo, ukhethe umkhakha bese uthumela. Uthola ireferensi msinyana lokha umbiko wakho nawubulungwako.
+43|Vula i-JavaScript kuze usebentise libalave lelingasetjentiswa ngekulitsintsa. Yonkhe imibiko lehambisanako ibhalwe ngentasi.|Vula i-JavaScript bona usebenzise imepe ongasebenzisana nayo. Yoke imibiko ekhambisanako irheliswe ngaphasi.
+44|Faka likheli laseMidrand, ulifune ebalaveni noma usebentise indzawo lokuyo. Khetsa sigaba, unike inkinga sihloko lesifushane bese uchaza lokudzinga kunakwa.|Faka isiphande seMidrand, usirhubhulule emepeni namkha usebenzise indawo okiyo. Khetha umkhakha, unikele umraro isihloko esifitjhani bese uhlathulula okutlhoga ukutjhejwa.
+45|Faka likheli noma ubeke luphawu lapho kunenkinga khona.|Faka isiphande namkha ubeke itshwayo lapho kunomraro khona.
+46|Yonkhe indzawo yekuhlala icala ngelivi linye.|Yoke indawo yokuhlala ithoma ngelizwi linye.
+47|Luphawu ngalunye lunendzaba.|Itshwayo ngalinye linendaba.
+48|Umbiko ngamunye usicalo.|Umbiko ngamunye usithomo.
+49|Konkhe lokudzingako kuze ubike ngekutetsemba.|Koke okutlhogako bona ubike ngokuzithemba.
+50|Hlola imibiko kuyo yonkhe iMidrand, utfole inkinga ngembi kwekuphindze uyibike, bese ulandzela kulungiswa lokucinisekiswe bahlali.|Hlola imibiko kiyo yoke iMidrand, uthole umraro ngaphambi kokuwubika godu, bese ulandela ukulungiswa okuqinisekiswe bahlali.
+51|Unganiketa imphendvulo uma umbiko uphawulwe njengalolungisiwe. Khetsa yebo noma cha.|Unganikela ipendulo lokha umbiko nawutshwaywe njengolungisiweko. Khetha iye namkha awa.
+52|I-FixIt Jozi yiphrojekthi yemphakatsi letimele. Imibiko igcinwa lapha futsi ayitfunyelwa ngekutentekela eDolobheni laseJohannesburg.|I-FixIt Jozi yiphrojekthi yomphakathi ezijameleko. Imibiko ibulungwa lapha begodu ayithunyelwa ngokuzenzakalelako eDorobheni leJohannesburg.
+53|Landzela inchubekelembili yayo ku-Imibiko yami.|Landela iragelophambili layo ku-Imibiko yami.
+54|Landzela tibuyeketo letibhaliwe ku-Imibiko yami. Uma inkinga iphawulwe njengalelungisiwe, sitjele kutsi kulungisa kusebentile yini.|Landela ukubuyekezwa okutloliweko ku-Imibiko yami. Lokha umraro nawutshwaywe njengolungisiweko, sitjela bona ukulungisa kusebenzile na.
+55|Uma kunengoti lephutfumako, tsintsana netinsita tetimo letiphutfumako ngco. Lolu hlelo alusiyo insita yesimo lesiphutfumako.|Nangabe kunengozi erhubako, thintana nezenzelo zobujamo oburhabako bunqopha. I-app le ayisiyo izenzelo zobujamo oburhabako.
+56|Uma kuhlolwa endzaweni, ikhodi ibonakala kutheminali ye-Django. Kutfunyelwa kwe-SMS akukaxhunywa.|Nakuhlolwa endaweni, ikhowudi ivela kutheminali ye-Django. Ukuthunyelwa kwe-SMS akukaxhunywa.
+57|Kubika kumahhala. Akudzingeki i-akhawunti yamasipala.|Ukubika kusimahla. Akutlhogeki i-akhawunti kamasipala.
+58|Kusukela emgodzini wemgwaco eHalfway House kuya epayipini lelivutako eVorna Valley, naku lokwentekako nawutfumela umbiko.|Kusukela emgodini wendlela eHalfway House ukuya epayipini elivuzako eVorna Valley, nakhu okwenzekako nawuthumela umbiko.
+59|Kusukela etibanini temgwaco eNoordwyk kuya ekuvuzeni kwemanti eRabie Ridge, khetsa inkinga ledzinga kunakwa.|Kusukela eembanini zendlela eNoordwyk ukuya ekuvuzeni kwamanzi eRabie Ridge, khetha umraro otlhoga ukutjhejwa.
+60|Imibuto lelusito. Timphendvulo leticondzile.|Imibuzo elisizo. Iimpendulo ezinqophileko.
+61|Naku longakulindzela nawubika.|Nakhu ongakulindela nawubikako.
+62|Umdvwebo · hlola imibiko yangempela ku-Jozi Pulse|Umdwebo · hlola imibiko yamambala ku-Jozi Pulse
+63|Chubekisela indzaba embili.|Ragisela indaba phambili.
+64|Sitjele kutsi tintfo tinjani. Imphendvulo yakho isita kugcina umbiko unembile.|Sitjela bona izinto zinjani. Ipendulo yakho isiza ukugcina umbiko unembile.
+65|Asiyibike|Asiyibike
+66|Kulayishwe emibikweni legciniwe.|Kulayitjhwe emibikweni ebulungiweko.
+67|Yentelwe indzawo yetfu yaseJozi.|Yenzelwe indawo yethu yeJozi.
+68|Uphawulwe njengalolungisiwe basebenti bephrojekthi. Umhlali uhlola umphumela.|Utshwaywe njengolungisiweko basebenzi bephrojekthi. Umhlali uhlola umphumela.
+69|Imibiko yami igcina konkhe lokutfumele ndzawonye. Basebenti bephrojekthi bahlola inkinga, babhale kutsi ngubani lonemtfwalo bese bafaka tibuyeketo letinetinsuku. Ungabona simo sakamuva ngaphandle kwekukhumbula ireferensi yakho.|Imibiko yami ibulunga koke okuthumeleko ndawonye. Abasebenzi bephrojekthi bahlola umraro, batlole bona ngubani onesibopho bese bafaka ukubuyekezwa okunamalanga. Ungabona ubujamo bamuva ngaphandle kokukhumbula ireferensi yakho.
+70|Akukabi nemibiko. Beka inkinga yekucala ebalaveni bese usita kwakha sitfombe lesicacile seMidrand.|Akukabi nemibiko. Beka umraro wokuthoma emepeni bese usiza ukwakha isithombe esicacileko seMidrand.
+71|Cha. Siyiphrojekthi yemphakatsi letimele yekubika legcile eMidrand. Imibiko igcinwa lapha kuze isetjentiswe bahlali nebasebenti bephrojekthi. Ayitfunyelwa ngekutentekela eDolobheni laseJohannesburg.|Awa. Siyiphrojekthi yomphakathi ezijameleko yokubika enqophe eMidrand. Imibiko ibulungwa lapha ukwenzela abahlali nabasebenzi bephrojekthi. Ayithunyelwa ngokuzenzakalelako eDorobheni leJohannesburg.
+72|Nasewutfumele umbiko, ungalandzela inchubekelembili yawo lapha.|Nawusuthumele umbiko, ungalandela iragelophambili lawo lapha.
+73|Tincenye telibalave lemigwaco letiku-inthanethi tisebentisa i-OpenStreetMap. Luhlu lwasendzaweni lwemigwaco lemikhulu netindzawo luhlala lukhona uma tincenye temigwaco tingalayishi. Akusilo libalave lekukukhombisa indlela noma umncele wamasipala.|Iingcenye zemepe yeendlela eziku-inthanethi zisebenzisa i-OpenStreetMap. Umaleko wendawo weendlela ezikulu neendawo uhlala ukhona nangabe iingcenye zeendlela zingalayitjhi. Le ayisiyo imepe yokukukhombisa indlela namkha umkhawulo kamasipala.
+74|Basebenti bephrojekthi kuphela labangafaka bufakazi bekulungisa.|Basebenzi bephrojekthi kwaphela abangafaka ubufakazi bokulungisa.
+75|Ngumhlali lobikile kuphela longalungisa lombiko.|Mhlali obikileko kwaphela ongalungisa umbiko lo.
+76|Ngumhlali lotfumele lombiko kuphela longacinisekisa kutsi ulungisiwe.|Mhlali othumele umbiko lo kwaphela ongaqinisekisa bona ulungisiwe.
+77|Kugucuka kuphela umbono welikhasi lakho lasekhaya. Indzawo yakho lecondzile ayigcinwa njengalokuncamelako.|Kutjhuguluka kwaphela umbono wekhasi lakho lasekhaya. Indawo yakho enqophileko ayibulungwa njengokuthandako.
+78|Vula Imibiko yami kumenyu kuze ubone tinkinga lotitfumele nesimo sato sakamuva. Ungaphindze ufune lomunye umbiko ngereferensi.|Vula Imibiko yami kumenyu bona ubone imiraro oyithumeleko nobujamo bayo bamuva. Ungarhubhulula nomunye umbiko ngereferensi.
+79|Vula Umbiko lomusha bese ufaka bufakazi lonabo. Sebentisa sitfombe, umlayeto welivi noma inchazelo. Ungasishiya sitfombe bese ufaka imininingwane kamuva efomini.|Vula Umbiko omutjha bese ufaka ubufakazi onabo. Sebenzisa isithombe, umlayezo welizwi namkha ihlathululo. Ungasitjhiya isithombe bese ufaka imininingwana ngemva kwesikhathi efomini.
+80|Noma uvule Imibiko yami kuze utfole inkinga loyitfumele.|Namkha uvule Imibiko yami bona uthole umraro owuthumeleko.
+81|Chubeka lapho ugcine khona. Akukho nombolo yereferensi lokufanele uyikhumbule.|Ragela phambili lapho ugcine khona. Akunamboro yereferensi ekufuze uyikhumbule.
+82|Inchubekelembili longayicondza.|Iragelophambili ongalizwisisa.
+83|Basebenti bephrojekthi bakuphawule njengalokulungisiwe. Asikho sitfombe sekulungisa lesifakiwe kulomtamo.|Abasebenzi bephrojekthi bakutshwaye njengokulungisiweko. Asikho isithombe sokulungisa esifakiweko emzameni lo.
+84|Basebenti bephrojekthi bafake bufakazi bekulungisa. Lobike kucala angacinisekisa noma avule inkinga futsi.|Abasebenzi bephrojekthi bafake ubufakazi bokulungisa. Obike kokuthoma angaqinisekisa namkha avule umraro godu.
+85|Bufakazi bekulungisa bugciniwe. Umhlali lobikile nyalo angabuhlola bese abucinisekisa.|Ubufakazi bokulungisa bubulungiwe. Umhlali obikileko nje angabuhlola bese abuqinisekisa.
+86|Bufakazi bekulungisa abukagcinwa. Hlola tinkambu letiphawuliwe ngentasi bese ukhetsa sitfombe futsi.|Ubufakazi bokulungisa abukabulungwa. Hlola iinkambu ezitshwayiweko ngaphasi bese ukhetha isithombe godu.
+87|Imibiko lemelelwe timphawu|Imibiko ejanyelwe matshwayo
+88|Ulungisiwe: lobikile angacinisekisa kulungisa noma avule inkinga futsi.|Ulungisiwe: obikileko angaqinisekisa ukulungisa namkha avule umraro godu.
+89|Hlola tonkhe tigaba bese usebentisa Lungisa ngembi kwekutfumela.|Hlola yoke imikhakha bese usebenzisa Lungisa ngaphambi kokuthumela.
+90|Hlola imibiko bese ugcina umphakatsi unelwati lwakamuva.|Hlola imibiko bese ugcina umphakathi unelwazi lamuva.
+91|Hlola umbiko. Sebentisa Lungisa kuze ugucule noma ngusiphi sigaba, bese utfumela.|Hlola umbiko. Sebenzisa Lungisa bona utjhugulule nanyana ngiwuphi umkhakha, bese uthumela.
+92|Funa emphakatsini ngendzawo noma ngenkinga. Kusekela umbiko losewuvele ukhona kugcina bomakhelwane balandzela tibuyeketo letifanako futsi kusita kugwema imibiko lephindzaphindziwe.|Rhubhulula emphakathini ngendawo namkha ngomraro. Ukusekela umbiko osele ukhona kugcina abomakhelwana balandela ukubuyekezwa okufanako begodu kusiza ukubalekela imibiko ebuyelelweko.
+93|Bona lokubikiwe. Sekela tinkinga letibalulekile.|Bona okubikiweko. Sekela imiraro eqakathekileko.
+94|Ngena ngenombolo yakho yelucingo kuze ubone imibiko yakho nenchubekelembili yayo.|Ngena ngenomboro yakho yefowuni bona ubone imibiko yakho niragelophambili layo.
+95|Tento letincane tingacala lokuhle.|Izenzo ezincani zingathoma into ehle.
+96|Tento letincane. Inchubekelembili yasendzaweni.|Izenzo ezincani. Iragelophambili lendawo.
+97|Imibiko lemincane.|Imibiko emincani.
+98|Kudzingeka kufinyelela kwebasebenti kuze ubuyekete simo sembiko.|Kutlhogeka ukufikelela kwabasebenzi bona ubuyekeze ubujamo bombiko.
+99|Basebenti babhala tibuyeketo tenchubekelembili. Uma inkinga iphawulwe njengalelungisiwe, lobike kucala angacinisekisa kulungisa noma asho kutsi isadzinga kunakwa.|Abasebenzi batlola ukubuyekezwa kweragelophambili. Lokha umraro nawutshwaywe njengolungisiweko, obike kokuthoma angaqinisekisa ukulungisa namkha atjho bona usatlhoga ukutjhejwa.
+100|Simo, umtfwalo nesibuyeketo semphakatsi kugciniwe.|Ubujamo, isibopho nokubuyekezwa komphakathi kubulungiwe.
+101|Sekela umbiko wemphakatsi losewuvele ukhona kuze wonkhe umuntfu alandzele inkinga lefanako.|Sekela umbiko womphakathi osele ukhona bona woke umuntu alandele umraro ofanako.
+102|Tsatsa sitfombe, ushiye umlayeto welivi noma ubhale emagama lambalwa. Umniningwane lomncane ungachaza indzaba lelusito.|Thatha isithombe, utjhiye umlayezo welizwi namkha utlole amagama ambalwa. Umniningwana omncani ungahlathulula indaba elisizo.
+103|Imibhalo lesalungiswa igcinwa edivayisini yakho. Namatselisa emafayela futsi uma ubuya kamuva.|Imitlolo yokuthoma ibulungwa kusisetjenziswa sakho. Namathisela amafayili godu nawubuya ngemva kwesikhathi.
+104|Siyabonga ngekusita kugcina indzawo lohlala kuyo inelwati lwakamuva.|Siyathokoza ngokusiza ukugcina indawo ohlala kiyo inelwazi lamuva.
+105|Tintfo tamalanga onkhe letibalulekile|Izinto zangamalanga eziqakathekileko
+106|Lokwakamuva lokuvela emphakatsini.|Zamuva ezivela emphakathini.
+107|Umsebenti wakamuva lobhaliwe emibikweni yakho.|Umsebenzi wamuva otloliweko emibikweni yakho.
+108|Libalave likhombisa timphawu tetindzawo temibiko lekulelikhasi.|Imepe itjengisa amatshwayo weendawo zemibiko esekhasini leli.
+109|Libalave likhombisa timphawu takamuva letingu-500 letihambisanako. Sebentisa tihluti kuze unciphise lokubonako.|Imepe itjengisa amatshwayo wamuva ama-500 akhambisanako. Sebenzisa iinhlungi bona unciphise okubonako.
+110|Lobike kucala angacinisekisa kulungisa noma avule inkinga futsi uma isadzinga kunakwa.|Obike kokuthoma angaqinisekisa ukulungisa namkha avule umraro godu nangabe usatlhoga ukutjhejwa.
+111|Lobike kucala ucinisekisa kutsi kulungisa kusebentile.|Obike kokuthoma uqinisekisa bona ukulungisa kusebenzile.
+112|Lobike kucala uhlole umphumela wase ucinisekisa kutsi inkinga ilungisiwe.|Obike kokuthoma uhlole umphumela waqinisekisa bona umraro ulungisiwe.
+113|Imininingwane yekulungisa seyigucukile. Hlola bufakazi bakamuva ngembi kwekucinisekisa.|Imininingwana yokulungisa itjhugulukile. Hlola ubufakazi bamuva ngaphambi kokuqinisekisa.
+114|Akukho nkhokhelo yekutfumela umbiko. Tindleko takho letijwayelekile tedatha yeselula tingase tisebente.|Akunambadela yokuthumela umbiko. Iindleko zakho ezijayelekileko zedatha yeselula zingasebenza.
+115|Letinombolo tikhombisa imibiko legcinwe ku-FixIt Jozi. Timo tiyagucuka uma basebenti bephrojekthi babhala sibuyeketo.|Iinomboro lezi zitjengisa imibiko ebulungwe ku-FixIt Jozi. Ubujamo buyatjhuguluka lokha abasebenzi bephrojekthi nabatlola ukubuyekezwa.
+116|Lombiko sewuyahlolwa. Tsintsana nelicembu lephrojekthi kuze ulungiswe.|Umbiko lo sele uyahlolwa. Thintana nesiqhema sephrojekthi bona ulungiswe.
+117|Lombiko sewuvuliwe futsi. Letitfombe tikhombisa umtamo wekulungisa lowendlulile.|Umbiko lo uvulwe godu. Iinthombe lezi zitjengisa umzamo wokulungisa odlulileko.
+118|Zama lenye indzawo noma lesinye sigaba. Libalave lisekhona kuze ulihlole.|Linga enye indawo namkha omunye umkhakha. Imepe isekhona bona uyihlole.
+119|Zama lolunye lusesho noma usule tihluti takho kuze ubone leminye imibiko.|Linga okhunye ukurhubhulula namkha usule iinhlungi zakho bona ubone eminye imibiko.
+120|Zama lesinye simo kuze ubone leminye imibiko.|Linga obunye ubujamo bona ubone eminye imibiko.
+121|Sebentisa indzawo yenkinga, lengase yehluke ekhaya lakho noma endzaweni lokuyo nyalo.|Sebenzisa indawo yomraro, engahluka ekhayeni lakho namkha endaweni okiyo nje.
+122|Sebentisa inombolo yakho yeselula yaseNingizimu Afrika bese ufaka ikhodi lenemadijithi lasitfupha. Emakhodi asebenta imizuzu lesihlanu. Lindza kuphele kubala lokwehlako ngembi kwekucela lenye ikhodi.|Sebenzisa inomboro yakho yeselula yeSewula Afrika bese ufaka ikhowudi enamadijithi asithandathu. Amakhowudi asebenza imizuzu emihlanu. Linda kuphele ukubala okuya phasi ngaphambi kokubawa enye ikhowudi.
+123|Imilayeto yelivi: rekhoda kusiphequluli noma ulayishe umsindvo, kuze kufike ku-10 MB.|Imilayezo yelizwi: rekhoda esipheqululini namkha ulayitjhe umsindo, kufika ku-10 MB.
+124|Sigcina umbiko wakho netibuyeketo telicembu lephrojekthi ndzawonye. Asikwati kwetsembisa imphendvulo yamasipala noma lilanga lekucedza kulungisa. Kuze utfole lusito lwedolobha, sebentisa netindlela letisemtsetfweni tamasipala. Uma kunengoti lephutfumako, tsintsana netinsita tetimo letiphutfumako ngco.|Sibulunga umbiko wakho nokubuyekezwa kwesiqhema sephrojekthi ndawonye. Angekhe sithembise ipendulo kamasipala namkha ilanga lokuqeda ukulungisa. Bona uthole isizo ledorobha, sebenzisa neendlela ezisemthethweni zikamasipala. Nangabe kunengozi erhubako, thintana nezenzelo zobujamo oburhabako bunqopha.
+125|Noma uhamba kuNew Road noma endzaweni lohlala kuyo, intfo lencane loyibonako ingenta umehluko.|Nanyana ukhamba kuNew Road namkha endaweni ohlala kiyo, into encani oyibonako ingenza umehluko.
+126|Ungahlola yonkhe imibiko lehambisanako, kuhlanganise naleyo lete luphawu.|Ungahlola yoke imibiko ekhambisanako, kufaka naleyo enganalo itshwayo.
+127|Ungalungisa umbiko wakho usagciniwe nje. Uma licembu selicalile kuwuhlola, sebentisa ireferensi yembiko nawucela umphatsi wephrojekthi kutsi awulungise.|Ungalungisa umbiko wakho usabulungiwe kwaphela. Lokha isiqhema nasele sithomile ukuwuhlola, sebenzisa ireferensi yombiko nawubawa umphathi wephrojekthi bona awulungise.
+128|Akudzingeki wati kutsi ushayele bani noma ukhumbule ireferensi lendze. Cala ngaloko lokubonile. Sigcina umbiko wakho netibuyeketo tawo ndzawonye.|Akutlhogeki wazi bona udosele bani umtato namkha ukhumbule ireferensi ede. Thoma ngalokho okubonileko. Sibulunga umbiko wakho nokubuyekezwa kwawo ndawonye.
+129|Uyayibona. Sikusita uyilandzele.|Uyayibona. Sikusiza uyilandele.
+130|Indzawo yakho yaseMidrand, yonkhe isendzaweni yinye.|Indawo yakho yeMidrand, yoke isendaweni yinye.
+131|Likhasi lakho lasekhaya nyalo likhombisa imibiko yendzawo loyikhetsile.|Ikhasi lakho lasekhaya nje litjengisa imibiko yendawo oyikhethileko.
+132|Umbiko wakho lomncane lolandzelako ucala lapha.|Umbiko wakho omncani olandelako uthoma lapha.
+133|Ireferensi yakho ibonakala ngekushesha. Tfola umbiko futsi ku-Imibiko yami.|Ireferensi yakho ivela msinyana. Thola umbiko godu ku-Imibiko yami.
+134|Imininingwane yembiko yakho, indzawo, lokunamatselisiwe netibuyeketo tenchubekelembili kubonwa ngumphakatsi. Inombolo yakho yelucingo iyimfihlo. Gwema imininingwane yemuntfu etitfombeni, emilayetweni yelivi nasetinchazelweni.|Imininingwana yombiko wakho, indawo, okunamathiselweko nokubuyekezwa kweragelophambili kubonwa mphakathi. Inomboro yakho yefowuni iyifihlo. Balekela imininingwana yomuntu eenthombeni, emilayezweni yelizwi neenhlathululweni.
+135|Umbiko wakho utfola ireferensi ngekushesha ngemuva kwekugcinwa.|Umbiko wakho uthola ireferensi msinyana ngemva kokubulungwa.
+136|Umbiko wakho, indzawo nalokunamatselisiwe kubonwa ngumphakatsi. Inombolo yakho yelucingo iyimfihlo. Gwema buso, tinombolo tetimoto nemininingwane yemuntfu nawabelana ngebufakazi.|Umbiko wakho, indawo nokunamathiselweko kubonwa mphakathi. Inomboro yakho yefowuni iyifihlo. Balekela ubuso, iinomboro zeenkoloyi nemininingwana yomuntu nawabelana ngobufakazi.
+137|Umbhalo wakho losalungiswa ungagcinwa kusiphequluli lesifanako. Wubuyise nawubuya, ukhetse lokunamatselisiwe futsi bese utfumela nawuxhumeke ku-inthanethi. Lokusalungiswa akusiwo umbiko lotfunyelwe.|Umtlolo wakho wokuthoma ungabulungwa esipheqululini esifanako. Wubuyise nawubuyako, ukhethe okunamathiselweko godu bese uthumela nawuxhume ku-inthanethi. Umtlolo wokuthoma awusimBiko othunyelweko.
+138|Umbhalo wakho losalungiswa ugcinwa kulesiphequluli uma kugcina kutfolakala. Khetsa Buyisa lokusalungiswa lokugciniwe nawubuya. Titfombe nemsindvo kufanele kukhetfwe futsi.|Umtlolo wakho wokuthoma ubulungwa esipheqululini lesi nangabe indawo yokubulunga itholakala. Khetha Buyisa umtlolo wokuthoma obulungiweko nawubuyako. Iinthombe nomsindo kufuze kukhethwe godu.
+139|ncono.|ngcono.
+140|asiyente|asiyenze

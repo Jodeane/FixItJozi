@@ -1,0 +1,138 @@
+/* Original, inline SVG scenes. No video, animation library or remote assets. */
+.civic-scene {
+  --scene-paper:#fff; --scene-edge:#315347; --scene-ink:#0B2B26;
+  --scene-sky:#D1EDD3; --scene-building:#E3EDDF; --scene-window:#89A482;
+  --scene-road:#435C50; --scene-halo:#ffffff45; --scene-quiet:#DAF1DE;
+  --scene-copy:#71886E; --scene-ground:#5C7057; --scene-patch:#89A482;
+  --scene-highlight:#ACC5A6; --scene-skin:#D1EDD3; --scene-uniform:#89A482;
+  position:relative; isolation:isolate; width:100%; height:100%; min-height:200px;
+  display:grid; place-items:center; overflow:hidden; border-radius:18px;
+}
+html[data-theme=dark] .civic-scene,.midrand-hero-art .civic-scene,.local-callout>.civic-scene {
+  --scene-paper:#163832; --scene-edge:#89A482; --scene-sky:#235347;
+  --scene-building:#163832; --scene-window:#89A482; --scene-road:#051F20;
+  --scene-halo:#89A4820D; --scene-quiet:#235347; --scene-copy:#ACC5A6;
+  --scene-ground:#89A482; --scene-patch:#5C7057;
+}
+.civic-scene.civic-visual-hero { min-height:430px; }
+.scene-art { display:block; width:100%; height:100%; overflow:visible; }
+.process-card-art { height:250px; }
+.how-visual>.civic-scene { height:100%; }
+.local-callout>.civic-scene { min-height:290px; }
+.scene-art :is(path,rect,circle,ellipse) { stroke-linecap:round; stroke-linejoin:round; }
+.scene-halo { fill:var(--scene-halo); }
+.scene-panel { fill:var(--scene-paper); stroke:var(--scene-edge); stroke-width:2; }
+.scene-road { fill:var(--scene-road); }
+.scene-road-mark { stroke:var(--scene-skin); stroke-width:3; opacity:.85; }
+.scene-buildings { fill:var(--scene-building); stroke:var(--scene-edge); stroke-width:2; }
+.scene-window { stroke:var(--scene-window); stroke-width:4; }
+.scene-damage { fill:#051F20; stroke:#89A482; stroke-width:2; }
+.scene-damage-edge { fill:#235347; }
+.scene-phone { fill:var(--scene-ink); stroke:var(--scene-edge); stroke-width:2; }
+.scene-phone-screen { fill:var(--scene-paper); }
+.scene-ink-fill,.scene-hair { fill:var(--scene-ink); }
+.scene-screen-photo { fill:var(--scene-sky); }
+.scene-camera-bracket { stroke:#fff; stroke-width:3; }
+.scene-scan,.scene-hero-scan { stroke:var(--scene-highlight); stroke-width:3; }
+.scene-shutter { fill:var(--scene-highlight); stroke:var(--scene-edge); stroke-width:2; }
+.scene-shutter-inner { fill:var(--scene-paper); stroke:var(--scene-ink); stroke-width:2; transform-box:fill-box; transform-origin:center; }
+.scene-camera-flash { fill:#fff; opacity:0; }
+.scene-yellow-fill { fill:var(--scene-highlight); }
+.scene-check-line { stroke:var(--scene-ink); stroke-width:2.8; }
+.scene-large-check { stroke:var(--scene-ink); stroke-width:4.5; }
+.scene-hand { fill:var(--scene-skin); stroke:var(--scene-ink); stroke-width:2.3; }
+.scene-tap-rays { stroke:var(--scene-highlight); stroke-width:3; }
+.scene-ground { stroke:var(--scene-ground); stroke-width:2; opacity:.7; }
+.scene-map-block { fill:var(--scene-building); }
+.scene-map-street { stroke:var(--scene-paper); stroke-width:11; }
+.scene-map-route,.scene-hero-route { stroke:#5C7057; stroke-width:5; }
+.scene-route-start { fill:var(--scene-paper); stroke:#5C7057; stroke-width:3; }
+.scene-pin-fill { fill:var(--scene-highlight); stroke:var(--scene-ink); stroke-width:2.5; }
+.scene-pin-hole { fill:var(--scene-paper); stroke:var(--scene-ink); stroke-width:2.5; }
+.scene-pin-ring { stroke:var(--scene-highlight); stroke-width:4; opacity:.6; transform-box:fill-box; transform-origin:center; }
+.scene-copy-line { stroke:var(--scene-copy); stroke-width:4; }
+.scene-quiet-fill { fill:var(--scene-quiet); }
+.scene-line { stroke:var(--scene-edge); stroke-width:2.5; }
+.scene-tree-fill { fill:var(--scene-skin); stroke:var(--scene-edge); stroke-width:2; }
+.scene-repaired-fill { fill:var(--scene-patch); }
+.scene-repaired-line { stroke:var(--scene-highlight); stroke-width:2; }
+.scene-worker-trousers { stroke:#5C7057; stroke-width:17; }
+.scene-worker-boots { stroke:var(--scene-edge); stroke-width:10; }
+.scene-worker-jacket { fill:var(--scene-uniform); stroke:var(--scene-ink); stroke-width:2.5; }
+.scene-jacket-reflector { stroke:#fff; stroke-width:5; }
+.scene-hardhat { fill:var(--scene-highlight); stroke:var(--scene-ink); stroke-width:3; }
+.scene-worker-arm { stroke:var(--scene-uniform); stroke-width:16; }
+.scene-tool-handle { stroke:var(--scene-edge); stroke-width:6; }
+.scene-tool-head { fill:var(--scene-sky); stroke:var(--scene-ink); stroke-width:2.5; }
+.scene-cone-fill { fill:var(--scene-highlight); stroke:var(--scene-ink); stroke-width:2; }
+.scene-cone-band { stroke:#fff; stroke-width:6; }
+.scene-accent-line { stroke:var(--scene-highlight); stroke-width:3; }
+.scene-history-track { stroke:var(--scene-copy); stroke-width:3; opacity:.4; }
+.scene-history-fill,.scene-hero-history { stroke:var(--scene-highlight); stroke-width:4; }
+.scene-resident-legs { stroke:#5C7057; stroke-width:16; }
+.scene-resident-shirt { fill:var(--scene-sky); stroke:var(--scene-ink); stroke-width:2.5; }
+.scene-resident-arm { stroke:var(--scene-sky); stroke-width:15; }
+.scene-pocket-phone { fill:var(--scene-paper); stroke:var(--scene-edge); stroke-width:2.5; }
+.scene-phone-detail { stroke:var(--scene-edge); stroke-width:2; }
+.scene-phase-location,.scene-phase-repair { opacity:0; }
+.scene-phase-capture { opacity:1; }
+.scene-hero-phone { transform:rotate(-5deg); transform-origin:281px 203px; }
+.scene-camera-phone { transform:rotate(7deg); transform-origin:358px 184px; }
+.scene-motion { animation-play-state:paused; }
+.civic-scene.is-animating .scene-motion { animation-play-state:running; }
+@media(prefers-reduced-motion:no-preference) {
+  .scene-hero-phone { animation:scene-phone-float 6s ease-in-out infinite; }
+  .scene-phase-capture { animation:scene-phase-capture 12s linear infinite; }
+  .scene-phase-location { animation:scene-phase-location 12s linear infinite; }
+  .scene-phase-repair { animation:scene-phase-repair 12s linear infinite; }
+  .scene-resident-phone { transform-origin:120px 219px; animation:scene-resident-gesture 12s ease-in-out infinite; }
+  .scene-hero-tool { transform-origin:450px 218px; animation:scene-hero-work 12s ease-in-out infinite; }
+  .scene-hero-fixed { animation:scene-hero-fixed 12s ease-in-out infinite; }
+  .scene-hero-success { transform-origin:391px 83px; animation:scene-hero-confirm 12s ease-out infinite; }
+  .scene-hero-history { stroke-dasharray:78; animation:scene-hero-history 12s ease-in-out infinite; }
+  .scene-hero-scan { animation:scene-scanning 3s ease-in-out infinite; }
+  .scene-camera-phone { animation:scene-camera-tilt 8s ease-in-out infinite; }
+  .scene-scan { animation:scene-scanning 4s ease-in-out infinite; }
+  .scene-shutter-inner { animation:scene-shutter-press 8s ease-in-out infinite; }
+  .scene-camera-flash { animation:scene-camera-exposure 8s ease-in-out infinite; }
+  .scene-photo-result { animation:scene-photo-saved 8s ease-in-out infinite; }
+  .scene-tap { animation:scene-tap-photo 8s ease-in-out infinite; }
+  .scene-map-route { stroke-dasharray:400; animation:scene-route-draw 8s ease-in-out infinite; }
+  .scene-map-pin { animation:scene-pin-land 8s ease-in-out infinite; }
+  .scene-pin-ring { animation:scene-map-pulse 3s ease-out infinite; }
+  .scene-address-chip { animation:scene-address-found 8s ease-out infinite; }
+  .scene-worker-tool { transform-origin:195px 166px; animation:scene-team-work 10s ease-in-out infinite; }
+  .scene-road-repair { animation:scene-patch-road 10s ease-in-out infinite; }
+  .scene-repair-badge { transform-origin:384px 99px; animation:scene-repair-done 10s ease-out infinite; }
+  .scene-repair-sparks { animation:scene-repair-sparks 10s ease-out infinite; }
+  .scene-history-fill { stroke-dasharray:190; animation:scene-history-fill 10s ease-out infinite; }
+  /* Animation shorthands reset play state, so apply the viewport gate last. */
+  .civic-scene .scene-motion { animation-play-state:paused; }
+  .civic-scene.is-animating .scene-motion { animation-play-state:running; }
+}
+@keyframes scene-phone-float { 0%,100% { transform:translateY(0) rotate(-5deg); } 50% { transform:translateY(-10px) rotate(0deg); } }
+@keyframes scene-phase-capture { 0%,27%,100% { opacity:1; } 33%,94% { opacity:0; } }
+@keyframes scene-phase-location { 0%,27%,67%,100% { opacity:0; } 33%,61% { opacity:1; } }
+@keyframes scene-phase-repair { 0%,61%,100% { opacity:0; } 67%,94% { opacity:1; } }
+@keyframes scene-resident-gesture { 0%,30%,100% { transform:rotate(0); } 10%,21% { transform:rotate(-12deg); } }
+@keyframes scene-hero-work { 0%,40%,83%,100% { transform:rotate(0); } 47%,63% { transform:rotate(-13deg); } 54%,70% { transform:rotate(5deg); } }
+@keyframes scene-hero-fixed { 0%,60%,100% { opacity:0; } 72%,94% { opacity:1; } }
+@keyframes scene-hero-confirm { 0%,65%,100% { opacity:0; transform:scale(.5); } 74%,94% { opacity:1; transform:scale(1); } }
+@keyframes scene-hero-history { 0%,7%,100% { stroke-dashoffset:78; } 30% { stroke-dashoffset:39; } 70%,94% { stroke-dashoffset:0; } }
+@keyframes scene-scanning { 0%,100% { transform:translateY(0); opacity:.35; } 50% { transform:translateY(66px); opacity:1; } }
+@keyframes scene-camera-tilt { 0%,100% { transform:translateY(0) rotate(7deg); } 25%,60% { transform:translateY(-8px) rotate(2deg); } }
+@keyframes scene-shutter-press { 0%,30%,43%,100% { transform:scale(1); } 36% { transform:scale(.7); } }
+@keyframes scene-camera-exposure { 0%,34%,45%,100% { opacity:0; } 38% { opacity:.6; } }
+@keyframes scene-photo-saved { 0%,36%,100% { opacity:0; transform:translate(65px,60px) rotate(8deg) scale(.65); } 50%,88% { opacity:1; transform:translate(0,0) rotate(-5deg) scale(1); } }
+@keyframes scene-tap-photo { 0%,25%,65%,100% { transform:translate(10px,18px); opacity:.45; } 34%,45% { transform:translate(-6px,-8px); opacity:1; } }
+@keyframes scene-route-draw { 0%,10%,100% { stroke-dashoffset:400; } 55%,90% { stroke-dashoffset:0; } }
+@keyframes scene-pin-land { 0%,12%,100% { transform:translateY(-38px) scale(.9); opacity:0; } 25% { transform:translateY(6px) scale(1); opacity:1; } 35%,90% { transform:translateY(0) scale(1); opacity:1; } }
+@keyframes scene-map-pulse { 0% { transform:scale(.55); opacity:.8; } 85%,100% { transform:scale(1.75); opacity:0; } }
+@keyframes scene-address-found { 0%,35%,100% { opacity:0; transform:translateY(18px); } 50%,92% { opacity:1; transform:translateY(0); } }
+@keyframes scene-team-work { 0%,60%,100% { transform:rotate(0); } 12%,36% { transform:rotate(-16deg); } 23%,48% { transform:rotate(7deg); } }
+@keyframes scene-patch-road { 0%,45%,100% { opacity:0; } 60%,94% { opacity:1; } }
+@keyframes scene-repair-done { 0%,53%,100% { opacity:0; transform:scale(.6); } 65% { opacity:1; transform:scale(1.12); } 73%,94% { opacity:1; transform:scale(1); } }
+@keyframes scene-repair-sparks { 0%,10%,30%,50%,100% { opacity:0; } 23%,45% { opacity:1; } }
+@keyframes scene-history-fill { 0%,6%,100% { stroke-dashoffset:190; } 35% { stroke-dashoffset:95; } 70%,94% { stroke-dashoffset:0; } }
+@media(max-width:760px) { .civic-scene.civic-visual-hero { min-height:290px; }.process-card-art { height:225px; }.local-callout>.civic-scene { min-height:245px; } }
+@media(prefers-reduced-motion:reduce) { .civic-scene .scene-motion { animation:none!important; }.scene-pin-ring { opacity:.45; } }

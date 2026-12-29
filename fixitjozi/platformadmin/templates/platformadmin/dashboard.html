@@ -1,0 +1,31 @@
+{% extends 'platformadmin/base.html' %}
+{% block title %}System Overview · FixIt Jozi{% endblock %}
+{% block content %}
+<div class="sa-page">
+  <header class="sa-page-heading">
+    <div><span class="sa-eyebrow">Platform administration</span><h1>System Overview</h1><p>Monitor platform health, access and administrative activity.</p></div>
+    <div class="sa-actions"><a class="button button-secondary" href="{% url 'platformadmin:health' %}">View system health</a></div>
+  </header>
+  <section class="sa-kpis" aria-label="Platform summary">
+    <article class="sa-kpi"><span class="sa-kpi-label">Active accounts</span><strong class="sa-kpi-value">{{ active_accounts }}</strong><span class="sa-kpi-note">Accounts currently enabled</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Privileged accounts</span><strong class="sa-kpi-value">{{ active_privileged_accounts }}</strong><span class="sa-kpi-note">COJ and System Administrator access</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Application database</span><strong class="sa-kpi-value">{{ health_status }}</strong><span class="sa-kpi-note">{{ health_description }}</span></article>
+    <article class="sa-kpi"><span class="sa-kpi-label">Failed staff sign-ins</span><strong class="sa-kpi-value">{{ failed_logins }}</strong><span class="sa-kpi-note">Recorded in the last 24 hours</span></article>
+  </section>
+  <div class="sa-dashboard-lower">
+    <section class="sa-card" aria-labelledby="attention-title">
+      <div class="sa-section-heading"><h2 id="attention-title">Needs attention</h2><a href="{% url 'platformadmin:health' %}">Health details</a></div>
+      {% if attention %}<ul class="sa-attention-list">
+        {% for item in attention %}<li class="sa-attention-item"><div><a href="{% url item.url %}"><strong>{{ item.title }}</strong></a><p>{{ item.detail }}</p></div><div><span class="sa-status" data-state="{% if item.status == 'Unavailable' or item.status == 'Review' %}warning{% else %}neutral{% endif %}">{{ item.status }}</span><br>{% if item.when %}<time datetime="{{ item.when|date:'c' }}">{{ item.when|date:'M j, H:i' }}</time>{% else %}<span class="sa-attention-time">{{ item.when_label }}</span>{% endif %}</div></li>{% endfor %}
+      </ul>{% else %}<p class="sa-empty">No current issues were reported by the configured checks.</p>{% endif %}
+    </section>
+    <section class="sa-card" aria-labelledby="activity-title">
+      <div class="sa-section-heading"><h2 id="activity-title">Recent administrative activity</h2><a href="{% url 'platformadmin:audit' %}">View full audit history</a></div>
+      {% if recent_events %}<ul class="sa-activity-list">{% for event in recent_events %}<li class="sa-activity-item"><div><strong>{{ event.summary }}</strong><p class="sa-activity-meta">{{ event.subject }} · by {{ event.actor }}</p></div><time datetime="{{ event.when|date:'c' }}">{{ event.when|date:'M j, H:i' }}</time></li>{% endfor %}</ul>{% else %}<p class="sa-empty">No administrative activity has been recorded yet.</p>{% endif %}
+    </section>
+  </div>
+  <section class="sa-section" aria-labelledby="shortcuts-title"><div class="sa-section-heading"><h2 id="shortcuts-title">Quick access</h2></div>
+    <div class="sa-shortcuts"><a class="sa-shortcut" href="{% url 'platformadmin:accounts' %}">Manage people and access{% include 'core/_icon.html' with name='arrow-right' %}</a><a class="sa-shortcut" href="{% url 'platformadmin:departments' %}">Manage organisation{% include 'core/_icon.html' with name='arrow-right' %}</a><a class="sa-shortcut" href="{% url 'platformadmin:security' %}">Review security events{% include 'core/_icon.html' with name='arrow-right' %}</a></div>
+  </section>
+</div>
+{% endblock %}

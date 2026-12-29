@@ -1,0 +1,6 @@
+{% extends "admin/base_site.html" %}{% load static %}
+{% block dark-mode-vars %}<link rel="stylesheet" href="{% static 'admin/css/dark_mode.css' %}"><script src="{% static 'js/theme.js' %}"></script>{% endblock %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'css/brand.css' %}"><link rel="stylesheet" href="{% static 'css/admin-brand.css' %}"><link rel="stylesheet" href="{% static 'css/themes.css' %}"><script src="{% static 'js/toasts.js' %}" defer></script>{% endblock %}
+{% block branding %}<div id="site-name"><a class="admin-site-brand" href="{% url 'admin:index' %}"><span class="brand-mark">{% include 'core/_icon.html' with name='pin' %}</span>FixIt Jozi <span class="admin-brand-caption">Administration</span></a>{% if not has_permission %}{% include 'core/_theme_picker.html' %}{% endif %}</div>{% endblock %}
+{% block messages %}{% include 'core/_toasts.html' %}{% endblock %}
+{% block userlinks %}{{ block.super }}{% include 'core/_theme_picker.html' %}{% endblock %}

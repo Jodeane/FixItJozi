@@ -1,0 +1,13 @@
+{% load i18n %}
+<div class="form-field{% if otp_form.code.errors or login_error %} has-error{% endif %}">
+  <label for="{{ otp_form.code.id_for_label }}">{{ otp_form.code.label }}</label>
+  <div class="code-slots" data-code-slots data-error="{% if login_error or otp_form.code.errors %}true{% else %}false{% endif %}">
+    {{ otp_form.code }}
+    <div class="code-slots-row" aria-hidden="true">
+      {% for digit in '123456' %}<span class="code-slot" data-slot="{{ forloop.counter0 }}"><span class="code-slot-fill"></span><span class="code-slot-digit"></span></span>{% endfor %}
+    </div>
+  </div>
+  <p class="field-help otp-entry-help">{% translate 'Type or paste your six-digit code.' %}</p>
+  <span class="sr-only" id="otp-entry-status" role="status" aria-live="polite"></span>
+  {{ otp_form.code.errors }}
+</div>

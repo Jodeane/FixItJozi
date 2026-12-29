@@ -1,0 +1,435 @@
+erDiagram
+    User |o--o| UserProfile : "auth_user"
+    User ||--o| TeamMember : "user"
+    Team |o--o{ TeamMember : "team_record"
+    ServiceDepartment |o--o{ TeamMember : "department"
+    User |o--o{ Report : "priority_assessed_by"
+    UserProfile |o--o{ Report : "user"
+    User |o--o{ Report : "assigned_to"
+    ServiceDepartment |o--o{ Report : "department"
+    RegisteredAsset |o--o{ Report : "asset"
+    Report ||--o{ ReportPhoto : "report"
+    Report ||--o{ ReportUpdate : "report"
+    User |o--o{ ReportUpdate : "actor"
+    Report ||--o{ ResolutionFeedback : "report"
+    UserProfile ||--o{ ResolutionFeedback : "user"
+    Report ||--o{ Vote : "report"
+    UserProfile ||--o{ Vote : "user"
+    Report ||--o{ CommunityVerification : "report"
+    UserProfile ||--o{ CommunityVerification : "user"
+    User |o--o{ RegisteredAsset : "created_by"
+    User |o--o{ RegisteredAsset : "updated_by"
+    Report ||--o{ ReportEditReceipt : "report"
+    User ||--o{ ReportEditReceipt : "user"
+    Report ||--o{ DepartmentAssignmentAudit : "report"
+    User |o--o{ DepartmentAssignmentAudit : "actor"
+    ServiceDepartment |o--o{ DepartmentAssignmentAudit : "previous_department"
+    ServiceDepartment |o--o{ DepartmentAssignmentAudit : "department"
+    ServiceDepartment ||--o{ DepartmentCategory : "department"
+    GeographicArea ||--o{ ExtensionWardIntersection : "extension"
+    GeographicArea ||--o{ ExtensionWardIntersection : "ward"
+    Report ||--o{ ExternalHandoff : "report"
+    User |o--o{ ExternalHandoff : "created_by"
+    User |o--o{ ExternalHandoff : "updated_by"
+    GeographicArea |o--o{ GeographicArea : "parent"
+    User ||--o| PlatformAdministrator : "user"
+    User |o--o{ PlatformAdministrator : "granted_by"
+    User |o--o{ PlatformAdministratorAudit : "actor"
+    User |o--o{ PlatformAdministratorAudit : "subject"
+    User |o--o{ PlatformAuditEvent : "actor"
+    User |o--o{ PlatformAuditEvent : "subject"
+    User |o--o{ PlatformDataCategory : "reviewed_by"
+    User |o--o{ PlatformDataSubjectRequest : "reviewer"
+    PlatformRetentionRule ||--o{ PlatformDispositionCandidate : "retention_rule"
+    User |o--o{ PlatformDispositionCandidate : "registered_by"
+    User |o--o{ PlatformEvidenceRecord : "recorded_by"
+    User |o--o{ PlatformEvidenceRecord : "reviewed_by"
+    User |o--o{ PlatformIncident : "created_by"
+    User |o--o{ PlatformIncident : "updated_by"
+    PlatformDispositionCandidate ||--o{ PlatformPreservationHold : "candidate"
+    User |o--o{ PlatformPreservationHold : "recorded_by"
+    User |o--o{ PlatformPreservationHold : "released_by"
+    User |o--o{ PlatformPrivacyAssessment : "reviewer"
+    User |o--o{ PlatformRecoveryEvidence : "operator"
+    User |o--o{ PlatformRecoveryEvidence : "reviewer"
+    User |o--o{ PlatformRetentionRule : "approved_by"
+    User |o--o{ PlatformSecurityReview : "actor"
+    Report ||--o{ ReportAreaClassification : "report"
+    GeographicArea ||--o{ ReportAreaClassification : "area"
+    User |o--o{ ReportAreaClassification : "classified_by"
+    ServiceDepartment |o--o{ Team : "department"
+    Team ||--o{ TeamCategory : "team"
+    TeamMember ||--o{ WorkerExpertise : "member"
+    User {
+        Auto id PK
+        Char password
+        DateTime last_login
+        Boolean is_superuser
+        Char username UK
+        Char first_name
+        Char last_name
+        Char email
+        Boolean is_staff
+        Boolean is_active
+        DateTime date_joined
+    }
+    UserProfile {
+        BigAuto id PK
+        OneToOne auth_user_id FK,UK
+        Char phone UK
+        Char email
+        Char neighbourhood
+        DateTime created_at
+    }
+    TeamMember {
+        BigAuto id PK
+        OneToOne user_id FK,UK
+        Char role
+        Char team
+        ForeignKey team_record_id FK
+        ForeignKey department_id FK
+        Boolean must_change_password
+    }
+    Report {
+        BigAuto id PK
+        Char issue_type
+        Char subcategory
+        Char title
+        Text description
+        Float latitude
+        Float longitude
+        Char address
+        Char neighbourhood
+        File photo
+        File voice_note
+        Text voice_transcript
+        Char location_accuracy
+        Char priority
+        ForeignKey priority_assessed_by_id FK
+        DateTime priority_assessed_at
+        Char status
+        Char reference_number UK
+        ForeignKey user_id FK
+        ForeignKey assigned_to_id FK
+        Char assigned_team
+        ForeignKey department_id FK
+        UUID submission_key UK
+        PositiveInteger resolution_version
+        DateTime resolved_at
+        DateTime created_at
+        DateTime updated_at
+        ForeignKey asset_id FK
+        Char asset_label
+    }
+    ReportPhoto {
+        BigAuto id PK
+        ForeignKey report_id FK
+        File image
+    }
+    ReportUpdate {
+        BigAuto id PK
+        ForeignKey report_id FK
+        Char status
+        Text note
+        Char kind
+        Char priority
+        File photo
+        PositiveInteger resolution_version
+        ForeignKey actor_id FK
+        DateTime created_at
+    }
+    ResolutionFeedback {
+        BigAuto id PK
+        ForeignKey report_id FK
+        ForeignKey user_id FK
+        Boolean is_resolved
+        PositiveInteger resolution_version
+        DateTime updated_at
+        DateTime created_at
+    }
+    Vote {
+        BigAuto id PK
+        ForeignKey report_id FK
+        ForeignKey user_id FK
+        DateTime created_at
+    }
+    CommunityVerification {
+        BigAuto id PK
+        ForeignKey report_id FK
+        ForeignKey user_id FK
+        PositiveInteger resolution_version
+        Boolean is_active
+        DateTime observed_at
+        DateTime created_at
+    }
+    RegisteredAsset {
+        BigAuto id PK
+        UUID public_id UK
+        Slug code UK
+        Char name
+        Char asset_type
+        Char category
+        Char address
+        Char neighbourhood
+        Float latitude
+        Float longitude
+        Boolean is_active
+        ForeignKey created_by_id FK
+        ForeignKey updated_by_id FK
+        DateTime created_at
+        DateTime updated_at
+    }
+    ReportEditReceipt {
+        UUID id PK
+        ForeignKey report_id FK
+        ForeignKey user_id FK
+        DateTime created_at
+    }
+    DepartmentAssignmentAudit {
+        BigAuto id PK
+        ForeignKey report_id FK
+        ForeignKey actor_id FK
+        ForeignKey previous_department_id FK
+        ForeignKey department_id FK
+        DateTime created_at
+    }
+    DepartmentCategory {
+        BigAuto id PK
+        ForeignKey department_id FK
+        Char category
+    }
+    ExtensionWardIntersection {
+        BigAuto id PK
+        ForeignKey extension_id FK
+        ForeignKey ward_id FK
+    }
+    ExternalHandoff {
+        BigAuto id PK
+        ForeignKey report_id FK
+        Char organization_label
+        Char external_reference
+        Char status
+        Char note
+        ForeignKey created_by_id FK
+        ForeignKey updated_by_id FK
+        DateTime created_at
+        DateTime updated_at
+    }
+    GeographicArea {
+        BigAuto id PK
+        Char name
+        Char area_type
+        ForeignKey parent_id FK
+        JSON boundary_geojson
+        Char boundary_source
+        Boolean boundary_verified
+        Boolean is_demonstration
+        Boolean is_active
+        DateTime created_at
+    }
+    InternalFollowUpRule {
+        BigAuto id PK
+        Char category
+        Char priority
+        PositiveSmallInteger follow_up_days
+        Boolean is_active
+        Boolean is_demonstration
+        DateTime created_at
+    }
+    PlatformAdministrator {
+        BigAuto id PK
+        OneToOne user_id FK,UK
+        Boolean is_active
+        ForeignKey granted_by_id FK
+        DateTime granted_at
+        DateTime updated_at
+    }
+    PlatformAdministratorAudit {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        ForeignKey subject_id FK
+        Char action
+        DateTime created_at
+    }
+    PlatformAuditEvent {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        ForeignKey subject_id FK
+        Char category
+        Char action
+        Char outcome
+        Char resource_type
+        Char resource_ref
+        Char summary
+        DateTime created_at
+    }
+    PlatformDataCategory {
+        BigAuto id PK
+        Slug code UK
+        Char data_categories
+        Char purpose
+        Char responsible_function
+        Char safeguards
+        Char status
+        Char authority
+        Char approval_reference
+        ForeignKey reviewed_by_id FK
+        DateTime updated_at
+    }
+    PlatformDataSubjectRequest {
+        BigAuto id PK
+        UUID reference UK
+        Char request_category
+        Char responsible_function
+        Char status
+        DateTime received_at
+        ForeignKey reviewer_id FK
+        DateTime processed_at
+    }
+    PlatformDispositionCandidate {
+        BigAuto id PK
+        ForeignKey retention_rule_id FK
+        Char evidence_reference
+        Date record_created_at
+        ForeignKey registered_by_id FK
+        DateTime registered_at
+    }
+    PlatformErrorEvent {
+        BigAuto id PK
+        Char route_id
+        Char exception_type
+        PositiveSmallInteger status_code
+        Char fingerprint
+        DateTime created_at
+    }
+    PlatformEvidenceRecord {
+        BigAuto id PK
+        Char record_type
+        Char record_code
+        Char result
+        Char verification_method
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        ForeignKey reviewed_by_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformIncident {
+        BigAuto id PK
+        UUID reference UK
+        Char category
+        Char classification
+        Char severity
+        Char status
+        Char evidence_reference
+        ForeignKey created_by_id FK
+        ForeignKey updated_by_id FK
+        DateTime created_at
+        DateTime updated_at
+        DateTime resolved_at
+    }
+    PlatformPreservationHold {
+        BigAuto id PK
+        ForeignKey candidate_id FK
+        Char reason
+        Char authority_reference
+        Char evidence_reference
+        ForeignKey recorded_by_id FK
+        DateTime recorded_at
+        ForeignKey released_by_id FK
+        DateTime released_at
+        Char release_reference
+    }
+    PlatformPrivacyAssessment {
+        BigAuto id PK
+        UUID reference UK
+        Char event_category
+        Char classification
+        Char notification_state
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime reviewed_at
+        DateTime created_at
+    }
+    PlatformRecoveryEvidence {
+        BigAuto id PK
+        Char activity
+        Char scope
+        Char result
+        ForeignKey operator_id FK
+        Char evidence_reference
+        ForeignKey reviewer_id FK
+        DateTime recorded_at
+        DateTime reviewed_at
+    }
+    PlatformRequestMetric {
+        BigAuto id PK
+        Char route_id
+        Char method
+        PositiveSmallInteger status_code
+        PositiveInteger duration_ms
+        DateTime created_at
+    }
+    PlatformRetentionRule {
+        BigAuto id PK
+        Slug category UK
+        PositiveInteger duration_days
+        Char authority
+        Date effective_date
+        Char approval_reference
+        ForeignKey approved_by_id FK
+        DateTime updated_at
+    }
+    PlatformSecurityEvent {
+        BigAuto id PK
+        Char category
+        Char outcome
+        Char route_id
+        DateTime created_at
+    }
+    PlatformSecurityReview {
+        BigAuto id PK
+        ForeignKey actor_id FK
+        Char event_category
+        Char decision
+        DateTime created_at
+    }
+    ReportAreaClassification {
+        BigAuto id PK
+        ForeignKey report_id FK
+        ForeignKey area_id FK
+        Char method
+        ForeignKey classified_by_id FK
+        DateTime classified_at
+    }
+    ServiceDepartment {
+        BigAuto id PK
+        Slug code UK
+        Char name
+        Char description
+        Boolean is_active
+        Boolean is_demonstration
+        DateTime created_at
+        DateTime updated_at
+    }
+    Team {
+        BigAuto id PK
+        Char code UK
+        Char name
+        Char description
+        ForeignKey department_id FK
+        Boolean is_active
+        Boolean is_demonstration
+        DateTime created_at
+        DateTime updated_at
+    }
+    TeamCategory {
+        BigAuto id PK
+        ForeignKey team_id FK
+        Char category
+    }
+    WorkerExpertise {
+        BigAuto id PK
+        ForeignKey member_id FK
+        Char category
+    }

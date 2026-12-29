@@ -1,0 +1,481 @@
+﻿image,url,role,viewport,theme,state,http_status,capture_note
+overview-desktop-light-populated.png,/platform/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+health-desktop-light-populated.png,/platform/health/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-light-populated.png,/platform/performance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-light-populated.png,/platform/application-errors/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-light-populated.png,/platform/incidents/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+accounts-desktop-light-populated.png,/platform/accounts/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+account-create-desktop-light-populated.png,/platform/accounts/create/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+departments-desktop-light-populated.png,/platform/departments/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+department-create-desktop-light-populated.png,/platform/departments/create/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+teams-desktop-light-populated.png,/platform/teams/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+team-create-desktop-light-populated.png,/platform/teams/create/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+memberships-desktop-light-populated.png,/platform/memberships/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+geography-desktop-light-populated.png,/platform/geography/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-desktop-light-populated.png,/platform/follow-ups/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+audit-desktop-light-populated.png,/platform/audit/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-light-populated.png,/platform/security/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-light-populated.png,/platform/recovery/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+compliance-desktop-light-populated.png,/platform/compliance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+configuration-desktop-light-populated.png,/platform/about/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+account-detail-desktop-light-populated.png,/platform/accounts/4/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+department-detail-desktop-light-populated.png,/platform/departments/1/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+team-detail-desktop-light-populated.png,/platform/teams/8/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-desktop-light-populated.png,/platform/geography/1/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-desktop-light-populated.png,/platform/follow-ups/1/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+overview-desktop-dark-populated.png,/platform/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+health-desktop-dark-populated.png,/platform/health/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-dark-populated.png,/platform/performance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-dark-populated.png,/platform/application-errors/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-dark-populated.png,/platform/incidents/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+accounts-desktop-dark-populated.png,/platform/accounts/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+account-create-desktop-dark-populated.png,/platform/accounts/create/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+departments-desktop-dark-populated.png,/platform/departments/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+department-create-desktop-dark-populated.png,/platform/departments/create/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+teams-desktop-dark-populated.png,/platform/teams/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+team-create-desktop-dark-populated.png,/platform/teams/create/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+memberships-desktop-dark-populated.png,/platform/memberships/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-desktop-dark-populated.png,/platform/geography/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-desktop-dark-populated.png,/platform/follow-ups/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+audit-desktop-dark-populated.png,/platform/audit/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-dark-populated.png,/platform/security/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-dark-populated.png,/platform/recovery/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+compliance-desktop-dark-populated.png,/platform/compliance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+configuration-desktop-dark-populated.png,/platform/about/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+account-detail-desktop-dark-populated.png,/platform/accounts/4/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+department-detail-desktop-dark-populated.png,/platform/departments/1/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+team-detail-desktop-dark-populated.png,/platform/teams/8/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-desktop-dark-populated.png,/platform/geography/1/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-desktop-dark-populated.png,/platform/follow-ups/1/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+overview-desktop-1024-light-populated.png,/platform/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+health-desktop-1024-light-populated.png,/platform/health/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-1024-light-populated.png,/platform/performance/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-1024-light-populated.png,/platform/application-errors/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-1024-light-populated.png,/platform/incidents/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+accounts-desktop-1024-light-populated.png,/platform/accounts/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+account-create-desktop-1024-light-populated.png,/platform/accounts/create/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+departments-desktop-1024-light-populated.png,/platform/departments/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+department-create-desktop-1024-light-populated.png,/platform/departments/create/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+teams-desktop-1024-light-populated.png,/platform/teams/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+team-create-desktop-1024-light-populated.png,/platform/teams/create/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+memberships-desktop-1024-light-populated.png,/platform/memberships/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+geography-desktop-1024-light-populated.png,/platform/geography/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-desktop-1024-light-populated.png,/platform/follow-ups/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+audit-desktop-1024-light-populated.png,/platform/audit/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-1024-light-populated.png,/platform/security/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-1024-light-populated.png,/platform/recovery/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+compliance-desktop-1024-light-populated.png,/platform/compliance/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+configuration-desktop-1024-light-populated.png,/platform/about/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+account-detail-desktop-1024-light-populated.png,/platform/accounts/4/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+department-detail-desktop-1024-light-populated.png,/platform/departments/1/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+team-detail-desktop-1024-light-populated.png,/platform/teams/8/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-desktop-1024-light-populated.png,/platform/geography/1/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-desktop-1024-light-populated.png,/platform/follow-ups/1/,Platform Administrator,desktop-1024,light,populated,200,Synthetic fixture; no real people or reports.
+overview-desktop-1024-dark-populated.png,/platform/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+health-desktop-1024-dark-populated.png,/platform/health/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-1024-dark-populated.png,/platform/performance/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-1024-dark-populated.png,/platform/application-errors/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-1024-dark-populated.png,/platform/incidents/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+accounts-desktop-1024-dark-populated.png,/platform/accounts/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+account-create-desktop-1024-dark-populated.png,/platform/accounts/create/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+departments-desktop-1024-dark-populated.png,/platform/departments/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+department-create-desktop-1024-dark-populated.png,/platform/departments/create/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+teams-desktop-1024-dark-populated.png,/platform/teams/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+team-create-desktop-1024-dark-populated.png,/platform/teams/create/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+memberships-desktop-1024-dark-populated.png,/platform/memberships/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-desktop-1024-dark-populated.png,/platform/geography/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-desktop-1024-dark-populated.png,/platform/follow-ups/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+audit-desktop-1024-dark-populated.png,/platform/audit/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-1024-dark-populated.png,/platform/security/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-1024-dark-populated.png,/platform/recovery/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+compliance-desktop-1024-dark-populated.png,/platform/compliance/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+configuration-desktop-1024-dark-populated.png,/platform/about/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+account-detail-desktop-1024-dark-populated.png,/platform/accounts/4/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+department-detail-desktop-1024-dark-populated.png,/platform/departments/1/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+team-detail-desktop-1024-dark-populated.png,/platform/teams/8/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-desktop-1024-dark-populated.png,/platform/geography/1/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-desktop-1024-dark-populated.png,/platform/follow-ups/1/,Platform Administrator,desktop-1024,dark,populated,200,Synthetic fixture; no real people or reports.
+overview-tablet-light-populated.png,/platform/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+health-tablet-light-populated.png,/platform/health/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+performance-tablet-light-populated.png,/platform/performance/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-tablet-light-populated.png,/platform/application-errors/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-tablet-light-populated.png,/platform/incidents/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+accounts-tablet-light-populated.png,/platform/accounts/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+account-create-tablet-light-populated.png,/platform/accounts/create/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+departments-tablet-light-populated.png,/platform/departments/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+department-create-tablet-light-populated.png,/platform/departments/create/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+teams-tablet-light-populated.png,/platform/teams/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+team-create-tablet-light-populated.png,/platform/teams/create/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+memberships-tablet-light-populated.png,/platform/memberships/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+geography-tablet-light-populated.png,/platform/geography/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-tablet-light-populated.png,/platform/follow-ups/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+audit-tablet-light-populated.png,/platform/audit/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+security-tablet-light-populated.png,/platform/security/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-tablet-light-populated.png,/platform/recovery/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+compliance-tablet-light-populated.png,/platform/compliance/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+configuration-tablet-light-populated.png,/platform/about/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+account-detail-tablet-light-populated.png,/platform/accounts/4/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+department-detail-tablet-light-populated.png,/platform/departments/1/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+team-detail-tablet-light-populated.png,/platform/teams/8/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-tablet-light-populated.png,/platform/geography/1/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-tablet-light-populated.png,/platform/follow-ups/1/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+overview-tablet-dark-populated.png,/platform/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+health-tablet-dark-populated.png,/platform/health/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-tablet-dark-populated.png,/platform/performance/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-tablet-dark-populated.png,/platform/application-errors/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-tablet-dark-populated.png,/platform/incidents/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+accounts-tablet-dark-populated.png,/platform/accounts/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+account-create-tablet-dark-populated.png,/platform/accounts/create/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+departments-tablet-dark-populated.png,/platform/departments/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+department-create-tablet-dark-populated.png,/platform/departments/create/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+teams-tablet-dark-populated.png,/platform/teams/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+team-create-tablet-dark-populated.png,/platform/teams/create/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+memberships-tablet-dark-populated.png,/platform/memberships/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-tablet-dark-populated.png,/platform/geography/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-tablet-dark-populated.png,/platform/follow-ups/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+audit-tablet-dark-populated.png,/platform/audit/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+security-tablet-dark-populated.png,/platform/security/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-tablet-dark-populated.png,/platform/recovery/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+compliance-tablet-dark-populated.png,/platform/compliance/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+configuration-tablet-dark-populated.png,/platform/about/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+account-detail-tablet-dark-populated.png,/platform/accounts/4/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+department-detail-tablet-dark-populated.png,/platform/departments/1/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+team-detail-tablet-dark-populated.png,/platform/teams/8/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-tablet-dark-populated.png,/platform/geography/1/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-tablet-dark-populated.png,/platform/follow-ups/1/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+overview-mobile-375-light-populated.png,/platform/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+health-mobile-375-light-populated.png,/platform/health/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-375-light-populated.png,/platform/performance/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-375-light-populated.png,/platform/application-errors/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-375-light-populated.png,/platform/incidents/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+accounts-mobile-375-light-populated.png,/platform/accounts/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+account-create-mobile-375-light-populated.png,/platform/accounts/create/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+departments-mobile-375-light-populated.png,/platform/departments/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+department-create-mobile-375-light-populated.png,/platform/departments/create/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+teams-mobile-375-light-populated.png,/platform/teams/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+team-create-mobile-375-light-populated.png,/platform/teams/create/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+memberships-mobile-375-light-populated.png,/platform/memberships/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+geography-mobile-375-light-populated.png,/platform/geography/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-mobile-375-light-populated.png,/platform/follow-ups/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+audit-mobile-375-light-populated.png,/platform/audit/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-375-light-populated.png,/platform/security/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-375-light-populated.png,/platform/recovery/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+compliance-mobile-375-light-populated.png,/platform/compliance/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+configuration-mobile-375-light-populated.png,/platform/about/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+account-detail-mobile-375-light-populated.png,/platform/accounts/4/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+department-detail-mobile-375-light-populated.png,/platform/departments/1/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+team-detail-mobile-375-light-populated.png,/platform/teams/8/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-mobile-375-light-populated.png,/platform/geography/1/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-mobile-375-light-populated.png,/platform/follow-ups/1/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+overview-mobile-375-dark-populated.png,/platform/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+health-mobile-375-dark-populated.png,/platform/health/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-375-dark-populated.png,/platform/performance/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-375-dark-populated.png,/platform/application-errors/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-375-dark-populated.png,/platform/incidents/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+accounts-mobile-375-dark-populated.png,/platform/accounts/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+account-create-mobile-375-dark-populated.png,/platform/accounts/create/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+departments-mobile-375-dark-populated.png,/platform/departments/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+department-create-mobile-375-dark-populated.png,/platform/departments/create/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+teams-mobile-375-dark-populated.png,/platform/teams/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+team-create-mobile-375-dark-populated.png,/platform/teams/create/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+memberships-mobile-375-dark-populated.png,/platform/memberships/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-mobile-375-dark-populated.png,/platform/geography/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-mobile-375-dark-populated.png,/platform/follow-ups/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+audit-mobile-375-dark-populated.png,/platform/audit/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-375-dark-populated.png,/platform/security/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-375-dark-populated.png,/platform/recovery/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+compliance-mobile-375-dark-populated.png,/platform/compliance/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+configuration-mobile-375-dark-populated.png,/platform/about/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+account-detail-mobile-375-dark-populated.png,/platform/accounts/4/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+department-detail-mobile-375-dark-populated.png,/platform/departments/1/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+team-detail-mobile-375-dark-populated.png,/platform/teams/8/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-mobile-375-dark-populated.png,/platform/geography/1/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-mobile-375-dark-populated.png,/platform/follow-ups/1/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+overview-mobile-320-light-populated.png,/platform/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+health-mobile-320-light-populated.png,/platform/health/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-light-populated.png,/platform/performance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-320-light-populated.png,/platform/application-errors/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-320-light-populated.png,/platform/incidents/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+accounts-mobile-320-light-populated.png,/platform/accounts/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+account-create-mobile-320-light-populated.png,/platform/accounts/create/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+departments-mobile-320-light-populated.png,/platform/departments/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+department-create-mobile-320-light-populated.png,/platform/departments/create/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+teams-mobile-320-light-populated.png,/platform/teams/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+team-create-mobile-320-light-populated.png,/platform/teams/create/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+memberships-mobile-320-light-populated.png,/platform/memberships/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+geography-mobile-320-light-populated.png,/platform/geography/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-mobile-320-light-populated.png,/platform/follow-ups/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+audit-mobile-320-light-populated.png,/platform/audit/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-light-populated.png,/platform/security/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-320-light-populated.png,/platform/recovery/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+compliance-mobile-320-light-populated.png,/platform/compliance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+configuration-mobile-320-light-populated.png,/platform/about/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+account-detail-mobile-320-light-populated.png,/platform/accounts/4/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+department-detail-mobile-320-light-populated.png,/platform/departments/1/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+team-detail-mobile-320-light-populated.png,/platform/teams/8/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-mobile-320-light-populated.png,/platform/geography/1/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-mobile-320-light-populated.png,/platform/follow-ups/1/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+overview-mobile-320-dark-populated.png,/platform/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+health-mobile-320-dark-populated.png,/platform/health/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-dark-populated.png,/platform/performance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-320-dark-populated.png,/platform/application-errors/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-320-dark-populated.png,/platform/incidents/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+accounts-mobile-320-dark-populated.png,/platform/accounts/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+account-create-mobile-320-dark-populated.png,/platform/accounts/create/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+departments-mobile-320-dark-populated.png,/platform/departments/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+department-create-mobile-320-dark-populated.png,/platform/departments/create/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+teams-mobile-320-dark-populated.png,/platform/teams/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+team-create-mobile-320-dark-populated.png,/platform/teams/create/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+memberships-mobile-320-dark-populated.png,/platform/memberships/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-mobile-320-dark-populated.png,/platform/geography/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-ups-mobile-320-dark-populated.png,/platform/follow-ups/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+audit-mobile-320-dark-populated.png,/platform/audit/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-dark-populated.png,/platform/security/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-320-dark-populated.png,/platform/recovery/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+compliance-mobile-320-dark-populated.png,/platform/compliance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+configuration-mobile-320-dark-populated.png,/platform/about/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+account-detail-mobile-320-dark-populated.png,/platform/accounts/4/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+department-detail-mobile-320-dark-populated.png,/platform/departments/1/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+team-detail-mobile-320-dark-populated.png,/platform/teams/8/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+geography-detail-mobile-320-dark-populated.png,/platform/geography/1/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+follow-up-detail-mobile-320-dark-populated.png,/platform/follow-ups/1/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+overview-desktop-light-empty.png,/platform/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-desktop-light-empty.png,/platform/health/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-desktop-light-empty.png,/platform/performance/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-light-empty.png,/platform/application-errors/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-light-empty.png,/platform/incidents/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-desktop-light-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-desktop-light-empty.png,/platform/accounts/create/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-desktop-light-empty.png,/platform/departments/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-desktop-light-empty.png,/platform/departments/create/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-desktop-light-empty.png,/platform/teams/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-desktop-light-empty.png,/platform/teams/create/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-desktop-light-empty.png,/platform/memberships/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-desktop-light-empty.png,/platform/geography/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-desktop-light-empty.png,/platform/follow-ups/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-desktop-light-empty.png,/platform/audit/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-light-empty.png,/platform/security/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-light-empty.png,/platform/recovery/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-desktop-light-empty.png,/platform/compliance/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-desktop-light-empty.png,/platform/about/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-desktop-dark-empty.png,/platform/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-desktop-dark-empty.png,/platform/health/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-desktop-dark-empty.png,/platform/performance/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-dark-empty.png,/platform/application-errors/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-dark-empty.png,/platform/incidents/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-desktop-dark-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-desktop-dark-empty.png,/platform/accounts/create/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-desktop-dark-empty.png,/platform/departments/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-desktop-dark-empty.png,/platform/departments/create/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-desktop-dark-empty.png,/platform/teams/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-desktop-dark-empty.png,/platform/teams/create/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-desktop-dark-empty.png,/platform/memberships/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-desktop-dark-empty.png,/platform/geography/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-desktop-dark-empty.png,/platform/follow-ups/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-desktop-dark-empty.png,/platform/audit/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-dark-empty.png,/platform/security/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-dark-empty.png,/platform/recovery/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-desktop-dark-empty.png,/platform/compliance/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-desktop-dark-empty.png,/platform/about/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-desktop-1024-light-empty.png,/platform/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-desktop-1024-light-empty.png,/platform/health/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-desktop-1024-light-empty.png,/platform/performance/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-1024-light-empty.png,/platform/application-errors/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-1024-light-empty.png,/platform/incidents/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-desktop-1024-light-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-desktop-1024-light-empty.png,/platform/accounts/create/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-desktop-1024-light-empty.png,/platform/departments/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-desktop-1024-light-empty.png,/platform/departments/create/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-desktop-1024-light-empty.png,/platform/teams/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-desktop-1024-light-empty.png,/platform/teams/create/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-desktop-1024-light-empty.png,/platform/memberships/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-desktop-1024-light-empty.png,/platform/geography/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-desktop-1024-light-empty.png,/platform/follow-ups/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-desktop-1024-light-empty.png,/platform/audit/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-1024-light-empty.png,/platform/security/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-1024-light-empty.png,/platform/recovery/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-desktop-1024-light-empty.png,/platform/compliance/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-desktop-1024-light-empty.png,/platform/about/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-desktop-1024-dark-empty.png,/platform/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-desktop-1024-dark-empty.png,/platform/health/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-desktop-1024-dark-empty.png,/platform/performance/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-1024-dark-empty.png,/platform/application-errors/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-1024-dark-empty.png,/platform/incidents/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-desktop-1024-dark-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-desktop-1024-dark-empty.png,/platform/accounts/create/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-desktop-1024-dark-empty.png,/platform/departments/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-desktop-1024-dark-empty.png,/platform/departments/create/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-desktop-1024-dark-empty.png,/platform/teams/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-desktop-1024-dark-empty.png,/platform/teams/create/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-desktop-1024-dark-empty.png,/platform/memberships/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-desktop-1024-dark-empty.png,/platform/geography/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-desktop-1024-dark-empty.png,/platform/follow-ups/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-desktop-1024-dark-empty.png,/platform/audit/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-1024-dark-empty.png,/platform/security/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-1024-dark-empty.png,/platform/recovery/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-desktop-1024-dark-empty.png,/platform/compliance/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-desktop-1024-dark-empty.png,/platform/about/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-tablet-light-empty.png,/platform/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-tablet-light-empty.png,/platform/health/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-tablet-light-empty.png,/platform/performance/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-tablet-light-empty.png,/platform/application-errors/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-tablet-light-empty.png,/platform/incidents/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-tablet-light-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-tablet-light-empty.png,/platform/accounts/create/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-tablet-light-empty.png,/platform/departments/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-tablet-light-empty.png,/platform/departments/create/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-tablet-light-empty.png,/platform/teams/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-tablet-light-empty.png,/platform/teams/create/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-tablet-light-empty.png,/platform/memberships/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-tablet-light-empty.png,/platform/geography/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-tablet-light-empty.png,/platform/follow-ups/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-tablet-light-empty.png,/platform/audit/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-tablet-light-empty.png,/platform/security/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-tablet-light-empty.png,/platform/recovery/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-tablet-light-empty.png,/platform/compliance/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-tablet-light-empty.png,/platform/about/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-tablet-dark-empty.png,/platform/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-tablet-dark-empty.png,/platform/health/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-tablet-dark-empty.png,/platform/performance/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-tablet-dark-empty.png,/platform/application-errors/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-tablet-dark-empty.png,/platform/incidents/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-tablet-dark-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-tablet-dark-empty.png,/platform/accounts/create/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-tablet-dark-empty.png,/platform/departments/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-tablet-dark-empty.png,/platform/departments/create/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-tablet-dark-empty.png,/platform/teams/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-tablet-dark-empty.png,/platform/teams/create/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-tablet-dark-empty.png,/platform/memberships/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-tablet-dark-empty.png,/platform/geography/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-tablet-dark-empty.png,/platform/follow-ups/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-tablet-dark-empty.png,/platform/audit/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-tablet-dark-empty.png,/platform/security/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-tablet-dark-empty.png,/platform/recovery/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-tablet-dark-empty.png,/platform/compliance/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-tablet-dark-empty.png,/platform/about/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-mobile-375-light-empty.png,/platform/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-mobile-375-light-empty.png,/platform/health/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-375-light-empty.png,/platform/performance/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-375-light-empty.png,/platform/application-errors/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-375-light-empty.png,/platform/incidents/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-mobile-375-light-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-mobile-375-light-empty.png,/platform/accounts/create/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-mobile-375-light-empty.png,/platform/departments/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-mobile-375-light-empty.png,/platform/departments/create/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-mobile-375-light-empty.png,/platform/teams/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-mobile-375-light-empty.png,/platform/teams/create/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-mobile-375-light-empty.png,/platform/memberships/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-mobile-375-light-empty.png,/platform/geography/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-mobile-375-light-empty.png,/platform/follow-ups/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-mobile-375-light-empty.png,/platform/audit/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-375-light-empty.png,/platform/security/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-375-light-empty.png,/platform/recovery/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-mobile-375-light-empty.png,/platform/compliance/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-mobile-375-light-empty.png,/platform/about/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-mobile-375-dark-empty.png,/platform/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-mobile-375-dark-empty.png,/platform/health/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-375-dark-empty.png,/platform/performance/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-375-dark-empty.png,/platform/application-errors/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-375-dark-empty.png,/platform/incidents/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-mobile-375-dark-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-mobile-375-dark-empty.png,/platform/accounts/create/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-mobile-375-dark-empty.png,/platform/departments/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-mobile-375-dark-empty.png,/platform/departments/create/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-mobile-375-dark-empty.png,/platform/teams/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-mobile-375-dark-empty.png,/platform/teams/create/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-mobile-375-dark-empty.png,/platform/memberships/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-mobile-375-dark-empty.png,/platform/geography/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-mobile-375-dark-empty.png,/platform/follow-ups/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-mobile-375-dark-empty.png,/platform/audit/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-375-dark-empty.png,/platform/security/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-375-dark-empty.png,/platform/recovery/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-mobile-375-dark-empty.png,/platform/compliance/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-mobile-375-dark-empty.png,/platform/about/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-mobile-320-light-empty.png,/platform/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-mobile-320-light-empty.png,/platform/health/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-320-light-empty.png,/platform/performance/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-320-light-empty.png,/platform/application-errors/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-320-light-empty.png,/platform/incidents/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-mobile-320-light-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-mobile-320-light-empty.png,/platform/accounts/create/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-mobile-320-light-empty.png,/platform/departments/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-mobile-320-light-empty.png,/platform/departments/create/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-mobile-320-light-empty.png,/platform/teams/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-mobile-320-light-empty.png,/platform/teams/create/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-mobile-320-light-empty.png,/platform/memberships/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-mobile-320-light-empty.png,/platform/geography/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-mobile-320-light-empty.png,/platform/follow-ups/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-mobile-320-light-empty.png,/platform/audit/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-light-empty.png,/platform/security/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-320-light-empty.png,/platform/recovery/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-mobile-320-light-empty.png,/platform/compliance/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-mobile-320-light-empty.png,/platform/about/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+overview-mobile-320-dark-empty.png,/platform/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+health-mobile-320-dark-empty.png,/platform/health/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-320-dark-empty.png,/platform/performance/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-320-dark-empty.png,/platform/application-errors/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-320-dark-empty.png,/platform/incidents/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+accounts-mobile-320-dark-empty.png,/platform/accounts/?q=__capture_no_match__,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-create-mobile-320-dark-empty.png,/platform/accounts/create/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+departments-mobile-320-dark-empty.png,/platform/departments/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-create-mobile-320-dark-empty.png,/platform/departments/create/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+teams-mobile-320-dark-empty.png,/platform/teams/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-create-mobile-320-dark-empty.png,/platform/teams/create/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+memberships-mobile-320-dark-empty.png,/platform/memberships/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-mobile-320-dark-empty.png,/platform/geography/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-ups-mobile-320-dark-empty.png,/platform/follow-ups/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+audit-mobile-320-dark-empty.png,/platform/audit/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-dark-empty.png,/platform/security/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-320-dark-empty.png,/platform/recovery/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+compliance-mobile-320-dark-empty.png,/platform/compliance/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+configuration-mobile-320-dark-empty.png,/platform/about/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-desktop-light-empty.png,/platform/accounts/3/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-desktop-light-empty.png,/platform/departments/1/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-desktop-light-empty.png,/platform/teams/1/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-desktop-light-empty.png,/platform/geography/1/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-desktop-light-empty.png,/platform/follow-ups/1/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-desktop-dark-empty.png,/platform/accounts/3/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-desktop-dark-empty.png,/platform/departments/1/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-desktop-dark-empty.png,/platform/teams/1/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-desktop-dark-empty.png,/platform/geography/1/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-desktop-dark-empty.png,/platform/follow-ups/1/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-desktop-1024-light-empty.png,/platform/accounts/3/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-desktop-1024-light-empty.png,/platform/departments/1/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-desktop-1024-light-empty.png,/platform/teams/1/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-desktop-1024-light-empty.png,/platform/geography/1/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-desktop-1024-light-empty.png,/platform/follow-ups/1/,Platform Administrator,desktop-1024,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-desktop-1024-dark-empty.png,/platform/accounts/3/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-desktop-1024-dark-empty.png,/platform/departments/1/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-desktop-1024-dark-empty.png,/platform/teams/1/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-desktop-1024-dark-empty.png,/platform/geography/1/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-desktop-1024-dark-empty.png,/platform/follow-ups/1/,Platform Administrator,desktop-1024,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-tablet-light-empty.png,/platform/accounts/3/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-tablet-light-empty.png,/platform/departments/1/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-tablet-light-empty.png,/platform/teams/1/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-tablet-light-empty.png,/platform/geography/1/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-tablet-light-empty.png,/platform/follow-ups/1/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-tablet-dark-empty.png,/platform/accounts/3/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-tablet-dark-empty.png,/platform/departments/1/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-tablet-dark-empty.png,/platform/teams/1/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-tablet-dark-empty.png,/platform/geography/1/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-tablet-dark-empty.png,/platform/follow-ups/1/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-mobile-375-light-empty.png,/platform/accounts/3/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-mobile-375-light-empty.png,/platform/departments/1/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-mobile-375-light-empty.png,/platform/teams/1/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-mobile-375-light-empty.png,/platform/geography/1/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-mobile-375-light-empty.png,/platform/follow-ups/1/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-mobile-375-dark-empty.png,/platform/accounts/3/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-mobile-375-dark-empty.png,/platform/departments/1/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-mobile-375-dark-empty.png,/platform/teams/1/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-mobile-375-dark-empty.png,/platform/geography/1/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-mobile-375-dark-empty.png,/platform/follow-ups/1/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-mobile-320-light-empty.png,/platform/accounts/3/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-mobile-320-light-empty.png,/platform/departments/1/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-mobile-320-light-empty.png,/platform/teams/1/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-mobile-320-light-empty.png,/platform/geography/1/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-mobile-320-light-empty.png,/platform/follow-ups/1/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+account-detail-mobile-320-dark-empty.png,/platform/accounts/3/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+department-detail-mobile-320-dark-empty.png,/platform/departments/1/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+team-detail-mobile-320-dark-empty.png,/platform/teams/1/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+geography-detail-mobile-320-dark-empty.png,/platform/geography/1/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+follow-up-detail-mobile-320-dark-empty.png,/platform/follow-ups/1/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.

@@ -1,0 +1,79 @@
+{
+  "en": {
+    "name": "English",
+    "translated": 599,
+    "total": 599,
+    "missing": 0,
+    "status": "source"
+  },
+  "af": {
+    "name": "Afrikaans",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "zu": {
+    "name": "isiZulu",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "xh": {
+    "name": "isiXhosa",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "nso": {
+    "name": "Sepedi",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "st": {
+    "name": "Sesotho",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "tn": {
+    "name": "Setswana",
+    "translated": 513,
+    "total": 599,
+    "missing": 86,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "ss": {
+    "name": "siSwati",
+    "translated": 385,
+    "total": 599,
+    "missing": 214,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "ve": {
+    "name": "Tshivenda",
+    "translated": 385,
+    "total": 599,
+    "missing": 214,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "ts": {
+    "name": "Xitsonga",
+    "translated": 385,
+    "total": 599,
+    "missing": 214,
+    "status": "draft; fluent-speaker review pending"
+  },
+  "nr": {
+    "name": "isiNdebele",
+    "translated": 385,
+    "total": 599,
+    "missing": 214,
+    "status": "draft; fluent-speaker review pending"
+  }
+}

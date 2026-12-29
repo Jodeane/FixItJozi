@@ -1,0 +1,5 @@
+﻿image,url,role,viewport,theme,state,http_status,capture_note
+performance-desktop-light-populated.png,/platform/performance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-dark-populated.png,/platform/performance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-light-populated.png,/platform/performance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-dark-populated.png,/platform/performance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.

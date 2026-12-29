@@ -1,0 +1,42 @@
+﻿image,url,role,viewport,theme,state,http_status,capture_note
+security-desktop-light-populated.png,/platform/security/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-light-loading.png,/platform/security/,Platform Administrator,desktop,light,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-desktop-light-error.png,/platform/security/,Platform Administrator,desktop,light,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-desktop-light-permission-denied.png,/platform/security/,COJ Administrator,desktop,light,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-desktop-dark-populated.png,/platform/security/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-dark-loading.png,/platform/security/,Platform Administrator,desktop,dark,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-desktop-dark-error.png,/platform/security/,Platform Administrator,desktop,dark,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-desktop-dark-permission-denied.png,/platform/security/,COJ Administrator,desktop,dark,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-tablet-light-populated.png,/platform/security/,Platform Administrator,tablet,light,populated,200,Synthetic fixture; no real people or reports.
+security-tablet-light-loading.png,/platform/security/,Platform Administrator,tablet,light,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-tablet-light-error.png,/platform/security/,Platform Administrator,tablet,light,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-tablet-light-permission-denied.png,/platform/security/,COJ Administrator,tablet,light,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-tablet-dark-populated.png,/platform/security/,Platform Administrator,tablet,dark,populated,200,Synthetic fixture; no real people or reports.
+security-tablet-dark-loading.png,/platform/security/,Platform Administrator,tablet,dark,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-tablet-dark-error.png,/platform/security/,Platform Administrator,tablet,dark,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-tablet-dark-permission-denied.png,/platform/security/,COJ Administrator,tablet,dark,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-mobile-375-light-populated.png,/platform/security/,Platform Administrator,mobile-375,light,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-375-light-loading.png,/platform/security/,Platform Administrator,mobile-375,light,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-mobile-375-light-error.png,/platform/security/,Platform Administrator,mobile-375,light,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-mobile-375-light-permission-denied.png,/platform/security/,COJ Administrator,mobile-375,light,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-mobile-375-dark-populated.png,/platform/security/,Platform Administrator,mobile-375,dark,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-375-dark-loading.png,/platform/security/,Platform Administrator,mobile-375,dark,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-mobile-375-dark-error.png,/platform/security/,Platform Administrator,mobile-375,dark,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-mobile-375-dark-permission-denied.png,/platform/security/,COJ Administrator,mobile-375,dark,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-mobile-320-light-populated.png,/platform/security/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-light-loading.png,/platform/security/,Platform Administrator,mobile-320,light,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-mobile-320-light-error.png,/platform/security/,Platform Administrator,mobile-320,light,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-mobile-320-light-permission-denied.png,/platform/security/,COJ Administrator,mobile-320,light,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-mobile-320-dark-populated.png,/platform/security/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-dark-loading.png,/platform/security/,Platform Administrator,mobile-320,dark,loading,,Captured while Playwright holds the destination document response; not a designed app loading skeleton.
+security-mobile-320-dark-error.png,/platform/security/,Platform Administrator,mobile-320,dark,error,500,Playwright-injected HTTP 500; documents the absence of an app-specific failure state.
+security-mobile-320-dark-permission-denied.png,/platform/security/,COJ Administrator,mobile-320,dark,permission-denied,403,Actual request from a synthetic COJ Administrator; Playwright retained the HTTP status and replaced DEBUG request details with a safe synthetic body.
+security-desktop-light-empty.png,/platform/security/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-dark-empty.png,/platform/security/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-tablet-light-empty.png,/platform/security/,Platform Administrator,tablet,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-tablet-dark-empty.png,/platform/security/,Platform Administrator,tablet,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-375-light-empty.png,/platform/security/,Platform Administrator,mobile-375,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-375-dark-empty.png,/platform/security/,Platform Administrator,mobile-375,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-light-empty.png,/platform/security/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-dark-empty.png,/platform/security/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+governance-desktop-light-missing.png,/platform/governance/,Platform Administrator,desktop,light,missing,404,No governance URL is registered in platformadmin/urls.py.

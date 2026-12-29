@@ -1,0 +1,14 @@
+{% load i18n %}
+<section class="file-upload{% if field.errors %} has-error{% endif %}" data-file-upload data-kind="{{ kind|default:'photo' }}" data-existing-url="{{ existing_url|default:'' }}">
+  <div class="file-upload-heading"><h3>{% if kind == 'audio' %}{% translate 'Add a voice note' %}{% else %}{% translate 'Add a photo' %}{% endif %}</h3><p>{% translate 'Files are sent when you submit the form.' %}</p></div>
+  <div class="file-dropzone">
+    <span class="file-drop-icon">{% include 'core/_icon.html' with name='upload' %}</span>
+    <strong>{% if kind == 'audio' %}{% translate 'Drop your audio file here' %}{% else %}{% translate 'Drop your photo here' %}{% endif %}</strong>
+    <span>{% if kind == 'audio' %}WebM, Ogg, MP3, WAV, M4A · {% translate 'Up to 10 MB' %}{% else %}JPG, PNG, WebP · {% translate 'Up to 5 MB' %}{% endif %} · {% translate 'One file' %}</span>
+    <label class="sr-only" for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}
+    <button type="button" class="file-choose-button" data-choose-file hidden>{% if kind == 'audio' %}{% translate 'Select audio file' %}{% else %}{% translate 'Select photo' %}{% endif %}</button>
+  </div>
+  <div class="file-entry" data-file-entry hidden aria-live="polite"><span class="file-entry-icon">{% include 'core/_icon.html' with name='reports' %}</span><div class="file-entry-copy"><strong data-file-name></strong><p><span data-file-size></span><span class="file-state" data-file-state></span></p></div><button type="button" class="file-icon-button" data-retry-file hidden aria-label="{% translate 'Choose another file' %}">{% include 'core/_icon.html' with name='refresh' %}</button><button type="button" class="file-icon-button" data-remove-file aria-label="{% translate 'Remove selected file' %}">{% include 'core/_icon.html' with name='close' %}</button></div>
+  <p class="file-upload-message" data-file-message role="status"></p>
+  {% if field.errors %}<div class="field-errors has-error">{{ field.errors }}</div>{% endif %}
+</section>

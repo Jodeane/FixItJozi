@@ -1,0 +1,3 @@
+{% extends portal_base_template %}{% load i18n %}
+{% block title %}{{ error_status }} · FixIt Jozi{% endblock %}
+{% block content %}<div class="container narrow-content"><section class="panel empty-state section"><span class="eyebrow">{{ error_status }}</span><h1>{{ error_title }}</h1><p>{{ error_description|default:'Use the links below to return to your reports or find help.' }}</p><div class="button-row"><a class="button button-primary" href="{% url 'residents:home' %}">{% translate 'Go to home' %}</a><a class="button button-secondary" href="{% url 'help' %}">{% translate 'Help' %}</a></div></section></div>{% endblock %}

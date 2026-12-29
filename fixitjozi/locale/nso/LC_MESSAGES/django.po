@@ -1,0 +1,1669 @@
+# Draft Sepedi translations; fluent-speaker review recommended.
+msgid ""
+msgstr "Project-Id-Version: FixIt Jozi\nLanguage: nso\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%(count)s of 6 digits entered"
+msgstr "Go tsentšwe dinomoro tše %(count)s go tše 6"
+
+msgid "(optional)"
+msgstr "(ga se kgapeletšo)"
+
+msgid "A better Midrand."
+msgstr "Midrand ye kaone."
+
+msgid "A clearer picture of the issues recorded in your community."
+msgstr "Seswantšho se se kwagalago sa mathata ao a begilwego setšhabeng sa geno."
+
+msgid "A clearer way to care"
+msgstr "Tsela ye e kwagalago ya go hlokomela"
+
+msgid "A community member checking a report update"
+msgstr "Leloko la setšhaba le le lebelelago tsebišo ya pego"
+
+msgid "A documented JSON API for the same reports you see on this website."
+msgstr "API ya JSON ye e hlalošitšwego ya dipego tše o di bonago mo weposaeteng."
+
+msgid "A draft has not been submitted. Reconnect to the internet before sending your report."
+msgstr "Sengwalwa sa mathomo ga se sa romelwa. Kgokagana gape le inthanete pele o romela pego."
+
+msgid "A few good questions."
+msgstr "Dipotšišo tše mmalwa tše botse."
+
+msgid "A few helpful details."
+msgstr "Dintlha tše mmalwa tše di thušago."
+
+msgid "A few simple steps. A clearer picture."
+msgstr "Dikgato tše bonolo tše mmalwa. Seswantšho se se kwagalago."
+
+msgid "A few things worth knowing about FixIt Jozi."
+msgstr "Tše mmalwa tše o swanetšego go di tseba ka FixIt Jozi."
+
+msgid "A little better, together."
+msgstr "Kaone ganyenyane, mmogo."
+
+msgid "A little care for the place we call home."
+msgstr "Tlhokomelo ye nnyane ya lefelo le re le bitšago gae."
+
+msgid "A little closer to your community."
+msgstr "Kgauswi le setšhaba sa geno."
+
+msgid "A little help goes a long way."
+msgstr "Thušo ye nnyane e thuša kudu."
+
+msgid "A little local care. A lot of possibility."
+msgstr "Tlhokomelo ye nnyane ya mo gae. Dikgonagalo tše dintši."
+
+msgid "A phone capturing evidence of a local issue"
+msgstr "Mogala o tšea bohlatse bja bothata bja mo lefelong"
+
+msgid "A phone, a helping hand and a brighter neighbourhood"
+msgstr "Mogala, seatla sa thušo le tikologo ye kaone"
+
+msgid "A photo helps tell the story. You can add one now or continue without it."
+msgstr "Seswantšho se thuša go hlaloša taba. O ka se tsenya bjale goba wa tšwela pele ntle le sona."
+
+msgid "A photo helps, but it is optional. You can describe the issue or attach a voice note instead. Add an address or a location pin so the issue can be found."
+msgstr "Seswantšho se a thuša eupša ga se kgapeletšo. O ka hlaloša bothata goba wa tsenya molaetša wa lentšu. Tsenya aterese goba leswao la lefelo gore bothata bo hwetšwe."
+
+msgid "A photo is a good start."
+msgstr "Seswantšho ke mathomo a mabotse."
+
+msgid "A pothole on your commute. A leaking pipe down the road. Turn the things you spot into reports your neighbourhood can follow."
+msgstr "Molete tseleng ya gago. Peipi ye e dutlago tlase ga tsela. Fetola tše o di bonago go ba dipego tše baagišani ba ka di latelago."
+
+msgid "A report with its location and issue details"
+msgstr "Pego ye e nago le lefelo le dintlha tša bothata"
+
+msgid "A report you can return to."
+msgstr "Pego ye o ka boelago go yona."
+
+msgid "A shared picture of our neighbourhoods. Every pin is a saved report."
+msgstr "Seswantšho sa ditikologo tša rena seo re abelanago sona. Leswao le lengwe le le lengwe ke pego ye e bolokilwego."
+
+msgid "A shared picture of our streets"
+msgstr "Seswantšho sa mebila ya rena seo re abelanago sona"
+
+msgid "A staff update marks work as underway."
+msgstr "Tsebišo ya mošomi e laetša gore mošomo o thomile."
+
+msgid "About this map"
+msgstr "Ka ga mmapa wo"
+
+msgid "About this project"
+msgstr "Ka ga projeke ye"
+
+msgid "Account"
+msgstr "Akhaonto"
+
+msgid "Add a description, photo or voice note before continuing."
+msgstr "Tsenya tlhaloso, seswantšho goba molaetša wa lentšu pele o tšwela pele."
+
+msgid "Add a description, photo or voice note so the issue can be understood."
+msgstr "Tsenya tlhaloso, seswantšho goba molaetša wa lentšu gore bothata bo kwešišwe."
+
+msgid "Add a more specific issue"
+msgstr "Tsenya bothata bjo bo lebanyago"
+
+msgid "Add a photo"
+msgstr "Tsenya seswantšho"
+
+msgid "Add a photo or voice note, or continue with a written description."
+msgstr "Tsenya seswantšho goba molaetša wa lentšu, goba tšwela pele ka tlhaloso ye e ngwadilwego."
+
+msgid "Add a pin or choose a neighbourhood in Location to check for similar reports."
+msgstr "Tsenya leswao goba kgetha tikologo ka go Lefelo go nyaka dipego tše di swanago."
+
+msgid "Add a voice note"
+msgstr "Tsenya molaetša wa lentšu"
+
+msgid "Add an address or place a pin at the issue. It does not have to be your current location."
+msgstr "Tsenya aterese goba bea leswao mo bothata bo lego gona. Ga go hlokege gore e be mo o lego gona bjale."
+
+msgid "Add an after photo and explain the work. This marks the report resolved and asks the reporter to review it. A new repair record needs a fresh resident confirmation."
+msgstr "Tsenya seswantšho sa ka morago gomme o hlaloše mošomo. Se se swaya pego e rarolotšwe gomme sa kgopela mmegi go e lekola. Tokomane ye mpsha ya tokišo e hloka tiišetšo ye mpsha ya moagi."
+
+msgid "Add at least a description, a photo or a voice note."
+msgstr "Tsenya bonnyane tlhaloso, seswantšho goba molaetša wa lentšu."
+
+msgid "Address"
+msgstr "Aterese"
+
+msgid "Address search is unavailable. Keep your typed address, use GPS or place a pin."
+msgstr "Go nyaka aterese ga go šome. Boloka aterese ye o e ngwadilego, diriša GPS goba bea leswao."
+
+msgid "Address search results"
+msgstr "Dipoelo tša go nyaka aterese"
+
+msgid "Administration"
+msgstr "Taolo"
+
+msgid "After photo"
+msgstr "Seswantšho sa ka morago"
+
+msgid "After · project staff"
+msgstr "Ka morago · bašomi ba projeke"
+
+msgid "All Midrand areas"
+msgstr "Mafelo ka moka a Midrand"
+
+msgid "All categories"
+msgstr "Magoro ka moka"
+
+msgid "All reports"
+msgstr "Dipego ka moka"
+
+msgid "All statuses"
+msgstr "Maemo ka moka"
+
+msgid "Already reported nearby?"
+msgstr "Na e šetše e begilwe kgauswi?"
+
+msgid "An independent community project. Reports are not automatically sent to the City."
+msgstr "Projeke ya setšhaba ye e ikemetšego. Dipego ga di romelwe ka botšona go Mmasepala."
+
+msgid "Apply filters"
+msgstr "Diriša disefe"
+
+msgid "Apply language"
+msgstr "Diriša leleme"
+
+msgid "Around Midrand"
+msgstr "Go dikologa Midrand"
+
+msgid "Assign to me when work starts"
+msgstr "Nkabele ge mošomo o thoma"
+
+msgid "Assigned"
+msgstr "E abetšwe"
+
+msgid "Assigned or in progress: the project team is handling it."
+msgstr "E abetšwe goba e a šongwa: sehlopha sa projeke se e hlokometše."
+
+msgid "Awaiting resident confirmation"
+msgstr "Go emetšwe tiišetšo ya moagi"
+
+msgid "Awaiting resident confirmation."
+msgstr "Go emetšwe tiišetšo ya moagi."
+
+msgid "Awaiting resolution"
+msgstr "Go emetšwe tharollo"
+
+msgid "Back"
+msgstr "Morago"
+
+msgid "Back online. Your report is ready when you are."
+msgstr "O kgokagane gape. Pego ya gago e lokile ge o lokile."
+
+msgid "Back to home"
+msgstr "Boela gae"
+
+msgid "Based on saved community reports."
+msgstr "Go ya ka dipego tša setšhaba tše di bolokilwego."
+
+msgid "Be part of the next step."
+msgstr "Eba karolo ya kgato ye e latelago."
+
+msgid "Before you get started"
+msgstr "Pele o thoma"
+
+msgid "Before you report."
+msgstr "Pele o bega."
+
+msgid "Before · resident report"
+msgstr "Pele · pego ya moagi"
+
+msgid "Better neighbourhoods."
+msgstr "Ditikologo tše kaone."
+
+msgid "Big on community. Small on effort."
+msgstr "Setšhaba se bohlokwa. Mošomo o bonolo."
+
+msgid "Build with community reports."
+msgstr "Aga ka dipego tša setšhaba."
+
+msgid "Can I correct my report?"
+msgstr "Na nka phošolla pego ya ka?"
+
+msgid "Category"
+msgstr "Legoro"
+
+msgid "Change phone number"
+msgstr "Fetola nomoro ya mogala"
+
+msgid "Changing language reloads this page. Your text draft is kept; attach files again."
+msgstr "Go fetola leleme go bula letlakala gape. Sengwalwa sa gago se a bolokwa; tsenya difaele gape."
+
+msgid "Check for an existing report first"
+msgstr "Lekola pele ge e ba pego e šetše e le gona"
+
+msgid "Check the reference, or search community reports by title or location."
+msgstr "Lekola nomoro ya tšhupetšo goba nyaka dipego tša setšhaba ka thaetlele goba lefelo."
+
+msgid "Check the sections above before submitting."
+msgstr "Lekola dikarolo tša ka godimo pele o romela."
+
+msgid "Check your report below. You can edit any section before sending."
+msgstr "Lekola pego ya gago ka tlase. O ka fetola karolo efe goba efe pele o romela."
+
+msgid "Checking code…"
+msgstr "Go lekolwa khoutu…"
+
+msgid "Checking for similar open reports…"
+msgstr "Go nyakwa dipego tše di bulegilego tše di swanago…"
+
+msgid "Checking your code…"
+msgstr "Go lekolwa khoutu ya gago…"
+
+msgid "Choose a JPEG, PNG or WebP photo."
+msgstr "Kgetha seswantšho sa JPEG, PNG goba WebP."
+
+msgid "Choose a category and add a short title and useful details."
+msgstr "Kgetha legoro gomme o tsenye thaetlele ye kopana le dintlha tše di thušago."
+
+msgid "Choose a category before continuing."
+msgstr "Kgetha legoro pele o tšwela pele."
+
+msgid "Choose a photo"
+msgstr "Kgetha seswantšho"
+
+msgid "Choose a photo smaller than 5 MB."
+msgstr "Kgetha seswantšho sa ka tlase ga 5 MB."
+
+msgid "Choose a photo with fewer than 25 million pixels. Resize this image and try again."
+msgstr "Kgetha seswantšho sa dipiksele tša ka tlase ga dimilione tše 25. Fokotša bogolo bja seswantšho gomme o leke gape."
+
+msgid "Choose a valid sign-in action."
+msgstr "Kgetha kgato ya maleba ya go tsena."
+
+msgid "Choose a voice note smaller than 10 MB."
+msgstr "Kgetha molaetša wa lentšu wa ka tlase ga 10 MB."
+
+msgid "Choose an address below to place the pin."
+msgstr "Kgetha aterese ka tlase go bea leswao."
+
+msgid "Choose an audio file smaller than 10 MB."
+msgstr "Kgetha faele ya modumo ya ka tlase ga 10 MB."
+
+msgid "Choose an audio recording in WebM, Ogg, MP3, WAV or M4A format."
+msgstr "Kgetha kgatišo ya modumo ya WebM, Ogg, MP3, WAV goba M4A."
+
+msgid "Choose another file"
+msgstr "Kgetha faele ye nngwe"
+
+msgid "Choose from your device or take a new photo"
+msgstr "Kgetha mo sedirišweng sa gago goba o tšee seswantšho se seswa"
+
+msgid "Choose one file for this field."
+msgstr "Kgetha faele e tee ya lebokose le."
+
+msgid "Choose one of the listed Midrand neighbourhoods."
+msgstr "Kgetha e tee ya ditikologo tša Midrand tše di lokeleditšwego."
+
+msgid "Choose the category that best matches what you noticed."
+msgstr "Kgetha legoro le le swanelago se o se bonego."
+
+msgid "Choose your language"
+msgstr "Kgetha leleme la gago"
+
+msgid "Choose your neighbourhood and make this space yours."
+msgstr "Kgetha tikologo ya geno gomme o dire lefelo le la gago."
+
+msgid "Clear filters"
+msgstr "Tloša disefe"
+
+msgid "Code delivery is unavailable. Please try again later or contact the app administrator."
+msgstr "Go romela khoutu ga go šome. Leka gape ka morago goba ikgokaganye le molaodi wa tirišo."
+
+msgid "Code requested. It expires in 5 minutes."
+msgstr "Khoutu e kgopetšwe. E felelwa ke nako ka metsotso ye 5."
+
+msgid "Community"
+msgstr "Setšhaba"
+
+msgid "Community overview"
+msgstr "Kakaretšo ya setšhaba"
+
+msgid "Community report map"
+msgstr "Mmapa wa dipego tša setšhaba"
+
+msgid "Community report totals"
+msgstr "Dipalomoka tša dipego tša setšhaba"
+
+msgid "Community reports"
+msgstr "Dipego tša setšhaba"
+
+msgid "Community reports will appear here as they are added."
+msgstr "Dipego tša setšhaba di tla tšwelela mo ge di tsenywa."
+
+msgid "Community view"
+msgstr "Pono ya setšhaba"
+
+msgid "Compare the original evidence with the photo recorded by project staff. The reporting resident confirms whether the repair worked."
+msgstr "Bapetša bohlatse bja mathomo le seswantšho se se tšerwego ke bašomi ba projeke. Moagi yo a begilego o tiišetša ge e ba tokišo e šomile."
+
+msgid "Confirm the location, choose a category and send. You get a reference as soon as your report is saved."
+msgstr "Tiišetša lefelo, kgetha legoro gomme o romele. O hwetša tšhupetšo gateetee ge pego e bolokwa."
+
+msgid "Continue"
+msgstr "Tšwela pele"
+
+msgid "Coordinates"
+msgstr "Dikgokaganyo tša lefelo"
+
+msgid "Copy link"
+msgstr "Kopolla lomaganyo"
+
+msgid "Create your first report"
+msgstr "Hlama pego ya gago ya mathomo"
+
+msgid "Current status"
+msgstr "Maemo a bjale"
+
+msgid "Describe the work completed. This explanation and photo will be public."
+msgstr "Hlaloša mošomo wo o phethilwego. Tlhaloso ye le seswantšho di tla bonwa ke bohle."
+
+msgid "Description"
+msgstr "Tlhaloso"
+
+msgid "Details"
+msgstr "Dintlha"
+
+msgid "Discard draft"
+msgstr "Lahla sengwalwa sa mathomo"
+
+msgid "Do I need a photo?"
+msgstr "Na ke hloka seswantšho?"
+
+msgid "Does it cost anything to report?"
+msgstr "Na go bega go a lefelelwa?"
+
+msgid "Download reference data"
+msgstr "Laolla tshedimošo ya tšhupetšo"
+
+msgid "Download voice note"
+msgstr "Laolla molaetša wa lentšu"
+
+msgid "Draft restored. Please reattach any photos or audio."
+msgstr "Sengwalwa se bušeditšwe. Hle tsenya diswantšho goba modumo gape."
+
+msgid "Draft storage is unavailable. Keep this page open."
+msgstr "Polokelo ya sengwalwa ga e šome. Tlogela letlakala le le bulegile."
+
+msgid "Drop your audio file here"
+msgstr "Lahlela faele ya gago ya modumo mo"
+
+msgid "Drop your photo here"
+msgstr "Lahlela seswantšho sa gago mo"
+
+msgid "Edit"
+msgstr "Fetola"
+
+msgid "Edit your report"
+msgstr "Fetola pego ya gago"
+
+msgid "Electricity"
+msgstr "Mohlagase"
+
+msgid "Electricity team"
+msgstr "Sehlopha sa mohlagase"
+
+msgid "Enable JavaScript for the interactive map. All matching reports are listed below."
+msgstr "Dumelela JavaScript go diriša mmapa. Dipego ka moka tše di swanago di lokeleditšwe ka tlase."
+
+msgid "Enable motion"
+msgstr "Dumelela mosepelo"
+
+msgid "Enter a South African mobile number, for example 082 123 4567."
+msgstr "Tsenya nomoro ya sellathekeng ya Afrika Borwa, mohlala 082 123 4567."
+
+msgid "Enter a reference number"
+msgstr "Tsenya nomoro ya tšhupetšo"
+
+msgid "Enter all six digits before continuing."
+msgstr "Tsenya dinomoro ka moka tše tshela pele o tšwela pele."
+
+msgid "Enter an address in Midrand, search for it on the map or use your location. Choose the category, give the issue a short title and explain what needs attention."
+msgstr "Tsenya aterese ya Midrand, e nyake mmapeng goba o diriše lefelo la gago. Kgetha legoro, fa bothata thaetlele ye kopana gomme o hlaloše se se hlokago tlhokomelo."
+
+msgid "Enter an address or add both location coordinates."
+msgstr "Tsenya aterese goba dikgokaganyo ka bobedi tša lefelo."
+
+msgid "Enter an address or select the location coordinates."
+msgstr "Tsenya aterese goba kgetha dikgokaganyo tša lefelo."
+
+msgid "Enter at least 3 characters of an address or landmark."
+msgstr "Tsenya bonnyane ditlhaka tše 3 tša aterese goba seka sa lefelo."
+
+msgid "Enter both coordinates, or leave both blank."
+msgstr "Tsenya dikgokaganyo ka bobedi goba o di tlogele di se na selo ka bobedi."
+
+msgid "Enter coordinates instead"
+msgstr "Tsenya dikgokaganyo tša lefelo legatong la moo"
+
+msgid "Enter the address or place a pin at the issue."
+msgstr "Tsenya aterese goba bea leswao mo bothata bo lego gona."
+
+msgid "Enter the six-digit code for"
+msgstr "Tsenya khoutu ya dinomoro tše tshela ya"
+
+msgid "Enter the six-digit verification code."
+msgstr "Tsenya khoutu ya netefatšo ya dinomoro tše tshela."
+
+msgid "Enter your code"
+msgstr "Tsenya khoutu ya gago"
+
+msgid "Every neighbourhood starts with one voice."
+msgstr "Tikologo ye nngwe le ye nngwe e thoma ka lentšu le tee."
+
+msgid "Every pin has a story."
+msgstr "Leswao le lengwe le le lengwe le na le taba."
+
+msgid "Every report is a starting point."
+msgstr "Pego ye nngwe le ye nngwe ke mathomo."
+
+msgid "Everything you need to report with confidence."
+msgstr "Tšohle tše o di hlokago go bega ka boitshepo."
+
+msgid "Explore Jozi Pulse"
+msgstr "Lekola Jozi Pulse"
+
+msgid "Explore all reports"
+msgstr "Lekola dipego ka moka"
+
+msgid "Explore community reports"
+msgstr "Lekola dipego tša setšhaba"
+
+msgid "Explore reports across Midrand, find an issue before reporting it again, and follow the repairs residents have confirmed."
+msgstr "Lekola dipego gohle Midrand, hwetša bothata pele o bo bega gape, gomme o latele ditokišo tše di tiišeditšwego ke baagi."
+
+msgid "Explore the map"
+msgstr "Lekola mmapa"
+
+msgid "FOLLOW"
+msgstr "LATELA"
+
+msgid "Feedback is available when a report is marked resolved. Choose yes or no."
+msgstr "O ka fa maikutlo ge pego e swailwe e rarolotšwe. Kgetha ee goba aowa."
+
+msgid "Files are sent when you submit the form."
+msgstr "Difaele di romelwa ge o romela foromo."
+
+msgid "Filter your reports"
+msgstr "Sefa dipego tša gago"
+
+msgid "Find a report"
+msgstr "Hwetša pego"
+
+msgid "Find address on map"
+msgstr "Hwetša aterese mmapeng"
+
+msgid "Find by reference"
+msgstr "Hwetša ka tšhupetšo"
+
+msgid "Find report"
+msgstr "Hwetša pego"
+
+msgid "Finding your location…"
+msgstr "Go nyakwa lefelo la gago…"
+
+msgid "FixIt Jozi is an independent community project. Reports are stored here and are not automatically sent to the City of Johannesburg."
+msgstr "FixIt Jozi ke projeke ya setšhaba ye e ikemetšego. Dipego di bolokwa mo gomme ga di romelwe ka botšona go Mmasepala wa Johannesburg."
+
+msgid "Follow its progress in My reports."
+msgstr "Latela tšwelopele ya yona ka go Dipego tša ka."
+
+msgid "Follow recorded updates in My reports. When an issue is marked fixed, tell us if the repair has worked."
+msgstr "Latela ditsebišo tše di bolokilwego ka go Dipego tša ka. Ge bothata bo swailwe bo lokišitšwe, re botše ge e ba tokišo e šomile."
+
+msgid "Following up"
+msgstr "Go latelela"
+
+msgid "For immediate danger, contact emergency services directly. This app is not an emergency service."
+msgstr "Ge go na le kotsi ya ka pela, ikgokaganye thwii le ditirelo tša tšhoganetšo. Tirišo ye ga se tirelo ya tšhoganetšo."
+
+msgid "For local testing, the code appears in the Django terminal. SMS delivery is not connected."
+msgstr "Ditekong tša mo khomphutheng, khoutu e tšwelela theminaleng ya Django. Tirelo ya SMS ga e kgokaganywe."
+
+msgid "For the place we call home"
+msgstr "Bakeng sa lefelo le re le bitšago gae"
+
+msgid "Free to report. No municipal account needed."
+msgstr "Go bega ke mahala. Ga go hlokege akhaonto ya mmasepala."
+
+msgid "From a pothole in Halfway House to a leaking pipe in Vorna Valley, here is what happens when you make a report."
+msgstr "Go tloga moleteng wa Halfway House go fihla peiping ye e dutlago ya Vorna Valley, se ke se se diregago ge o bega."
+
+msgid "From streetlights in Noordwyk to water leaks in Rabie Ridge, choose the issue that needs a little attention."
+msgstr "Go tloga maboneng a mebila a Noordwyk go fihla meetse a dutlago a Rabie Ridge, kgetha bothata bjo bo hlokago tlhokomelo."
+
+msgid "Gas"
+msgstr "Gase"
+
+msgid "General services team"
+msgstr "Sehlopha sa ditirelo tša kakaretšo"
+
+msgid "Give your report a short title and tell us anything the photo does not show."
+msgstr "Fa pego thaetlele ye kopana gomme o re botše se seswantšho se sa se bontšhego."
+
+msgid "Give your report a title of at least 5 characters."
+msgstr "Fa pego thaetlele ya bonnyane ditlhaka tše 5."
+
+msgid "Go to home"
+msgstr "Eya gae"
+
+msgid "Good neighbours."
+msgstr "Baagišani ba babotse."
+
+msgid "Good questions. Straight answers."
+msgstr "Dipotšišo tše botse. Dikarabo tše di lebanyago."
+
+msgid "Has this issue been fixed?"
+msgstr "Na bothata bjo bo lokišitšwe?"
+
+msgid "Have a reference? Look up its latest progress here."
+msgstr "O na le tšhupetšo? Lekola tšwelopele ya bjale mo."
+
+msgid "Help"
+msgstr "Thušo"
+
+msgid "Help & privacy"
+msgstr "Thušo le sephiri"
+
+msgid "Here is what to expect when you report."
+msgstr "Se ke se o ka se letelago ge o bega."
+
+msgid "Hide map"
+msgstr "Fihla mmapa"
+
+msgid "High"
+msgstr "Godimo"
+
+msgid "Home"
+msgstr "Gae"
+
+msgid "How do I report an issue?"
+msgstr "Ke bega bothata bjang?"
+
+msgid "How does sign-in work?"
+msgstr "Go tsena go šoma bjang?"
+
+msgid "How it works"
+msgstr "Kamoo e šomago ka gona"
+
+msgid "Illustration · explore real reports in Jozi Pulse"
+msgstr "Seswantšho · lekola dipego tša nnete go Jozi Pulse"
+
+msgid "In progress"
+msgstr "Go a šongwa"
+
+msgid "Is FixIt Jozi the municipality?"
+msgstr "Na FixIt Jozi ke mmasepala?"
+
+msgid "Issue categories"
+msgstr "Magoro a mathata"
+
+msgid "Issue details"
+msgstr "Dintlha tša bothata"
+
+msgid "Issue, street or reference"
+msgstr "Bothata, mmila goba tšhupetšo"
+
+msgid "Just browsing? Explore reports"
+msgstr "O a lebelela fela? Lekola dipego"
+
+msgid "Keep faces, number plates and private information out of your photo."
+msgstr "O se tsenye difahlego, dinomoro tša dikoloi le tshedimošo ya sephiri seswantšhong."
+
+msgid "Keep the description under 5,000 characters."
+msgstr "Tlhaloso e be ka tlase ga ditlhaka tše 5,000."
+
+msgid "Keep the story moving."
+msgstr "Tšwetša taba pele."
+
+msgid "Keep track of your reports"
+msgstr "Latela dipego tša gago"
+
+msgid "Know what happens next."
+msgstr "Tseba se se latelago."
+
+msgid "Language"
+msgstr "Leleme"
+
+msgid "Latitude"
+msgstr "Latitšhute"
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Latitšhute e swanetše go ba magareng ga -90 le 90."
+
+msgid "Let us know how things look. Your response helps keep the report accurate."
+msgstr "Re tsebiše kamoo dilo di lego ka gona. Karabo ya gago e thuša go nepagatša pego."
+
+msgid "Let’s get it reported"
+msgstr "A re e begeng"
+
+msgid "Link copied"
+msgstr "Lomaganyo e kopolotšwe"
+
+msgid "Loaded from saved reports."
+msgstr "Go tšerwe dipegong tše di bolokilwego."
+
+msgid "Local testing: your code appears in the server terminal."
+msgstr "Diteko tša mo khomphutheng: khoutu e tšwelela theminaleng ya seabi."
+
+msgid "Location"
+msgstr "Lefelo"
+
+msgid "Location is unavailable. Enter an address or coordinates instead."
+msgstr "Lefelo ga le hwetšagale. Tsenya aterese goba dikgokaganyo tša lefelo."
+
+msgid "Location pin added. You can adjust it on the map."
+msgstr "Leswao la lefelo le tsentšwe. O ka le šuthiša mmapeng."
+
+msgid "Logged"
+msgstr "E ngwadišitšwe"
+
+msgid "Logged: your report has been saved."
+msgstr "E ngwadišitšwe: pego ya gago e bolokilwe."
+
+msgid "Longitude"
+msgstr "Lontšhitšhute"
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Lontšhitšhute e swanetše go ba magareng ga -180 le 180."
+
+msgid "Looking good. Ready to send?"
+msgstr "Go lokile. O loketše go romela?"
+
+msgid "Low"
+msgstr "Tlase"
+
+msgid "Low: routine maintenance. Medium: disrupting daily use. High: a serious hazard."
+msgstr "Tlase: tlhokomelo ya ka mehla. Magareng: e šitiša tšhomišo ya letšatši le letšatši. Godimo: kotsi ye kgolo."
+
+msgid "Made for our corner of Jozi."
+msgstr "E diretšwe lefelo la rena la Jozi."
+
+msgid "Map of Midrand reports"
+msgstr "Mmapa wa dipego tša Midrand"
+
+msgid "Marked resolved"
+msgstr "E swailwe e rarolotšwe"
+
+msgid "Marked resolved by project staff. The resident reviews the outcome."
+msgstr "Bašomi ba projeke ba e swaile e rarolotšwe. Moagi o lekola dipoelo."
+
+msgid "Medium"
+msgstr "Magareng"
+
+msgid "Meet Jozi Pulse"
+msgstr "Tseba Jozi Pulse"
+
+msgid "Midrand neighbourhood"
+msgstr "Tikologo ya Midrand"
+
+msgid "Midrand neighbourhoods"
+msgstr "Ditikologo tša Midrand"
+
+msgid "Mobile number"
+msgstr "Nomoro ya sellathekeng"
+
+msgid "More questions, answered"
+msgstr "Dipotšišo tše dingwe di arabilwe"
+
+msgid "More specific issue"
+msgstr "Bothata bjo bo lebanyago"
+
+msgid "Most supported"
+msgstr "Tše di thekgwago kudu"
+
+msgid "My reports"
+msgstr "Dipego tša ka"
+
+msgid "My reports keeps your submissions together. Project staff review the issue, record responsibility and add dated updates. You can see the latest status without remembering your reference."
+msgstr "Dipego tša ka di boloka dipego tša gago mmogo. Bašomi ba projeke ba lekola bothata, ba ngwala boikarabelo le ditsebišo tša matšatšikgwedi. O bona maemo a bjale ntle le go gopola tšhupetšo."
+
+msgid "Nearby reports could not load. You can continue reporting or browse Jozi Pulse."
+msgstr "Dipego tša kgauswi ga se tša bulwa. O ka tšwela pele go bega goba wa lebelela Jozi Pulse."
+
+msgid "Neighbourhood"
+msgstr "Tikologo"
+
+msgid "New report"
+msgstr "Pego ye mpsha"
+
+msgid "Newest first"
+msgstr "Tše mpsha pele"
+
+msgid "Next"
+msgstr "Latelago"
+
+msgid "No matching open reports found. You can continue with yours."
+msgstr "Ga go na dipego tše di bulegilego tše di swanago. O ka tšwela pele ka ya gago."
+
+msgid "No matching options."
+msgstr "Ga go na dikgetho tše di swanago."
+
+msgid "No nearby matches. Keep your address or place a pin yourself."
+msgstr "Ga go na tše di swanago kgauswi. Boloka aterese ya gago goba o bee leswao ka bowena."
+
+msgid "No original photo. See the report description above."
+msgstr "Ga go na seswantšho sa mathomo. Bona tlhaloso ya pego ka godimo."
+
+msgid "No reports in this area yet."
+msgstr "Ga go na dipego mo lefelong le go fihla bjale."
+
+msgid "No reports in this queue."
+msgstr "Ga go na dipego mo molokolokong wo."
+
+msgid "No reports in this view."
+msgstr "Ga go na dipego mo ponong ye."
+
+msgid "No reports match your filters."
+msgstr "Ga go na dipego tše di swanago le disefe tša gago."
+
+msgid "No reports yet."
+msgstr "Ga go na dipego go fihla bjale."
+
+msgid "No reports yet. Put the first issue on the map and help build a clearer picture of Midrand."
+msgstr "Ga go na dipego go fihla bjale. Bea bothata bja mathomo mmapeng o thuše go hlaloša maemo a Midrand."
+
+msgid "No. We are an independent community reporting project focused on Midrand. Reports are saved here for residents and project staff. They are not automatically sent to the City of Johannesburg."
+msgstr "Aowa. Re projeke ye e ikemetšego ya dipego tša setšhaba ye e šomago Midrand. Dipego di bolokelwa baagi le bašomi ba projeke mo. Ga di romelwe ka botšona go Mmasepala wa Johannesburg."
+
+msgid "Not added"
+msgstr "Ga se ya tsenywa"
+
+msgid "Oldest first"
+msgstr "Tša kgale pele"
+
+msgid "Once you send a report, you can follow its progress here."
+msgstr "Ge o šetše o rometše pego, o ka latela tšwelopele ya yona mo."
+
+msgid "One file"
+msgstr "Faele e tee"
+
+msgid "One simple place to report an issue and follow what happens next."
+msgstr "Lefelo le tee le bonolo la go bega bothata le go latela se se diregago ka morago."
+
+msgid "Online street tiles use OpenStreetMap. A local reference layer of principal roads and places remains available if street tiles fail. It is not a navigation map or a municipal boundary."
+msgstr "Dikarolo tša mmapa wa mebila wa inthanete di diriša OpenStreetMap. Mmapa wa mo gae wa mebila ye megolo le mafelo o sa le gona ge dikarolo tša mebila di sa šome. Ga se mmapa wa go hlahla leeto goba mollwane wa mmasepala."
+
+msgid "Only project staff can record repair evidence."
+msgstr "Ke bašomi ba projeke fela ba ka bolokago bohlatse bja tokišo."
+
+msgid "Only the reporting resident can edit this report."
+msgstr "Ke moagi yo a begilego fela a ka fetolago pego ye."
+
+msgid "Only the resident who submitted this report can confirm its resolution."
+msgstr "Ke moagi yo a rometšego pego ye fela a ka tiišetšago tharollo ya yona."
+
+msgid "Only your home view changes. Your exact location is not stored as a preference."
+msgstr "Go fetoga pono ya gago ya gae fela. Lefelo la gago la nnete ga le bolokwe bjalo ka kgetho."
+
+msgid "Open"
+msgstr "E bulegile"
+
+msgid "Open My reports from the navigation to see your submitted issues and their latest status. You can also look up another report by reference."
+msgstr "Bula Dipego tša ka lenaneong go bona mathata ao o a begilego le maemo a wona a bjale. O ka nyaka le pego ye nngwe ka tšhupetšo."
+
+msgid "Open New report and add the evidence you have. Use a photo, a voice note or a description. You can leave out the photo and add details later in the form."
+msgstr "Bula Pego ye mpsha gomme o tsenye bohlatse bjo o nago le bjona. Diriša seswantšho, molaetša wa lentšu goba tlhaloso. O ka tlogela seswantšho wa tsenya dintlha ka morago foromong."
+
+msgid "Open map"
+msgstr "Bula mmapa"
+
+msgid "Or open My reports to find an issue you submitted."
+msgstr "Goba bula Dipego tša ka go hwetša bothata bjo o bo begilego."
+
+msgid "Original report evidence"
+msgstr "Bohlatse bja pego ya mathomo"
+
+msgid "Page"
+msgstr "Letlakala"
+
+msgid "Parks"
+msgstr "Diphaka"
+
+msgid "Parks team"
+msgstr "Sehlopha sa diphaka"
+
+msgid "Pause motion"
+msgstr "Emiša mosepelo"
+
+msgid "Photo"
+msgstr "Seswantšho"
+
+msgid "Photo & voice note"
+msgstr "Seswantšho le molaetša wa lentšu"
+
+msgid "Photo attached"
+msgstr "Seswantšho se tsentšwe"
+
+msgid "Photos: JPEG, PNG or WebP, up to 5 MB."
+msgstr "Diswantšho: JPEG, PNG goba WebP, go fihla go 5 MB."
+
+msgid "Pick up where you left off. No reference number to remember."
+msgstr "Tšwela pele mo o feleditšego gona. Ga go nomoro ya tšhupetšo ye o swanetšego go e gopola."
+
+msgid "Please check the highlighted fields."
+msgstr "Hle lekola mabokose ao a laeditšwego."
+
+msgid "Please select any attachments again."
+msgstr "Hle kgetha ditlaleletšo gape."
+
+msgid "Please wait 60 seconds before requesting another code."
+msgstr "Hle ema metsotswana ye 60 pele o kgopela khoutu ye nngwe."
+
+msgid "Post a status update"
+msgstr "Romela tsebišo ya maemo"
+
+msgid "Prefer to leave a voice note?"
+msgstr "O rata go tlogela molaetša wa lentšu?"
+
+msgid "Previous"
+msgstr "Fetilego"
+
+msgid "Privacy information"
+msgstr "Tshedimošo ya sephiri"
+
+msgid "Progress you can understand."
+msgstr "Tšwelopele ye o ka e kwešišago."
+
+msgid "Project staff marked this resolved. No repair photo has been recorded for this attempt."
+msgstr "Bašomi ba projeke ba swaile se se rarolotšwe. Ga go na seswantšho sa tokišo ya maiteko a."
+
+msgid "Project staff recorded repair evidence. The original reporter can confirm or reopen the issue."
+msgstr "Bašomi ba projeke ba bolokile bohlatse bja tokišo. Mmegi wa mathomo a ka tiišetša goba a bula bothata gape."
+
+msgid "Project team"
+msgstr "Sehlopha sa projeke"
+
+msgid "Proof of Repair"
+msgstr "Bohlatse bja tokišo"
+
+msgid "Provide both latitude and longitude, or leave both blank."
+msgstr "Tsenya latitšhute le lontšhitšhute ka bobedi goba o di tlogele di se na selo ka bobedi."
+
+msgid "Public update note"
+msgstr "Molaetša wa tsebišo ya setšhaba"
+
+msgid "Put it on the map."
+msgstr "E bee mmapeng."
+
+msgid "REPORT"
+msgstr "BEGA"
+
+msgid "Ready to send"
+msgstr "E loketše go romelwa"
+
+msgid "Record a voice note"
+msgstr "Rekhota molaetša wa lentšu"
+
+msgid "Record the completed repair"
+msgstr "Ngwala tokišo ye e phethilwego"
+
+msgid "Recorded repair evidence"
+msgstr "Bohlatse bja tokišo bjo bo bolokilwego"
+
+msgid "Recorded repair evidence."
+msgstr "Bohlatse bja tokišo bjo bo bolokilwego."
+
+msgid "Recording is unavailable. Upload audio or type a description."
+msgstr "Go rekhota ga go šome. Tsenya faele ya modumo goba o ngwale tlhaloso."
+
+msgid "Recording… Tap Stop when you are done."
+msgstr "Go a rekhotiwa… Tobetša Emiša ge o feditše."
+
+msgid "Reduced motion enabled"
+msgstr "Mosepelo wo o fokotšegilego o dumeletšwe"
+
+msgid "Reference number"
+msgstr "Nomoro ya tšhupetšo"
+
+msgid "Refresh reports"
+msgstr "Mpshafatša dipego"
+
+msgid "Remove selected file"
+msgstr "Tloša faele ye e kgethilwego"
+
+msgid "Reopened for further work"
+msgstr "E butšwe gape gore mošomo o tšwele pele"
+
+msgid "Repair evidence"
+msgstr "Bohlatse bja tokišo"
+
+msgid "Repair evidence recorded"
+msgstr "Bohlatse bja tokišo bo bolokilwe"
+
+msgid "Repair evidence saved. The reporting resident can now review and confirm it."
+msgstr "Bohlatse bja tokišo bo bolokilwe. Moagi yo a begilego bjale a ka bo lekola le go bo tiišetša."
+
+msgid "Repair evidence was not saved. Check the highlighted fields below and select the photo again."
+msgstr "Bohlatse bja tokišo ga se bja bolokwa. Lekola mabokose ao a laeditšwego ka tlase gomme o kgethe seswantšho gape."
+
+msgid "Repair photo recorded by project staff"
+msgstr "Seswantšho sa tokišo se se tšerwego ke bašomi ba projeke"
+
+msgid "Report"
+msgstr "Pego"
+
+msgid "Report an issue"
+msgstr "Bega bothata"
+
+msgid "Report another issue"
+msgstr "Bega bothata bjo bongwe"
+
+msgid "Report progress"
+msgstr "Tšwelopele ya pego"
+
+msgid "Report queue"
+msgstr "Molokoloko wa dipego"
+
+msgid "Report received"
+msgstr "Pego e amogetšwe"
+
+msgid "Report steps"
+msgstr "Dikgato tša pego"
+
+msgid "Report what needs attention"
+msgstr "Bega se se hlokago tlhokomelo"
+
+msgid "Reporting"
+msgstr "Go bega"
+
+msgid "Reports are saved in FixIt Jozi and are not automatically sent to the City."
+msgstr "Dipego di bolokwa go FixIt Jozi gomme ga di romelwe ka botšona go Mmasepala."
+
+msgid "Reports behind the pins"
+msgstr "Dipego tša maswao"
+
+msgid "Reports by category"
+msgstr "Dipego ka legoro"
+
+msgid "Reports submitted"
+msgstr "Dipego tše di rometšwego"
+
+msgid "Request a new code in this browser first."
+msgstr "Kgopela khoutu ye mpsha mo sebatling se pele."
+
+msgid "Request another code"
+msgstr "Kgopela khoutu ye nngwe"
+
+msgid "Requesting code…"
+msgstr "Go kgopelwa khoutu…"
+
+msgid "Required unless you add a location pin or coordinates."
+msgstr "E a nyakega ntle le ge o tsenya leswao goba dikgokaganyo tša lefelo."
+
+msgid "Resident confirmed"
+msgstr "Moagi o tiišeditše"
+
+msgid "Resident confirmed this repair."
+msgstr "Moagi o tiišeditše tokišo ye."
+
+msgid "Resident feedback"
+msgstr "Maikutlo a moagi"
+
+msgid "Resolved"
+msgstr "E rarolotšwe"
+
+msgid "Resolved: the reporter can confirm the fix or reopen the issue."
+msgstr "E rarolotšwe: mmegi a ka tiišetša tokišo goba a bula bothata gape."
+
+msgid "Responsible project team"
+msgstr "Sehlopha sa projeke se se ikarabelago"
+
+msgid "Responsible staff"
+msgstr "Bašomi ba ba ikarabelago"
+
+msgid "Responsible staff member"
+msgstr "Mošomi yo a ikarabelago"
+
+msgid "Restore saved draft"
+msgstr "Bušetša sengwalwa se se bolokilwego"
+
+msgid "Review"
+msgstr "Lekola"
+
+msgid "Review every section and use Edit before you send."
+msgstr "Lekola karolo ye nngwe le ye nngwe gomme o diriše Fetola pele o romela."
+
+msgid "Review reports and keep the community updated."
+msgstr "Lekola dipego gomme o tsebiše setšhaba ka tše mpsha."
+
+msgid "Review the report. Use Edit to change any section, then send."
+msgstr "Lekola pego. Diriša Fetola go fetola karolo efe goba efe, gomme o romele."
+
+msgid "Roads"
+msgstr "Mebila"
+
+msgid "Roads & traffic team"
+msgstr "Sehlopha sa mebila le sephethephethe"
+
+msgid "SPOT"
+msgstr "BONA"
+
+msgid "Save changes"
+msgstr "Boloka diphetogo"
+
+msgid "Save neighbourhood"
+msgstr "Boloka tikologo"
+
+msgid "Save repair evidence"
+msgstr "Boloka bohlatse bja tokišo"
+
+msgid "Save text draft & exit"
+msgstr "Boloka sengwalwa gomme o tšwe"
+
+msgid "Save update"
+msgstr "Boloka tsebišo"
+
+msgid "Saved attachment"
+msgstr "Tlaleletšo ye e bolokilwego"
+
+msgid "Saved draft discarded."
+msgstr "Sengwalwa se se bolokilwego se lahlilwe."
+
+msgid "Saved with your reference number."
+msgstr "E bolokilwe le nomoro ya gago ya tšhupetšo."
+
+msgid "Saving your support…"
+msgstr "Go bolokwa thekgo ya gago…"
+
+msgid "Search"
+msgstr "Nyaka"
+
+msgid "Search by issue, place or reference"
+msgstr "Nyaka ka bothata, lefelo goba tšhupetšo"
+
+msgid "Search community reports"
+msgstr "Nyaka dipego tša setšhaba"
+
+msgid "Search languages"
+msgstr "Nyaka maleme"
+
+msgid "Search reports"
+msgstr "Nyaka dipego"
+
+msgid "Search the community by place or issue. Supporting an existing report keeps neighbours following the same updates and helps avoid duplicate reports."
+msgstr "Nyaka setšhabeng ka lefelo goba bothata. Go thekga pego ye e šetšego e le gona go thuša baagišani go latela ditsebišo tše swanago le go efoga dipego tše di ipoeletšago."
+
+msgid "Searching around Midrand…"
+msgstr "Go nyakwa go dikologa Midrand…"
+
+msgid "See a problem."
+msgstr "Bona bothata."
+
+msgid "See what has been reported. Add your support to the issues that matter."
+msgstr "Bona tše di begilwego. Thekga mathata ao a lego bohlokwa."
+
+msgid "See what is happening nearby."
+msgstr "Bona se se diregago kgauswi."
+
+msgid "See your neighbourhood on the map."
+msgstr "Bona tikologo ya geno mmapeng."
+
+msgid "Select a team"
+msgstr "Kgetha sehlopha"
+
+msgid "Select an option"
+msgstr "Kgetha kgetho"
+
+msgid "Select audio file"
+msgstr "Kgetha faele ya modumo"
+
+msgid "Select photo"
+msgstr "Kgetha seswantšho"
+
+msgid "Select the issue location"
+msgstr "Kgetha lefelo la bothata"
+
+msgid "Send report"
+msgstr "Romela pego"
+
+msgid "Sending your report…"
+msgstr "Go romelwa pego ya gago…"
+
+msgid "Share on WhatsApp"
+msgstr "Abelana go WhatsApp"
+
+msgid "Show map"
+msgstr "Bontšha mmapa"
+
+msgid "Show me how it works"
+msgstr "Mpontšhe kamoo e šomago"
+
+msgid "Show on map"
+msgstr "Bontšha mmapeng"
+
+msgid "Show us what you spotted."
+msgstr "Re bontšhe se o se bonego."
+
+msgid "Show what you see."
+msgstr "Bontšha se o se bonago."
+
+msgid "Sign in"
+msgstr "Tsena"
+
+msgid "Sign in to support"
+msgstr "Tsena go thekga"
+
+msgid "Sign in with a code"
+msgstr "Tsena ka khoutu"
+
+msgid "Sign in with your mobile number. No password to remember."
+msgstr "Tsena ka nomoro ya sellathekeng sa gago. Ga go lentšuphetišo la go gopolwa."
+
+msgid "Sign in with your phone number to see your reports and their progress."
+msgstr "Tsena ka nomoro ya mogala wa gago go bona dipego tša gago le tšwelopele ya tšona."
+
+msgid "Sign out"
+msgstr "Tšwa"
+
+msgid "Similar category in your chosen neighbourhood; distance unknown."
+msgstr "Legoro le le swanago tikologong ye o e kgethilego; bokgole ga bo tsebje."
+
+msgid "Six digits entered. Choose Verify to continue."
+msgstr "Dinomoro tše tshela di tsentšwe. Kgetha Netefatša go tšwela pele."
+
+msgid "Skip to content"
+msgstr "Fetela diteng"
+
+msgid "Small actions can start something good."
+msgstr "Ditiro tše nnyane di ka thoma selo se sebotse."
+
+msgid "Small actions. Local progress."
+msgstr "Ditiro tše nnyane. Tšwelopele ya mo gae."
+
+msgid "Small reports."
+msgstr "Dipego tše nnyane."
+
+msgid "Someone may have spotted it too."
+msgstr "Motho yo mongwe a ka ba a e bone le yena."
+
+msgid "Something needs attention? Start here."
+msgstr "Go na le se se hlokago tlhokomelo? Thoma mo."
+
+msgid "Sort by"
+msgstr "Beakanya ka"
+
+msgid "Staff access is required to update report status."
+msgstr "Go nyakega tumelelo ya bašomi go fetola maemo a pego."
+
+msgid "Staff record progress updates. When an issue is marked resolved, the original reporter can confirm the repair or say it still needs attention."
+msgstr "Bašomi ba ngwala ditsebišo tša tšwelopele. Ge bothata bo swailwe bo rarolotšwe, mmegi wa mathomo a ka tiišetša tokišo goba a bolela gore bo sa hloka tlhokomelo."
+
+msgid "Staff sign in"
+msgstr "Go tsena ga bašomi"
+
+msgid "Staff workspace"
+msgstr "Lefelo la mošomo la bašomi"
+
+msgid "Start a new report and try again."
+msgstr "Thoma pego ye mpsha gomme o leke gape."
+
+msgid "Start a report"
+msgstr "Thoma pego"
+
+msgid "Status"
+msgstr "Maemo"
+
+msgid "Status, responsibility and public update saved."
+msgstr "Maemo, boikarabelo le tsebišo ya setšhaba di bolokilwe."
+
+msgid "Still a problem? Change your response"
+msgstr "E sa le bothata? Fetola karabo ya gago"
+
+msgid "Still needs attention"
+msgstr "E sa hloka tlhokomelo"
+
+msgid "Stop recording"
+msgstr "Emiša go rekhota"
+
+msgid "Stop your voice recording before continuing."
+msgstr "Emiša go rekhota lentšu pele o tšwela pele."
+
+msgid "Street address or landmark"
+msgstr "Aterese ya mmila goba seka sa lefelo"
+
+msgid "Support & open this report"
+msgstr "Thekga gomme o bule pego ye"
+
+msgid "Support an existing community report to keep everyone following the same issue."
+msgstr "Thekga pego ya setšhaba ye e šetšego e le gona gore bohle ba latele bothata bjo bo swanago."
+
+msgid "Support this report"
+msgstr "Thekga pego ye"
+
+msgid "Support your community"
+msgstr "Thekga setšhaba sa geno"
+
+msgid "Supported"
+msgstr "E thekgilwe"
+
+msgid "Take a look"
+msgstr "Lebelela"
+
+msgid "Take a photo, leave a voice note or write a few words. A small detail can tell a useful story."
+msgstr "Tšea seswantšho, tlogela molaetša wa lentšu goba o ngwale mantšu a mmalwa. Ntlha ye nnyane e ka hlaloša taba ye e thušago."
+
+msgid "Tap the map to place or move the pin."
+msgstr "Tobetša mmapa go bea goba go šuthiša leswao."
+
+msgid "Text draft saved. Attachments are not saved."
+msgstr "Sengwalwa se bolokilwe. Ditlaleletšo ga di bolokwe."
+
+msgid "Text drafts save on your device. Reattach files if you return later."
+msgstr "Dingwalwa tša mathomo di bolokwa sedirišweng sa gago. Tsenya difaele gape ge o boa ka morago."
+
+msgid "Thank you for helping keep your neighbourhood up to date."
+msgstr "Re leboga thušo ya gago ya go tsebiša tikologo ya geno ka tše mpsha."
+
+msgid "That code is incorrect. Check the code and try again."
+msgstr "Khoutu yeo ga se ya nepagala. E lekole gomme o leke gape."
+
+msgid "The everyday things that matter"
+msgstr "Dilo tša letšatši le letšatši tše bohlokwa"
+
+msgid "The latest from the community."
+msgstr "Tše mpsha tša setšhaba."
+
+msgid "The latest recorded activity on your reports."
+msgstr "Mešomo ya bjale ye e ngwadilwego dipegong tša gago."
+
+msgid "The map shows location pins for reports on this page."
+msgstr "Mmapa o bontšha maswao a mafelo a dipego tša letlakala le."
+
+msgid "The map shows the latest 500 matching pins. Use filters to narrow your view."
+msgstr "Mmapa o bontšha maswao a bjale a 500 a a swanago. Diriša disefe go fokotša pono."
+
+msgid "The original reporter can confirm a fix or reopen the issue if it still needs attention."
+msgstr "Mmegi wa mathomo a ka tiišetša tokišo goba a bula bothata gape ge bo sa hloka tlhokomelo."
+
+msgid "The original reporter confirms the repair worked."
+msgstr "Mmegi wa mathomo o tiišetša gore tokišo e šomile."
+
+msgid "The original reporter reviewed the outcome and confirmed the issue is fixed."
+msgstr "Mmegi wa mathomo o lekolotše dipoelo gomme a tiišetša gore bothata bo lokišitšwe."
+
+msgid "The project team reviews the next steps."
+msgstr "Sehlopha sa projeke se lekola dikgato tše di latelago."
+
+msgid "The repair information has changed. Review the latest evidence before confirming."
+msgstr "Tshedimošo ya tokišo e fetogile. Lekola bohlatse bja bjale pele o tiišetša."
+
+msgid "The report is already being reviewed."
+msgstr "Pego e šetše e lekolwa."
+
+msgid "The reporting process"
+msgstr "Tshepedišo ya go bega"
+
+msgid "The right place."
+msgstr "Lefelo la maleba."
+
+msgid "The useful details."
+msgstr "Dintlha tše di thušago."
+
+msgid "The whole process, explained"
+msgstr "Tshepedišo ka moka e hlalošitšwe"
+
+msgid "There is no charge to submit a report. Your normal mobile data costs may apply."
+msgstr "Ga go lefelelwe go romela pego. O ka lefelela datha ya sellathekeng go ya ka ditshenyagalelo tša gago tša ka mehla."
+
+msgid "These are suggestions. You can support an existing issue or continue if yours is different."
+msgstr "Tše ke ditšhišinyo. O ka thekga bothata bjo bo lego gona goba wa tšwela pele ge bja gago bo fapane."
+
+msgid "These numbers reflect the reports saved in FixIt Jozi. Statuses change when project staff record an update."
+msgstr "Dipalo tše di laetša dipego tše di bolokilwego go FixIt Jozi. Maemo a fetoga ge bašomi ba projeke ba ngwala tsebišo."
+
+msgid "This account is inactive. Contact the app administrator."
+msgstr "Akhaonto ye ga e šome. Ikgokaganye le molaodi wa tirišo."
+
+msgid "This code has expired or is no longer valid. Request a new code."
+msgstr "Khoutu ye e feletšwe ke nako goba ga e sa šoma. Kgopela khoutu ye mpsha."
+
+msgid "This file cannot be used. Choose another file."
+msgstr "Faele ye ga e dirišege. Kgetha ye nngwe."
+
+msgid "This report is already being reviewed. Contact the project team for a correction."
+msgstr "Pego ye e šetše e lekolwa. Ikgokaganye le sehlopha sa projeke go e phošolla."
+
+msgid "This report is open again. These photos show the previous repair attempt."
+msgstr "Pego ye e butšwe gape. Diswantšho tše di bontšha maiteko a tokišo a nakong ye e fetilego."
+
+msgid "Title"
+msgstr "Thaetlele"
+
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Dikgopelo tša dikhoutu ke tše dintši kudu. Hle leka gape ka morago ga iri."
+
+msgid "Traffic lights"
+msgstr "Mabone a sephethephethe"
+
+msgid "Transport"
+msgstr "Dinamelwa"
+
+msgid "Transport team"
+msgstr "Sehlopha sa dinamelwa"
+
+msgid "Try another area or category. The map is still available to explore."
+msgstr "Leka lefelo goba legoro le lengwe. Mmapa o sa hwetšagala gore o o lekole."
+
+msgid "Try another search or clear your filters to see more reports."
+msgstr "Leka go nyaka tše dingwe goba tloša disefe go bona dipego tše dintši."
+
+msgid "Try another status to see more reports."
+msgstr "Leka maemo a mangwe go bona dipego tše dintši."
+
+msgid "Try the first step"
+msgstr "Leka kgato ya mathomo"
+
+msgid "Type or paste your six-digit code."
+msgstr "Ngwala goba kgomaretša khoutu ya dinomoro tše tshela."
+
+msgid "Up to 10 MB"
+msgstr "Go fihla go 10 MB"
+
+msgid "Up to 5 MB"
+msgstr "Go fihla go 5 MB"
+
+msgid "Update history"
+msgstr "Histori ya ditsebišo"
+
+msgid "Updates for you"
+msgstr "Ditsebišo tša gago"
+
+msgid "Urgency"
+msgstr "Potlako"
+
+msgid "Use a South African number, for example 082 123 4567."
+msgstr "Diriša nomoro ya Afrika Borwa, mohlala 082 123 4567."
+
+msgid "Use at least 5 characters for the title."
+msgstr "Diriša bonnyane ditlhaka tše 5 tša thaetlele."
+
+msgid "Use my location"
+msgstr "Diriša lefelo la ka"
+
+msgid "Use the location of the issue, which may be different from your home or your current location."
+msgstr "Diriša lefelo la bothata, leo le ka fapanago le ga geno goba mo o lego gona bjale."
+
+msgid "Use your South African mobile number and enter the six-digit code. Codes are valid for five minutes. Wait for the countdown before requesting another code."
+msgstr "Diriša nomoro ya sellathekeng ya Afrika Borwa gomme o tsenye khoutu ya dinomoro tše tshela. Dikhoutu di šoma metsotso ye mehlano. Emela nako ya go bala e fele pele o kgopela khoutu ye nngwe."
+
+msgid "Verification code"
+msgstr "Khoutu ya netefatšo"
+
+msgid "Verify & sign in"
+msgstr "Netefatša gomme o tsene"
+
+msgid "View My reports"
+msgstr "Bona Dipego tša ka"
+
+msgid "View all reports"
+msgstr "Bona dipego ka moka"
+
+msgid "View progress"
+msgstr "Bona tšwelopele"
+
+msgid "View report"
+msgstr "Bona pego"
+
+msgid "View saved attachment"
+msgstr "Bona tlaleletšo ye e bolokilwego"
+
+msgid "Voice note"
+msgstr "Molaetša wa lentšu"
+
+msgid "Voice note attached"
+msgstr "Molaetša wa lentšu o tsentšwe"
+
+msgid "Voice note attached. Listen before sending."
+msgstr "Molaetša wa lentšu o tsentšwe. O theeletše pele o romela."
+
+msgid "Voice notes: record in the browser or upload audio, up to 10 MB."
+msgstr "Melaetša ya lentšu: rekhota sebatling goba o tsenye faele ya modumo ya go fihla go 10 MB."
+
+msgid "Waiting for the first staff update."
+msgstr "Go emetšwe tsebišo ya mathomo ya bašomi."
+
+msgid "Waste & refuse"
+msgstr "Ditlakala le matlakala"
+
+msgid "Waste & refuse team"
+msgstr "Sehlopha sa ditlakala le matlakala"
+
+msgid "Water & sanitation"
+msgstr "Meetse le kelelatšhila"
+
+msgid "Water & sanitation team"
+msgstr "Sehlopha sa meetse le kelelatšhila"
+
+msgid "We couldn’t find that report."
+msgstr "Ga se ra hwetša pego yeo."
+
+msgid "We keep your report and the project team’s updates together. We cannot promise a municipal response or a repair deadline. For city assistance, also use official municipal channels. For immediate danger, contact emergency services directly."
+msgstr "Re boloka pego ya gago le ditsebišo tša sehlopha sa projeke mmogo. Re ka se holofetše karabo ya mmasepala goba nako ya tokišo. Bakeng sa thušo ya toropo, diriša gape ditsela tša semmušo tša mmasepala. Ge go na le kotsi ya ka pela, ikgokaganye thwii le ditirelo tša tšhoganetšo."
+
+msgid "Welcome back."
+msgstr "Re a go amogela gape."
+
+msgid "Welcome to FixIt Jozi"
+msgstr "Re a go amogela go FixIt Jozi"
+
+msgid "Welcome to your neighbourhood."
+msgstr "Re a go amogela tikologong ya geno."
+
+msgid "What happens to a draft?"
+msgstr "Go direga eng ka sengwalwa sa mathomo?"
+
+msgid "What has changed?"
+msgstr "Go fetogile eng?"
+
+msgid "What have you spotted?"
+msgstr "O bone eng?"
+
+msgid "What if I lose my internet connection?"
+msgstr "Go thweng ge nka lahlegelwa ke kgokaganyo ya inthanete?"
+
+msgid "What if someone has already reported it?"
+msgstr "Go thweng ge motho a šetše a e begile?"
+
+msgid "What information is public?"
+msgstr "Ke tshedimošo efe ye e bonwago ke bohle?"
+
+msgid "What needs attention?"
+msgstr "Ke eng se se hlokago tlhokomelo?"
+
+msgid "What was repaired?"
+msgstr "Go lokišitšwe eng?"
+
+msgid "Where can I see my reports?"
+msgstr "Nka bona dipego tša ka kae?"
+
+msgid "Where did you spot it?"
+msgstr "O e bone kae?"
+
+msgid "Whether you are heading down New Road or walking through your neighbourhood, your next small observation can make a difference."
+msgstr "Go sa šetšwe ge o sepela ka New Road goba tikologong ya geno, se o se bonago se se latelago se ka dira phapano."
+
+msgid "Who can see my information?"
+msgstr "Ke mang a ka bonago tshedimošo ya ka?"
+
+msgid "Yes, it’s fixed"
+msgstr "Ee, e lokišitšwe"
+
+msgid "You are offline. Reconnect before sending your report."
+msgstr "Ga o kgokagane le inthanete. Kgokagana gape pele o romela pego."
+
+msgid "You are signed in. Welcome to FixIt Jozi."
+msgstr "O tsene. Re a go amogela go FixIt Jozi."
+
+msgid "You can browse every matching report, including those without a pin."
+msgstr "O ka lebelela pego ye nngwe le ye nngwe ye e swanago, le tše di se nago leswao la lefelo."
+
+msgid "You can edit your own report while it is still logged. Once the team has started reviewing it, use the report reference when asking the project administrator for a correction."
+msgstr "O ka fetola pego ya gago ge e sa ngwadišitšwe fela. Ge sehlopha se šetše se thomile go e lekola, diriša tšhupetšo ya pego ge o kgopela molaodi wa projeke go e phošolla."
+
+msgid "You can explain the specific problem in the next step."
+msgstr "O ka hlaloša bothata bjo bo lebanyago kgatong ye e latelago."
+
+msgid "You can move the pin if the problem is somewhere else."
+msgstr "O ka šuthiša leswao ge bothata bo le lefelong le lengwe."
+
+msgid "You confirmed this issue is fixed."
+msgstr "O tiišeditše gore bothata bjo bo lokišitšwe."
+
+msgid "You do not need to know who to call or remember a long reference. Start with what you noticed. We keep your report and its updates together."
+msgstr "Ga o hloke go tseba gore o leletše mang goba go gopola tšhupetšo ye telele. Thoma ka se o se bonego. Re boloka pego ya gago le ditsebišo tša yona mmogo."
+
+msgid "You have a saved text draft."
+msgstr "O na le sengwalwa sa mathomo se se bolokilwego."
+
+msgid "You have been signed out."
+msgstr "O tšwile."
+
+msgid "You notice it. We help you follow it."
+msgstr "O a se bona. Re go thuša go se latela."
+
+msgid "Your Midrand."
+msgstr "Midrand ya gago."
+
+msgid "Your code is valid for 5 minutes."
+msgstr "Khoutu ya gago e šoma metsotso ye 5."
+
+msgid "Your corner of Midrand, all in one place."
+msgstr "Lefelo la gago la Midrand, ka moka lefelong le tee."
+
+msgid "Your development code is in the Django terminal. No SMS is sent."
+msgstr "Khoutu ya gago ya tlhabollo e theminaleng ya Django. Ga go SMS ye e romelwago."
+
+msgid "Your feedback is saved in the update history."
+msgstr "Maikutlo a gago a bolokilwe historing ya ditsebišo."
+
+msgid "Your home now shows reports from your chosen neighbourhood."
+msgstr "Gae ga gago bjale go bontšha dipego tša tikologo ye o e kgethilego."
+
+msgid "Your neighbourhood"
+msgstr "Tikologo ya geno"
+
+msgid "Your neighbourhood. Your voice."
+msgstr "Tikologo ya geno. Lentšu la gago."
+
+msgid "Your next small report starts here."
+msgstr "Pego ya gago ye nnyane ye e latelago e thoma mo."
+
+msgid "Your number stays private"
+msgstr "Nomoro ya gago e dula e le sephiri"
+
+msgid "Your phone number stays private."
+msgstr "Nomoro ya gago ya mogala e dula e le sephiri."
+
+msgid "Your privacy"
+msgstr "Sephiri sa gago"
+
+msgid "Your reference appears immediately. Find the report again in My reports."
+msgstr "Tšhupetšo ya gago e tšwelela gateetee. Hwetša pego gape ka go Dipego tša ka."
+
+msgid "Your reference is"
+msgstr "Tšhupetšo ya gago ke"
+
+msgid "Your report and attachments will be public. Your phone number stays private."
+msgstr "Pego ya gago le ditlaleletšo di tla bonwa ke bohle. Nomoro ya gago ya mogala e dula e le sephiri."
+
+msgid "Your report changes were saved."
+msgstr "Diphetogo tša pego ya gago di bolokilwe."
+
+msgid "Your report details, location, attachments and progress updates are public. Your phone number is private. Avoid personal information in photos, voice notes and descriptions."
+msgstr "Dintlha tša pego, lefelo, ditlaleletšo le ditsebišo tša tšwelopele di bonwa ke bohle. Nomoro ya mogala ke sephiri. O se tsenye tshedimošo ya motho diswantšhong, melaetšeng ya lentšu le ditlhalosong."
+
+msgid "Your report gets a reference immediately after it is saved."
+msgstr "Pego ya gago e hwetša tšhupetšo gateetee ge e bolokilwe."
+
+msgid "Your report has been reopened."
+msgstr "Pego ya gago e butšwe gape."
+
+msgid "Your report is in. Thank you!"
+msgstr "Pego ya gago e fihlile. Re a leboga!"
+
+msgid "Your report, location and attachments are public. Your phone number is private. Avoid faces, registration plates and personal information when sharing evidence."
+msgstr "Pego ya gago, lefelo le ditlaleletšo di bonwa ke bohle. Nomoro ya mogala ke sephiri. Efoga difahlego, dinomoro tša dikoloi le tshedimošo ya motho ge o abelana bohlatse."
+
+msgid "Your reports, all together."
+msgstr "Dipego tša gago, ka moka mmogo."
+
+msgid "Your reports. Every update. One place."
+msgstr "Dipego tša gago. Tsebišo ye nngwe le ye nngwe. Lefelo le tee."
+
+msgid "Your saved photo is kept unless you choose a replacement."
+msgstr "Seswantšho sa gago se se bolokilwego se a bolokwa ntle le ge o kgetha se sengwe."
+
+msgid "Your saved voice note is kept unless you upload another."
+msgstr "Molaetša wa gago wa lentšu wo o bolokilwego o a bolokwa ntle le ge o tsenya wo mongwe."
+
+msgid "Your selected report photo"
+msgstr "Seswantšho sa pego seo o se kgethilego"
+
+msgid "Your text draft can be saved in the same browser. Restore it when you return, select your attachments again and submit when you are online. A draft is not a submitted report."
+msgstr "Sengwalwa sa gago se ka bolokwa sebatling se se swanago. Se bušetše ge o boa, kgetha ditlaleletšo gape gomme o romele ge o kgokagane le inthanete. Sengwalwa sa mathomo ga se pego ye e rometšwego."
+
+msgid "Your text draft is saved on this browser when storage is available. Choose Restore saved draft when you return. Photos and audio must be selected again."
+msgstr "Sengwalwa sa gago se bolokwa sebatling se ge polokelo e šoma. Kgetha Bušetša sengwalwa se se bolokilwego ge o boa. Diswantšho le modumo di swanetše go kgethwa gape."
+
+msgid "Your text draft saves on this device."
+msgstr "Sengwalwa sa gago se bolokwa sedirišweng se."
+
+msgid "Your words work too."
+msgstr "Mantšu a gago le wona a a thuša."
+
+msgid "awaiting resolution"
+msgstr "go emetšwe tharollo"
+
+msgid "better."
+msgstr "kaone."
+
+msgid "community members supporting this report"
+msgstr "maloko a setšhaba ao a thekgago pego ye"
+
+msgid "for Midrand."
+msgstr "bakeng sa Midrand."
+
+msgid "let’s make it"
+msgstr "a re e direng"
+
+msgid "matching reports"
+msgstr "dipego tše di swanago"
+
+msgid "metres away"
+msgstr "dimithara go tloga mo"
+
+msgid "open across Midrand"
+msgstr "tše di bulegilego gohle Midrand"
+
+msgid "open in your neighbourhood"
+msgstr "tše di bulegilego tikologong ya geno"
+
+msgid "repairs for you to review"
+msgstr "ditokišo tše o ka di lekolago"
+
+msgid "reports have a location pin."
+msgstr "dipego di na le leswao la lefelo."
+
+msgid "resident-confirmed repairs"
+msgstr "ditokišo tše di tiišeditšwego ke baagi"
+
+msgid "your open reports"
+msgstr "dipego tša gago tše di bulegilego"
+
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Automatic"
+msgstr "Ka go itiriša"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Light"
+msgstr "Seetša"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Dark"
+msgstr "Leswiswi"

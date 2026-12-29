@@ -1,0 +1,6 @@
+<div class="civic-visual civic-visual-{{ variant|default:'hero' }} civic-scene" data-scene="{{ variant|default:'hero' }}" aria-hidden="true">
+  {% if variant == 'capture' %}{% include 'core/scenes/_capture.html' %}
+  {% elif variant == 'location' %}{% include 'core/scenes/_location.html' %}
+  {% elif variant == 'progress' %}{% include 'core/scenes/_repair.html' %}
+  {% else %}{% include 'core/scenes/_neighbourhood.html' %}{% endif %}
+</div>

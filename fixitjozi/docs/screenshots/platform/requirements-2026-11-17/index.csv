@@ -1,0 +1,73 @@
+﻿image,url,role,viewport,theme,state,http_status,capture_note
+performance-desktop-light-populated.png,/platform/performance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-light-populated.png,/platform/application-errors/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-light-populated.png,/platform/incidents/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+governance-desktop-light-populated.png,/platform/governance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+access-review-desktop-light-populated.png,/platform/access-review/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+data-governance-desktop-light-populated.png,/platform/data-governance/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-light-populated.png,/platform/security/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-light-populated.png,/platform/recovery/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+requirements-desktop-light-populated.png,/platform/requirements/,Platform Administrator,desktop,light,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-dark-populated.png,/platform/performance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-desktop-dark-populated.png,/platform/application-errors/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-desktop-dark-populated.png,/platform/incidents/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+governance-desktop-dark-populated.png,/platform/governance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+access-review-desktop-dark-populated.png,/platform/access-review/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+data-governance-desktop-dark-populated.png,/platform/data-governance/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+security-desktop-dark-populated.png,/platform/security/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-desktop-dark-populated.png,/platform/recovery/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+requirements-desktop-dark-populated.png,/platform/requirements/,Platform Administrator,desktop,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-light-populated.png,/platform/performance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-320-light-populated.png,/platform/application-errors/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-320-light-populated.png,/platform/incidents/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+governance-mobile-320-light-populated.png,/platform/governance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+access-review-mobile-320-light-populated.png,/platform/access-review/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+data-governance-mobile-320-light-populated.png,/platform/data-governance/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-light-populated.png,/platform/security/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-320-light-populated.png,/platform/recovery/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+requirements-mobile-320-light-populated.png,/platform/requirements/,Platform Administrator,mobile-320,light,populated,200,Synthetic fixture; no real people or reports.
+performance-mobile-320-dark-populated.png,/platform/performance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+application-errors-mobile-320-dark-populated.png,/platform/application-errors/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+incidents-mobile-320-dark-populated.png,/platform/incidents/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+governance-mobile-320-dark-populated.png,/platform/governance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+access-review-mobile-320-dark-populated.png,/platform/access-review/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+data-governance-mobile-320-dark-populated.png,/platform/data-governance/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+security-mobile-320-dark-populated.png,/platform/security/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+recovery-mobile-320-dark-populated.png,/platform/recovery/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+requirements-mobile-320-dark-populated.png,/platform/requirements/,Platform Administrator,mobile-320,dark,populated,200,Synthetic fixture; no real people or reports.
+performance-desktop-light-empty.png,/platform/performance/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-light-empty.png,/platform/application-errors/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-light-empty.png,/platform/incidents/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+governance-desktop-light-empty.png,/platform/governance/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+access-review-desktop-light-empty.png,/platform/access-review/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+data-governance-desktop-light-empty.png,/platform/data-governance/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-light-empty.png,/platform/security/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-light-empty.png,/platform/recovery/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+requirements-desktop-light-empty.png,/platform/requirements/,Platform Administrator,desktop,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-desktop-dark-empty.png,/platform/performance/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-desktop-dark-empty.png,/platform/application-errors/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-desktop-dark-empty.png,/platform/incidents/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+governance-desktop-dark-empty.png,/platform/governance/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+access-review-desktop-dark-empty.png,/platform/access-review/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+data-governance-desktop-dark-empty.png,/platform/data-governance/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-desktop-dark-empty.png,/platform/security/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-desktop-dark-empty.png,/platform/recovery/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+requirements-desktop-dark-empty.png,/platform/requirements/,Platform Administrator,desktop,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-320-light-empty.png,/platform/performance/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-320-light-empty.png,/platform/application-errors/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-320-light-empty.png,/platform/incidents/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+governance-mobile-320-light-empty.png,/platform/governance/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+access-review-mobile-320-light-empty.png,/platform/access-review/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+data-governance-mobile-320-light-empty.png,/platform/data-governance/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-light-empty.png,/platform/security/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-320-light-empty.png,/platform/recovery/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+requirements-mobile-320-light-empty.png,/platform/requirements/,Platform Administrator,mobile-320,light,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+performance-mobile-320-dark-empty.png,/platform/performance/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+application-errors-mobile-320-dark-empty.png,/platform/application-errors/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+incidents-mobile-320-dark-empty.png,/platform/incidents/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+governance-mobile-320-dark-empty.png,/platform/governance/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+access-review-mobile-320-dark-empty.png,/platform/access-review/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+data-governance-mobile-320-dark-empty.png,/platform/data-governance/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+security-mobile-320-dark-empty.png,/platform/security/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+recovery-mobile-320-dark-empty.png,/platform/recovery/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.
+requirements-mobile-320-dark-empty.png,/platform/requirements/,Platform Administrator,mobile-320,dark,empty,200,Minimal isolated data; empty list/activity states where applicable. Detail records have no linked activity.

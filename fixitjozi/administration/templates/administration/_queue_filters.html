@@ -1,0 +1,15 @@
+<form method="get" class="queue-filters queue-filter-grid">
+  {% include 'core/_field.html' with field=filter_form.q %}
+  {% include 'core/_field.html' with field=filter_form.status %}
+  {% include 'core/_field.html' with field=filter_form.category %}
+  {% include 'core/_field.html' with field=filter_form.priority %}
+  {% include 'core/_field.html' with field=filter_form.neighbourhood %}
+  {% include 'core/_field.html' with field=filter_form.department %}
+  {% include 'core/_field.html' with field=filter_form.service_department %}
+  {% include 'core/_field.html' with field=filter_form.allocation %}
+  {% include 'core/_field.html' with field=filter_form.sort %}
+  {% include 'core/_field.html' with field=filter_form.start_date %}
+  {% include 'core/_field.html' with field=filter_form.end_date %}
+  <label class="queue-review-label"><input type="checkbox" name="community_review" value="1" {% if community_review %}checked{% endif %}>Neighbour observations after repair</label>
+  <button class="button button-small button-secondary" type="submit">Apply filters</button>
+</form>

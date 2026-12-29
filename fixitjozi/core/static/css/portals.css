@@ -1,0 +1,8 @@
+.portal-context { border-bottom: 1px solid var(--theme-border,var(--accent-soft)); background: var(--theme-tint,var(--mint)); }
+.portal-context>.container { display: flex; gap: 20px; align-items: center; justify-content: space-between; padding-block: 11px; }
+.portal-context span { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 650; color: var(--link,var(--link)); }
+.portal-context .icon { width: 15px; height: 15px; }.portal-context p { font-size: 11px; color: var(--theme-muted,#62666b); }
+.admin-context { background: var(--theme-sky,var(--sky)); border-color: var(--theme-border,var(--sky)); }.admin-context span { color: var(--link,var(--link)); }
+.worker-context { background: var(--theme-tint,var(--mint)); }.worker-context span { color: var(--link,var(--link)); }
+.wizard-page .portal-context { display: none; }
+@media(max-width:760px) { .portal-context>.container { padding-block: 9px; }.portal-context p { display: none; } }

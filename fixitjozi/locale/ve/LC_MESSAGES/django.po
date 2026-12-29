@@ -1,0 +1,1248 @@
+# Draft translation: fluent-speaker review required.
+# Untranslated canonical messages are intentionally omitted.
+# Language nr identifies SOUTH AFRICAN isiNdebele; other codes follow ISO 639-1.
+msgid ""
+msgstr "Project-Id-Version: FixIt Jozi\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-10-24 00:00+0200\nPO-Revision-Date: 2026-10-24 00:00+0200\nLast-Translator: FixIt Jozi draft translation\nLanguage: ve\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(count)s of 6 digits entered"
+msgstr "Ho dzheniswa didzhithi dza %(count)s kha dza 6"
+
+msgid "(optional)"
+msgstr "(a zwi kombetshedzwi)"
+
+msgid "A few helpful details."
+msgstr "Zwidodombedzwa zwiṱuku zwi thusaho."
+
+msgid "A few simple steps. A clearer picture."
+msgstr "Zwitepe zwiṱuku zwi leluwaho. Ṱhalukanyo i re khagala."
+
+msgid "A photo helps tell the story. You can add one now or continue without it."
+msgstr "Tshifanyiso tshi thusa u ṱalutshedza mafhungo. Ni nga tshi dzhenisa zwino kana na bvela phanḓa ni si natsho."
+
+msgid "About this map"
+msgstr "Nga ha iyi mepe"
+
+msgid "About this project"
+msgstr "Nga ha uyu thandela"
+
+msgid "Account"
+msgstr "Akhaunthu"
+
+msgid "Add a description, photo or voice note before continuing."
+msgstr "Dzhenisani ṱhaluso, tshifanyiso kana mulaedza wa ipfi musi ni sa athu bvela phanḓa."
+
+msgid "Add a description, photo or voice note so the issue can be understood."
+msgstr "Dzhenisani ṱhaluso, tshifanyiso kana mulaedza wa ipfi uri thaidzo i pfeseswe."
+
+msgid "Add a more specific issue"
+msgstr "Dzhenisani thaidzo yo livhaho"
+
+msgid "Add a photo"
+msgstr "Dzhenisani tshifanyiso"
+
+msgid "Add a pin or choose a neighbourhood in Location to check for similar reports."
+msgstr "Dzhenisani tshiga kana ni khethe vhupo kha Fhethu uri ni ṱole mivhigo i fanaho."
+
+msgid "Add a voice note"
+msgstr "Dzhenisani mulaedza wa ipfi"
+
+msgid "Add an address or place a pin at the issue. It does not have to be your current location."
+msgstr "Dzhenisani ḓiresi kana vheani tshiga he thaidzo ya vha hone. A zwi kombetshedzi uri hu vhe fhethu hune na vha hone zwino."
+
+msgid "Add at least a description, a photo or a voice note."
+msgstr "Dzhenisani tshithihi kha ṱhaluso, tshifanyiso kana mulaedza wa ipfi."
+
+msgid "Address"
+msgstr "Ḓiresi"
+
+msgid "Address search is unavailable. Keep your typed address, use GPS or place a pin."
+msgstr "U ṱoḓa ḓiresi a hu wanali. Vhulungani ḓiresi ye na ṅwala, shumisani GPS kana ni vhee tshiga."
+
+msgid "Address search results"
+msgstr "Mvelelo dza u ṱoḓa ḓiresi"
+
+msgid "Administration"
+msgstr "Ndangulo"
+
+msgid "After photo"
+msgstr "Tshifanyiso tsha nga murahu ha u lugisa"
+
+msgid "All Midrand areas"
+msgstr "Vhuponi hoṱhe ha Midrand"
+
+msgid "All categories"
+msgstr "Zwiteṅwa zwoṱhe"
+
+msgid "All reports"
+msgstr "Mivhigo yoṱhe"
+
+msgid "All statuses"
+msgstr "Zwiimo zwoṱhe"
+
+msgid "Already reported nearby?"
+msgstr "Yo no vhigwa tsini?"
+
+msgid "Apply filters"
+msgstr "Shumisani dzifiḽitha"
+
+msgid "Apply language"
+msgstr "Shumisani luambo"
+
+msgid "Around Midrand"
+msgstr "Vhuponi ha Midrand"
+
+msgid "Assign to me when work starts"
+msgstr "Nṋeeni mushumo musi u tshi thoma"
+
+msgid "Assigned"
+msgstr "Wo avhelwa"
+
+msgid "Awaiting resident confirmation"
+msgstr "Ho lindelwa khwaṱhisedzo ya mudzulapo"
+
+msgid "Awaiting resident confirmation."
+msgstr "Ho lindelwa khwaṱhisedzo ya mudzulapo."
+
+msgid "Awaiting resolution"
+msgstr "Ho lindelwa u tandululwa"
+
+msgid "Back"
+msgstr "Murahu"
+
+msgid "Back online. Your report is ready when you are."
+msgstr "No ṱumana hafhu na inthanethe. Muvhigo waṋu wo lugela musi naṋu no lugela."
+
+msgid "Back to home"
+msgstr "Humelani kha siaṱari ḽa u thoma"
+
+msgid "Before you get started"
+msgstr "Musi ni sa athu thoma"
+
+msgid "Before you report."
+msgstr "Musi ni sa athu vhiga."
+
+msgid "Better neighbourhoods."
+msgstr "Vhuponi havhuḓi."
+
+msgid "Category"
+msgstr "Tshiteṅwa"
+
+msgid "Change phone number"
+msgstr "Shandukisani nomboro ya luṱingo"
+
+msgid "Changing language reloads this page. Your text draft is kept; attach files again."
+msgstr "U shandukisa luambo zwi laisa siaṱari iḽi hafhu. Mvetamveto yaṋu ya maṅwalwa i a vhulungwa; ṱumetshedzani dzi faela hafhu."
+
+msgid "Check the sections above before submitting."
+msgstr "Ṱolani zwiteṅwa zwi re afho nṱha musi ni sa athu isa."
+
+msgid "Check your report below. You can edit any section before sending."
+msgstr "Ṱolani muvhigo waṋu afho fhasi. Ni nga lugisa tshiteṅwa tshiṅwe na tshiṅwe musi ni sa athu rumela."
+
+msgid "Checking code…"
+msgstr "Hu khou ṱolwa khoudu…"
+
+msgid "Checking for similar open reports…"
+msgstr "Hu khou ṱolwa mivhigo yo vuleaho i fanaho…"
+
+msgid "Checking your code…"
+msgstr "Hu khou ṱolwa khoudu yaṋu…"
+
+msgid "Choose a JPEG, PNG or WebP photo."
+msgstr "Khethani tshifanyiso tsha JPEG, PNG kana WebP."
+
+msgid "Choose a category before continuing."
+msgstr "Khethani tshiteṅwa musi ni sa athu bvela phanḓa."
+
+msgid "Choose a photo"
+msgstr "Khethani tshifanyiso"
+
+msgid "Choose a photo smaller than 5 MB."
+msgstr "Khethani tshifanyiso tshi re fhasi ha 5 MB."
+
+msgid "Choose a photo with fewer than 25 million pixels. Resize this image and try again."
+msgstr "Khethani tshifanyiso tshi re na phikisele dzi re fhasi ha miḽioni dza 25. Fhungudzani tshifanyiso itshi ni lingedze hafhu."
+
+msgid "Choose a valid sign-in action."
+msgstr "Khethani nyito yo teaho ya u dzhena."
+
+msgid "Choose a voice note smaller than 10 MB."
+msgstr "Khethani mulaedza wa ipfi u re fhasi ha 10 MB."
+
+msgid "Choose an address below to place the pin."
+msgstr "Khethani ḓiresi afho fhasi uri ni vhee tshiga."
+
+msgid "Choose an audio file smaller than 10 MB."
+msgstr "Khethani faela ya mubvumo i re fhasi ha 10 MB."
+
+msgid "Choose an audio recording in WebM, Ogg, MP3, WAV or M4A format."
+msgstr "Khethani rekhodo ya mubvumo nga fomathi ya WebM, Ogg, MP3, WAV kana M4A."
+
+msgid "Choose another file"
+msgstr "Khethani iṅwe faela"
+
+msgid "Choose one file for this field."
+msgstr "Khethani faela nthihi kha itshi tshikhala."
+
+msgid "Choose the category that best matches what you noticed."
+msgstr "Khethani tshiteṅwa tshi elanaho zwavhuḓi na zwe na vhona."
+
+msgid "Choose your language"
+msgstr "Khethani luambo lwaṋu"
+
+msgid "Clear filters"
+msgstr "Ṱusani dzifiḽitha"
+
+msgid "Code delivery is unavailable. Please try again later or contact the app administrator."
+msgstr "U rumela khoudu a hu wanali. Lingedzani hafhu nga murahu kana ni kwame mulanguli wa app."
+
+msgid "Code requested. It expires in 5 minutes."
+msgstr "Khoudu yo humbelwa. I fhelelwa nga tshifhinga nga murahu ha mimunithi ya 5."
+
+msgid "Community"
+msgstr "Tshitshavha"
+
+msgid "Community overview"
+msgstr "Manweledzo a tshitshavha"
+
+msgid "Community report map"
+msgstr "Mepe wa mivhigo ya tshitshavha"
+
+msgid "Community report totals"
+msgstr "Ṱhanganyelo ya mivhigo ya tshitshavha"
+
+msgid "Community reports"
+msgstr "Mivhigo ya tshitshavha"
+
+msgid "Community view"
+msgstr "Zwi vhonwaho nga tshitshavha"
+
+msgid "Continue"
+msgstr "Bvelani phanḓa"
+
+msgid "Coordinates"
+msgstr "Khonḓinethi"
+
+msgid "Copy link"
+msgstr "Kopani ḽinki"
+
+msgid "Create your first report"
+msgstr "Itani muvhigo waṋu wa u thoma"
+
+msgid "Current status"
+msgstr "Tshiimo tsha zwino"
+
+msgid "Describe the work completed. This explanation and photo will be public."
+msgstr "Ṱalutshedzani mushumo wo fhelaho. Iyi ṱhaluso na tshifanyiso zwi ḓo vhonwa nga nnyi na nnyi."
+
+msgid "Description"
+msgstr "Ṱhaluso"
+
+msgid "Details"
+msgstr "Zwidodombedzwa"
+
+msgid "Discard draft"
+msgstr "Laṱani mvetamveto"
+
+msgid "Do I need a photo?"
+msgstr "Ndi tea u vha na tshifanyiso?"
+
+msgid "Does it cost anything to report?"
+msgstr "Naa hu na mbadelo ya u vhiga?"
+
+msgid "Download reference data"
+msgstr "Kopololani data ya tshumiso"
+
+msgid "Download voice note"
+msgstr "Kopololani mulaedza wa ipfi"
+
+msgid "Draft restored. Please reattach any photos or audio."
+msgstr "Mvetamveto wo vhuyiselwa. Ṱumetshedzani zwifanyiso kana mubvumo hafhu."
+
+msgid "Draft storage is unavailable. Keep this page open."
+msgstr "U vhulunga mvetamveto a hu wanali. Litshani siaṱari iḽi ḽo vulea."
+
+msgid "Drop your audio file here"
+msgstr "Vheani faela yaṋu ya mubvumo afha"
+
+msgid "Drop your photo here"
+msgstr "Vheani tshifanyiso tshaṋu afha"
+
+msgid "Edit"
+msgstr "Lugisani"
+
+msgid "Edit your report"
+msgstr "Lugisani muvhigo waṋu"
+
+msgid "Electricity"
+msgstr "Muḓagasi"
+
+msgid "Electricity team"
+msgstr "Tshigwada tsha muḓagasi"
+
+msgid "Enable motion"
+msgstr "Tendelani u tshimbila"
+
+msgid "Enter a South African mobile number, for example 082 123 4567."
+msgstr "Dzhenisani nomboro ya luṱingo thendeleki ya Afrika Tshipembe, sa tsumbo 082 123 4567."
+
+msgid "Enter a reference number"
+msgstr "Dzhenisani nomboro ya referentsi"
+
+msgid "Enter all six digits before continuing."
+msgstr "Dzhenisani didzhithi dzoṱhe dza rathi musi ni sa athu bvela phanḓa."
+
+msgid "Enter an address or add both location coordinates."
+msgstr "Dzhenisani ḓiresi kana khonḓinethi dza fhethu dzoṱhe mbili."
+
+msgid "Enter an address or select the location coordinates."
+msgstr "Dzhenisani ḓiresi kana ni khethe khonḓinethi dza fhethu."
+
+msgid "Enter at least 3 characters of an address or landmark."
+msgstr "Dzhenisani zwiga zwi sa fhasi ha 3 zwa ḓiresi kana tshiga tsha fhethu."
+
+msgid "Enter both coordinates, or leave both blank."
+msgstr "Dzhenisani khonḓinethi dzoṱhe mbili, kana ni litshe dzoṱhe dzi si na tshithu."
+
+msgid "Enter coordinates instead"
+msgstr "Dzhenisani khonḓinethi"
+
+msgid "Enter the six-digit code for"
+msgstr "Dzhenisani khoudu ya didzhithi dza rathi ya"
+
+msgid "Enter the six-digit verification code."
+msgstr "Dzhenisani khoudu ya khwaṱhisedzo ya didzhithi dza rathi."
+
+msgid "Enter your code"
+msgstr "Dzhenisani khoudu yaṋu"
+
+msgid "Explore Jozi Pulse"
+msgstr "Ṱolani Jozi Pulse"
+
+msgid "Explore all reports"
+msgstr "Ṱolani mivhigo yoṱhe"
+
+msgid "Explore community reports"
+msgstr "Ṱolani mivhigo ya tshitshavha"
+
+msgid "Explore the map"
+msgstr "Ṱolani mepe"
+
+msgid "FOLLOW"
+msgstr "TEVHELANI"
+
+msgid "Files are sent when you submit the form."
+msgstr "Dzi faela dzi rumelwa musi ni tshi isa fomo."
+
+msgid "Filter your reports"
+msgstr "Fiḽithani mivhigo yaṋu"
+
+msgid "Find a report"
+msgstr "Wanani muvhigo"
+
+msgid "Find address on map"
+msgstr "Wanani ḓiresi kha mepe"
+
+msgid "Find by reference"
+msgstr "Ṱoḓani nga referentsi"
+
+msgid "Find report"
+msgstr "Wanani muvhigo"
+
+msgid "Finding your location…"
+msgstr "Hu khou ṱoḓwa fhethu hune na vha hone…"
+
+msgid "Following up"
+msgstr "U tevhelela"
+
+msgid "For the place we call home"
+msgstr "U itela fhethu hune ra hu vhidza hayani"
+
+msgid "Gas"
+msgstr "Gese"
+
+msgid "General services team"
+msgstr "Tshigwada tsha tshumelo dzo angaredzaho"
+
+msgid "Give your report a short title and tell us anything the photo does not show."
+msgstr "Ṋeani muvhigo waṋu ṱhoho pfufhi ni ri vhudze na zwine tshifanyiso tsha si zwi sumbedze."
+
+msgid "Give your report a title of at least 5 characters."
+msgstr "Ṋeani muvhigo waṋu ṱhoho i re na zwiga zwi sa fhasi ha 5."
+
+msgid "Go to home"
+msgstr "Iyani kha siaṱari ḽa u thoma"
+
+msgid "Good neighbours."
+msgstr "Vhahura vhavhuḓi."
+
+msgid "Has this issue been fixed?"
+msgstr "Naa iyi thaidzo yo lugiswa?"
+
+msgid "Have a reference? Look up its latest progress here."
+msgstr "Ni na referentsi? Ṱoḓani mvelaphanḓa yayo ya zwino afha."
+
+msgid "Help"
+msgstr "Thuso"
+
+msgid "Help & privacy"
+msgstr "Thuso na tshiphiri"
+
+msgid "Hide map"
+msgstr "Dzumbani mepe"
+
+msgid "High"
+msgstr "Nṱha"
+
+msgid "Home"
+msgstr "Hayani"
+
+msgid "How do I report an issue?"
+msgstr "Ndi vhiga hani thaidzo?"
+
+msgid "How does sign-in work?"
+msgstr "U dzhena hu shuma hani?"
+
+msgid "How it works"
+msgstr "Zwi shuma hani"
+
+msgid "In progress"
+msgstr "Zwi khou itiwa"
+
+msgid "Is FixIt Jozi the municipality?"
+msgstr "Naa FixIt Jozi ndi masipala?"
+
+msgid "Issue categories"
+msgstr "Zwiteṅwa zwa thaidzo"
+
+msgid "Issue details"
+msgstr "Zwidodombedzwa zwa thaidzo"
+
+msgid "Issue, street or reference"
+msgstr "Thaidzo, tshiṱarata kana referentsi"
+
+msgid "Just browsing? Explore reports"
+msgstr "Ni khou tou sedza? Ṱolani mivhigo"
+
+msgid "Keep faces, number plates and private information out of your photo."
+msgstr "Ni songo dzhenisa zwifhaṱuwo, nomboro dza dzigoloi na mafhungo a tshiphiri kha tshifanyiso tshaṋu."
+
+msgid "Keep the description under 5,000 characters."
+msgstr "Ṱhaluso i tea u vha na zwiga zwi re fhasi ha 5,000."
+
+msgid "Keep track of your reports"
+msgstr "Tevhelelani mivhigo yaṋu"
+
+msgid "Know what happens next."
+msgstr "Ḓivhani zwi tevhelaho."
+
+msgid "Language"
+msgstr "Luambo"
+
+msgid "Latitude"
+msgstr "Ḽathiṱhudi"
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Ḽathiṱhudi i tea u vha vhukati ha -90 na 90."
+
+msgid "Link copied"
+msgstr "Ḽinki yo kopiwa"
+
+msgid "Local testing: your code appears in the server terminal."
+msgstr "U linga kha khomphiyutha: khoudu yaṋu i vhonala kha theminaḽa ya seva."
+
+msgid "Location"
+msgstr "Fhethu"
+
+msgid "Location is unavailable. Enter an address or coordinates instead."
+msgstr "Fhethu a hu wanali. Dzhenisani ḓiresi kana khonḓinethi."
+
+msgid "Location pin added. You can adjust it on the map."
+msgstr "Tshiga tsha fhethu tsho dzheniswa. Ni nga tshi tshimbidza kha mepe."
+
+msgid "Logged"
+msgstr "Wo vhulungwa"
+
+msgid "Logged: your report has been saved."
+msgstr "Wo vhulungwa: muvhigo waṋu wo vhulungwa."
+
+msgid "Longitude"
+msgstr "Londzhithudi"
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Londzhithudi i tea u vha vhukati ha -180 na 180."
+
+msgid "Looking good. Ready to send?"
+msgstr "Zwi vhonala zwavhuḓi. No lugela u rumela?"
+
+msgid "Low"
+msgstr "Fhasi"
+
+msgid "Low: routine maintenance. Medium: disrupting daily use. High: a serious hazard."
+msgstr "Fhasi: ndondolo ya ḓuvha ḽiṅwe na ḽiṅwe. Vhukati: u thithisa tshumiso ya ḓuvha ḽiṅwe na ḽiṅwe. Nṱha: khombo khulwane."
+
+msgid "Map of Midrand reports"
+msgstr "Mepe wa mivhigo ya Midrand"
+
+msgid "Marked resolved"
+msgstr "Wo swaiwa sa wo tandululwaho"
+
+msgid "Medium"
+msgstr "Vhukati"
+
+msgid "Meet Jozi Pulse"
+msgstr "Ḓivhani Jozi Pulse"
+
+msgid "Midrand neighbourhood"
+msgstr "Vhupo ha Midrand"
+
+msgid "Midrand neighbourhoods"
+msgstr "Vhuponi ha Midrand"
+
+msgid "Mobile number"
+msgstr "Nomboro ya luṱingo thendeleki"
+
+msgid "More questions, answered"
+msgstr "Phindulo dza dziṅwe mbudziso"
+
+msgid "More specific issue"
+msgstr "Thaidzo yo livhaho"
+
+msgid "Most supported"
+msgstr "Yo tikedzwaho nga vhanzhi"
+
+msgid "My reports"
+msgstr "Mivhigo yanga"
+
+msgid "Nearby reports could not load. You can continue reporting or browse Jozi Pulse."
+msgstr "Mivhigo ya tsini yo kundelwa u laisa. Ni nga bvela phanḓa na u vhiga kana na sedza Jozi Pulse."
+
+msgid "Neighbourhood"
+msgstr "Vhupo"
+
+msgid "New report"
+msgstr "Muvhigo muswa"
+
+msgid "Newest first"
+msgstr "Miswa u thoma"
+
+msgid "Next"
+msgstr "Zwi tevhelaho"
+
+msgid "No matching open reports found. You can continue with yours."
+msgstr "A ho ngo wanala mivhigo yo vuleaho i elanaho. Ni nga bvela phanḓa na waṋu."
+
+msgid "No matching options."
+msgstr "A hu na zwine zwa elana."
+
+msgid "No nearby matches. Keep your address or place a pin yourself."
+msgstr "A hu na zwi elanaho tsini. Vhulungani ḓiresi yaṋu kana ni vhee tshiga nga inwi muṋe."
+
+msgid "No original photo. See the report description above."
+msgstr "A hu na tshifanyiso tsha u thoma. Vhonani ṱhaluso ya muvhigo afho nṱha."
+
+msgid "No reports in this area yet."
+msgstr "A hu athu vha na mivhigo kha vhupo uhu."
+
+msgid "No reports in this queue."
+msgstr "A hu na mivhigo kha mutevhe uyu."
+
+msgid "No reports in this view."
+msgstr "A hu na mivhigo kha zwine na khou sedza."
+
+msgid "No reports match your filters."
+msgstr "A hu na mivhigo i elanaho na dzifiḽitha dzaṋu."
+
+msgid "No reports yet."
+msgstr "A hu athu vha na mivhigo."
+
+msgid "Not added"
+msgstr "A zwo ngo dzheniswa"
+
+msgid "Oldest first"
+msgstr "Ya kale u thoma"
+
+msgid "One file"
+msgstr "Faela nthihi"
+
+msgid "One simple place to report an issue and follow what happens next."
+msgstr "Fhethu huthihi hu leluwaho ha u vhiga thaidzo na u tevhelela zwi tevhelaho."
+
+msgid "Open"
+msgstr "Wo vulea"
+
+msgid "Open map"
+msgstr "Vulani mepe"
+
+msgid "Original report evidence"
+msgstr "Vhuṱanzi ha muvhigo wa u thoma"
+
+msgid "Page"
+msgstr "Siaṱari"
+
+msgid "Parks"
+msgstr "Dziphaka"
+
+msgid "Parks team"
+msgstr "Tshigwada tsha dziphaka"
+
+msgid "Pause motion"
+msgstr "Imisani u tshimbila"
+
+msgid "Photo"
+msgstr "Tshifanyiso"
+
+msgid "Photo & voice note"
+msgstr "Tshifanyiso na mulaedza wa ipfi"
+
+msgid "Photo attached"
+msgstr "Tshifanyiso tsho ṱumetshedzwa"
+
+msgid "Photos: JPEG, PNG or WebP, up to 5 MB."
+msgstr "Zwifanyiso: JPEG, PNG kana WebP, zwi sa fhiri 5 MB."
+
+msgid "Please check the highlighted fields."
+msgstr "Ḽavhelesani zwikhala zwo sumbedzwaho."
+
+msgid "Please select any attachments again."
+msgstr "Khethani ṱhumetshedzo hafhu."
+
+msgid "Please wait 60 seconds before requesting another code."
+msgstr "Lindelani mithethe ya 60 musi ni sa athu humbela iṅwe khoudu."
+
+msgid "Post a status update"
+msgstr "Rumelani mafhungo maswa a tshiimo"
+
+msgid "Prefer to leave a voice note?"
+msgstr "Ni takalela u sia mulaedza wa ipfi?"
+
+msgid "Previous"
+msgstr "Zwo fhiraho"
+
+msgid "Privacy information"
+msgstr "Mafhungo a tshiphiri"
+
+msgid "Project team"
+msgstr "Tshigwada tsha thandela"
+
+msgid "Proof of Repair"
+msgstr "Vhuṱanzi ha u lugisa"
+
+msgid "Provide both latitude and longitude, or leave both blank."
+msgstr "Dzhenisani ḽathiṱhudi na londzhithudi zwoṱhe, kana ni litshe zwoṱhe zwi si na tshithu."
+
+msgid "Public update note"
+msgstr "Mulaedza wa mvelaphanḓa wa nnyi na nnyi"
+
+msgid "Put it on the map."
+msgstr "Zwi vheeni kha mepe."
+
+msgid "REPORT"
+msgstr "VHIGANI"
+
+msgid "Ready to send"
+msgstr "Zwo lugela u rumelwa"
+
+msgid "Record a voice note"
+msgstr "Rekhodani mulaedza wa ipfi"
+
+msgid "Record the completed repair"
+msgstr "Rekhodani mushumo wa u lugisa wo fhelaho"
+
+msgid "Recorded repair evidence"
+msgstr "Vhuṱanzi ha u lugisa ho rekhodwaho"
+
+msgid "Recorded repair evidence."
+msgstr "Vhuṱanzi ha u lugisa ho rekhodwaho."
+
+msgid "Recording is unavailable. Upload audio or type a description."
+msgstr "U rekhoda a hu wanali. Dzhenisani mubvumo kana ṅwalani ṱhaluso."
+
+msgid "Recording… Tap Stop when you are done."
+msgstr "Hu khou rekhodwa… Kwatani Imisani musi no fhedza."
+
+msgid "Reduced motion enabled"
+msgstr "U fhungudza u tshimbila zwo tendelwa"
+
+msgid "Reference number"
+msgstr "Nomboro ya referentsi"
+
+msgid "Refresh reports"
+msgstr "Dovhololani u laisa mivhigo"
+
+msgid "Remove selected file"
+msgstr "Ṱusani faela yo khethwaho"
+
+msgid "Reopened for further work"
+msgstr "Wo vulwa hafhu uri hu bvelwe phanḓa na mushumo"
+
+msgid "Repair evidence"
+msgstr "Vhuṱanzi ha u lugisa"
+
+msgid "Repair evidence recorded"
+msgstr "Vhuṱanzi ha u lugisa ho rekhodwa"
+
+msgid "Repair photo recorded by project staff"
+msgstr "Tshifanyiso tsha u lugisa tsho rekhodwaho nga vhashumi vha thandela"
+
+msgid "Report"
+msgstr "Muvhigo"
+
+msgid "Report an issue"
+msgstr "Vhigani thaidzo"
+
+msgid "Report another issue"
+msgstr "Vhigani iṅwe thaidzo"
+
+msgid "Report progress"
+msgstr "Mvelaphanḓa ya muvhigo"
+
+msgid "Report queue"
+msgstr "Mutevhe wa mivhigo"
+
+msgid "Report received"
+msgstr "Muvhigo wo ṱanganedzwa"
+
+msgid "Report steps"
+msgstr "Zwitepe zwa u vhiga"
+
+msgid "Report what needs attention"
+msgstr "Vhigani zwi ṱoḓaho u sedzwa"
+
+msgid "Reporting"
+msgstr "U vhiga"
+
+msgid "Reports are saved in FixIt Jozi and are not automatically sent to the City."
+msgstr "Mivhigo i vhulungwa kha FixIt Jozi nahone a i rumelwi kha Ḓorobo nga yone iṋe."
+
+msgid "Reports by category"
+msgstr "Mivhigo nga zwiteṅwa"
+
+msgid "Reports submitted"
+msgstr "Mivhigo yo iswaho"
+
+msgid "Request a new code in this browser first."
+msgstr "Thomani nga u humbela khoudu ntswa kha iyi brausa."
+
+msgid "Request another code"
+msgstr "Humbelani iṅwe khoudu"
+
+msgid "Requesting code…"
+msgstr "Hu khou humbelwa khoudu…"
+
+msgid "Required unless you add a location pin or coordinates."
+msgstr "Zwi a ṱoḓea nga nnḓa ha musi no dzhenisa tshiga tsha fhethu kana khonḓinethi."
+
+msgid "Resident confirmed"
+msgstr "Mudzulapo o khwaṱhisedza"
+
+msgid "Resident confirmed this repair."
+msgstr "Mudzulapo o khwaṱhisedza u lugiswa uhu."
+
+msgid "Resident feedback"
+msgstr "Muhumbulo wa mudzulapo"
+
+msgid "Resolved"
+msgstr "Yo tandululwa"
+
+msgid "Responsible project team"
+msgstr "Tshigwada tsha thandela tshi re na vhuḓifhinduleli"
+
+msgid "Responsible staff"
+msgstr "Vhashumi vha re na vhuḓifhinduleli"
+
+msgid "Responsible staff member"
+msgstr "Mushumi a re na vhuḓifhinduleli"
+
+msgid "Restore saved draft"
+msgstr "Vhuisani mvetamveto wo vhulungwaho"
+
+msgid "Review"
+msgstr "Ṱolani"
+
+msgid "Roads"
+msgstr "Dzibada"
+
+msgid "Roads & traffic team"
+msgstr "Tshigwada tsha dzibada na zwa vhuendi"
+
+msgid "SPOT"
+msgstr "VHONANI"
+
+msgid "Save changes"
+msgstr "Vhulungani tshanduko"
+
+msgid "Save neighbourhood"
+msgstr "Vhulungani vhupo"
+
+msgid "Save repair evidence"
+msgstr "Vhulungani vhuṱanzi ha u lugisa"
+
+msgid "Save text draft & exit"
+msgstr "Vhulungani mvetamveto ya maṅwalwa ni bve"
+
+msgid "Save update"
+msgstr "Vhulungani mafhungo maswa"
+
+msgid "Saved attachment"
+msgstr "Ṱhumetshedzo yo vhulungwaho"
+
+msgid "Saved draft discarded."
+msgstr "Mvetamveto wo vhulungwaho wo laṱwa."
+
+msgid "Saved with your reference number."
+msgstr "Zwo vhulungwa na nomboro yaṋu ya referentsi."
+
+msgid "Saving your support…"
+msgstr "Hu khou vhulungwa thikhedzo yaṋu…"
+
+msgid "Search"
+msgstr "Ṱoḓani"
+
+msgid "Search by issue, place or reference"
+msgstr "Ṱoḓani nga thaidzo, fhethu kana referentsi"
+
+msgid "Search community reports"
+msgstr "Ṱoḓani mivhigo ya tshitshavha"
+
+msgid "Search languages"
+msgstr "Ṱoḓani nyambo"
+
+msgid "Search reports"
+msgstr "Ṱoḓani mivhigo"
+
+msgid "Searching around Midrand…"
+msgstr "Hu khou ṱoḓwa vhupo ha Midrand…"
+
+msgid "See a problem."
+msgstr "Vhonani thaidzo."
+
+msgid "See what is happening nearby."
+msgstr "Vhonani zwi khou iteaho tsini."
+
+msgid "See your neighbourhood on the map."
+msgstr "Vhonani vhupo haṋu kha mepe."
+
+msgid "Select a team"
+msgstr "Khethani tshigwada"
+
+msgid "Select an option"
+msgstr "Khethani tshiṅwe"
+
+msgid "Select audio file"
+msgstr "Khethani faela ya mubvumo"
+
+msgid "Select photo"
+msgstr "Khethani tshifanyiso"
+
+msgid "Select the issue location"
+msgstr "Khethani fhethu ha thaidzo"
+
+msgid "Send report"
+msgstr "Rumelani muvhigo"
+
+msgid "Sending your report…"
+msgstr "Hu khou rumelwa muvhigo waṋu…"
+
+msgid "Share on WhatsApp"
+msgstr "Kovhani kha WhatsApp"
+
+msgid "Show map"
+msgstr "Sumbedzani mepe"
+
+msgid "Show me how it works"
+msgstr "Ntsumbedzeni uri zwi shuma hani"
+
+msgid "Show on map"
+msgstr "Sumbedzani kha mepe"
+
+msgid "Show us what you spotted."
+msgstr "Risumbedzeni zwe na vhona."
+
+msgid "Show what you see."
+msgstr "Sumbedzani zwine na vhona."
+
+msgid "Sign in"
+msgstr "Dzhenani"
+
+msgid "Sign in to support"
+msgstr "Dzhenani uri ni tikedze"
+
+msgid "Sign in with a code"
+msgstr "Dzhenani nga khoudu"
+
+msgid "Sign in with your mobile number. No password to remember."
+msgstr "Dzhenani nga nomboro yaṋu ya luṱingo thendeleki. A hu na phasiwede ine na tea u i humbula."
+
+msgid "Sign out"
+msgstr "Bvani"
+
+msgid "Similar category in your chosen neighbourhood; distance unknown."
+msgstr "Tshiteṅwa tshi fanaho kha vhupo he na khetha; tshikhala a tshi ḓivhei."
+
+msgid "Six digits entered. Choose Verify to continue."
+msgstr "Didzhithi dza rathi dzo dzheniswa. Khethani Khwaṱhisedzani uri ni bvele phanḓa."
+
+msgid "Skip to content"
+msgstr "Pfukelani kha zwi re ngomu"
+
+msgid "Someone may have spotted it too."
+msgstr "Muṅwe a nga vha o zwi vhona na ene."
+
+msgid "Something needs attention? Start here."
+msgstr "Hu na zwi ṱoḓaho u sedzwa? Thomani afha."
+
+msgid "Sort by"
+msgstr "Vhekanyani nga"
+
+msgid "Staff sign in"
+msgstr "U dzhena ha vhashumi"
+
+msgid "Staff workspace"
+msgstr "Fhethu ha mushumo ha vhashumi"
+
+msgid "Start a new report and try again."
+msgstr "Thomani muvhigo muswa ni lingedze hafhu."
+
+msgid "Start a report"
+msgstr "Thomani muvhigo"
+
+msgid "Status"
+msgstr "Tshiimo"
+
+msgid "Still a problem? Change your response"
+msgstr "Hu kha ḓi vha na thaidzo? Shandukisani phindulo yaṋu"
+
+msgid "Still needs attention"
+msgstr "Zwi kha ḓi ṱoḓa u sedzwa"
+
+msgid "Stop recording"
+msgstr "Imisani u rekhoda"
+
+msgid "Stop your voice recording before continuing."
+msgstr "Imisani u rekhoda ipfi ḽaṋu musi ni sa athu bvela phanḓa."
+
+msgid "Street address or landmark"
+msgstr "Ḓiresi ya tshiṱarata kana tshiga tsha fhethu"
+
+msgid "Support & open this report"
+msgstr "Tikedzani ni vule uyu muvhigo"
+
+msgid "Support this report"
+msgstr "Tikedzani uyu muvhigo"
+
+msgid "Support your community"
+msgstr "Tikedzani tshitshavha tshaṋu"
+
+msgid "Supported"
+msgstr "Wo tikedzwa"
+
+msgid "Take a look"
+msgstr "Sedzani"
+
+msgid "Tap the map to place or move the pin."
+msgstr "Kwatani mepe uri ni vhee kana ni tshimbidze tshiga."
+
+msgid "Text draft saved. Attachments are not saved."
+msgstr "Mvetamveto ya maṅwalwa yo vhulungwa. Ṱhumetshedzo a dzo ngo vhulungwa."
+
+msgid "That code is incorrect. Check the code and try again."
+msgstr "Iyo khoudu a yo ngo luga. Ṱolani khoudu ni lingedze hafhu."
+
+msgid "The project team reviews the next steps."
+msgstr "Tshigwada tsha thandela tshi ṱola zwitepe zwi tevhelaho."
+
+msgid "The report is already being reviewed."
+msgstr "Muvhigo u khou ṱolwa kale."
+
+msgid "The reporting process"
+msgstr "Maitele a u vhiga"
+
+msgid "The right place."
+msgstr "Fhethu ho teaho."
+
+msgid "The useful details."
+msgstr "Zwidodombedzwa zwi thusaho."
+
+msgid "The whole process, explained"
+msgstr "Maitele oṱhe o ṱalutshedzwa"
+
+msgid "These are suggestions. You can support an existing issue or continue if yours is different."
+msgstr "Izwi ndi nyeletshedzo. Ni nga tikedza thaidzo yo no vhigwaho kana na bvela phanḓa arali yaṋu yo fhambana."
+
+msgid "This account is inactive. Contact the app administrator."
+msgstr "Iyi akhaunthu a i shumi. Kwamani mulanguli wa app."
+
+msgid "This code has expired or is no longer valid. Request a new code."
+msgstr "Tshifhinga tsha iyi khoudu tsho fhela kana a i tsha shuma. Humbelani khoudu ntswa."
+
+msgid "This file cannot be used. Choose another file."
+msgstr "Iyi faela a i shumisei. Khethani iṅwe faela."
+
+msgid "Title"
+msgstr "Ṱhoho"
+
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Ho humbelwa khoudu lunzhi. Lingedzani hafhu nga murahu ha awara nthihi."
+
+msgid "Traffic lights"
+msgstr "Dziroboto"
+
+msgid "Transport"
+msgstr "Vhuendi"
+
+msgid "Transport team"
+msgstr "Tshigwada tsha vhuendi"
+
+msgid "Try the first step"
+msgstr "Lingedzani tshitepe tsha u thoma"
+
+msgid "Type or paste your six-digit code."
+msgstr "Ṅwalani kana ni nambatedze khoudu yaṋu ya didzhithi dza rathi."
+
+msgid "Up to 10 MB"
+msgstr "U swika kha 10 MB"
+
+msgid "Up to 5 MB"
+msgstr "U swika kha 5 MB"
+
+msgid "Update history"
+msgstr "Ḓivhazwakale ya mvelaphanḓa"
+
+msgid "Updates for you"
+msgstr "Mafhungo maswa aṋu"
+
+msgid "Urgency"
+msgstr "U ṱavhanyisa"
+
+msgid "Use a South African number, for example 082 123 4567."
+msgstr "Shumisani nomboro ya Afrika Tshipembe, sa tsumbo 082 123 4567."
+
+msgid "Use at least 5 characters for the title."
+msgstr "Shumisani zwiga zwi sa fhasi ha 5 kha ṱhoho."
+
+msgid "Use my location"
+msgstr "Shumisani fhethu hune nda vha hone"
+
+msgid "Verification code"
+msgstr "Khoudu ya khwaṱhisedzo"
+
+msgid "Verify & sign in"
+msgstr "Khwaṱhisedzani ni dzhene"
+
+msgid "View My reports"
+msgstr "Vhonani Mivhigo yanga"
+
+msgid "View all reports"
+msgstr "Vhonani mivhigo yoṱhe"
+
+msgid "View progress"
+msgstr "Vhonani mvelaphanḓa"
+
+msgid "View report"
+msgstr "Vhonani muvhigo"
+
+msgid "View saved attachment"
+msgstr "Vhonani ṱhumetshedzo yo vhulungwaho"
+
+msgid "Voice note"
+msgstr "Mulaedza wa ipfi"
+
+msgid "Voice note attached"
+msgstr "Mulaedza wa ipfi wo ṱumetshedzwa"
+
+msgid "Voice note attached. Listen before sending."
+msgstr "Mulaedza wa ipfi wo ṱumetshedzwa. Thetshelesani musi ni sa athu rumela."
+
+msgid "Waiting for the first staff update."
+msgstr "Ho lindelwa mafhungo maswa a u thoma a vhashumi."
+
+msgid "Waste & refuse"
+msgstr "Malatwa na tshika"
+
+msgid "Waste & refuse team"
+msgstr "Tshigwada tsha malatwa na tshika"
+
+msgid "Water & sanitation"
+msgstr "Maḓi na vhuthathatshili"
+
+msgid "Water & sanitation team"
+msgstr "Tshigwada tsha maḓi na vhuthathatshili"
+
+msgid "We couldn’t find that report."
+msgstr "A ro ngo wana uyo muvhigo."
+
+msgid "Welcome back."
+msgstr "No ṱanganedzwa hafhu."
+
+msgid "Welcome to FixIt Jozi"
+msgstr "No ṱanganedzwa kha FixIt Jozi"
+
+msgid "Welcome to your neighbourhood."
+msgstr "No ṱanganedzwa vhupo haṋu."
+
+msgid "What happens to a draft?"
+msgstr "Hu itea mini kha mvetamveto?"
+
+msgid "What has changed?"
+msgstr "Ho shanduka mini?"
+
+msgid "What have you spotted?"
+msgstr "No vhona mini?"
+
+msgid "What if I lose my internet connection?"
+msgstr "Hu itea mini arali nda xelelwa nga vhukwamani ha inthanethe?"
+
+msgid "What if someone has already reported it?"
+msgstr "Hu itea mini arali muṅwe o no zwi vhiga?"
+
+msgid "What information is public?"
+msgstr "Ndi mafhungo afhio ane a vhonwa nga nnyi na nnyi?"
+
+msgid "What needs attention?"
+msgstr "Ndi mini tshi ṱoḓaho u sedzwa?"
+
+msgid "What was repaired?"
+msgstr "Ho lugiswa mini?"
+
+msgid "Where can I see my reports?"
+msgstr "Ndi nga vhona ngafhi mivhigo yanga?"
+
+msgid "Where did you spot it?"
+msgstr "No zwi vhona ngafhi?"
+
+msgid "Who can see my information?"
+msgstr "Ndi nnyi ane a nga vhona mafhungo anga?"
+
+msgid "Yes, it’s fixed"
+msgstr "Ee, yo lugiswa"
+
+msgid "You are offline. Reconnect before sending your report."
+msgstr "A no ngo ṱumana na inthanethe. Ṱumanani hafhu musi ni sa athu rumela muvhigo waṋu."
+
+msgid "You are signed in. Welcome to FixIt Jozi."
+msgstr "No dzhena. No ṱanganedzwa kha FixIt Jozi."
+
+msgid "You can explain the specific problem in the next step."
+msgstr "Ni nga ṱalutshedza thaidzo yo livhaho kha tshitepe tshi tevhelaho."
+
+msgid "You can move the pin if the problem is somewhere else."
+msgstr "Ni nga tshimbidza tshiga arali thaidzo i huṅwe fhethu."
+
+msgid "You confirmed this issue is fixed."
+msgstr "No khwaṱhisedza uri iyi thaidzo yo lugiswa."
+
+msgid "You have a saved text draft."
+msgstr "Ni na mvetamveto ya maṅwalwa yo vhulungwaho."
+
+msgid "You have been signed out."
+msgstr "No bviswa."
+
+msgid "Your Midrand."
+msgstr "Midrand yaṋu."
+
+msgid "Your code is valid for 5 minutes."
+msgstr "Khoudu yaṋu i shuma lwa mimunithi ya 5."
+
+msgid "Your development code is in the Django terminal. No SMS is sent."
+msgstr "Khoudu yaṋu ya u linga i kha theminaḽa ya Django. A hu rumelwi SMS."
+
+msgid "Your feedback is saved in the update history."
+msgstr "Muhumbulo waṋu wo vhulungwa kha ḓivhazwakale ya mvelaphanḓa."
+
+msgid "Your neighbourhood"
+msgstr "Vhupo haṋu"
+
+msgid "Your neighbourhood. Your voice."
+msgstr "Vhupo haṋu. Ipfi ḽaṋu."
+
+msgid "Your number stays private"
+msgstr "Nomboro yaṋu i dzula i tshiphiri"
+
+msgid "Your phone number stays private."
+msgstr "Nomboro yaṋu ya luṱingo i dzula i tshiphiri."
+
+msgid "Your privacy"
+msgstr "Tshiphiri tshaṋu"
+
+msgid "Your reference is"
+msgstr "Referentsi yaṋu ndi"
+
+msgid "Your report and attachments will be public. Your phone number stays private."
+msgstr "Muvhigo waṋu na ṱhumetshedzo zwi ḓo vhonwa nga nnyi na nnyi. Nomboro yaṋu ya luṱingo i dzula i tshiphiri."
+
+msgid "Your report changes were saved."
+msgstr "Tshanduko dza muvhigo waṋu dzo vhulungwa."
+
+msgid "Your report has been reopened."
+msgstr "Muvhigo waṋu wo vulwa hafhu."
+
+msgid "Your report is in. Thank you!"
+msgstr "Muvhigo waṋu wo ṱanganedzwa. Ri a livhuwa!"
+
+msgid "Your reports, all together."
+msgstr "Mivhigo yaṋu yoṱhe fhethu huthihi."
+
+msgid "Your reports. Every update. One place."
+msgstr "Mivhigo yaṋu. Mafhungo maswa oṱhe. Fhethu huthihi."
+
+msgid "Your saved photo is kept unless you choose a replacement."
+msgstr "Tshifanyiso tshaṋu tsho vhulungwaho tshi a dzula nga nnḓa ha musi ni tshi khetha tshiṅwe."
+
+msgid "Your saved voice note is kept unless you upload another."
+msgstr "Mulaedza waṋu wa ipfi wo vhulungwaho u a dzula nga nnḓa ha musi ni tshi dzhenisa muṅwe."
+
+msgid "Your selected report photo"
+msgstr "Tshifanyiso tsha muvhigo tshe na khetha"
+
+msgid "Your text draft saves on this device."
+msgstr "Mvetamveto yaṋu ya maṅwalwa i vhulungwa kha hetshi tshishumiswa."
+
+msgid "Your words work too."
+msgstr "Maipfi aṋu na one a a shuma."
+
+msgid "awaiting resolution"
+msgstr "ho lindelwa u tandululwa"
+
+msgid "community members supporting this report"
+msgstr "miraḓo ya tshitshavha i tikedzaho uyu muvhigo"
+
+msgid "for Midrand."
+msgstr "u itela Midrand."
+
+msgid "matching reports"
+msgstr "mivhigo i elanaho"
+
+msgid "metres away"
+msgstr "mithara u bva afha"
+
+msgid "open across Midrand"
+msgstr "yo vuleaho u mona na Midrand"
+
+msgid "open in your neighbourhood"
+msgstr "yo vuleaho vhupo haṋu"
+
+msgid "repairs for you to review"
+msgstr "mishumo ya u lugisa ine na tea u ṱola"
+
+msgid "reports have a location pin."
+msgstr "mivhigo i na tshiga tsha fhethu."
+
+msgid "resident-confirmed repairs"
+msgstr "mishumo ya u lugisa yo khwaṱhisedzwaho nga vhadzulapo"
+
+msgid "your open reports"
+msgstr "mivhigo yaṋu yo vuleaho"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Automatic"
+msgstr "Zwi itaho nga zwone"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Light"
+msgstr "Tshedza"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Dark"
+msgstr "Swiswi"

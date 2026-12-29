@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}{% load i18n static %}
+{% block body_class %}coj-admin-portal{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'administration/css/insights.css' %}"><link rel="stylesheet" href="{% static 'css/system-admin.css' %}">{% block admin_head %}{% endblock %}{% endblock %}
+{% block primary_navigation %}
+  <a href="{% url 'administration:dashboard' %}" {% if request.resolver_match.url_name == 'dashboard' %}aria-current="page"{% endif %}>Report queue</a>
+  <a href="{% url 'administration:departments' %}" {% if request.resolver_match.url_name == 'departments' %}aria-current="page"{% endif %}>Departments &amp; teams</a>
+  <a href="{% url 'administration:workers' %}" {% if request.resolver_match.url_name == 'workers' %}aria-current="page"{% endif %}>Workers</a>
+  <a href="{% url 'administration:geography' %}" {% if request.resolver_match.url_name == 'geography' %}aria-current="page"{% endif %}>Geographic insights</a>
+  <a href="{% url 'administration:analytics' %}" {% if request.resolver_match.url_name == 'analytics' %}aria-current="page"{% endif %}>Service-delivery analytics</a>
+  <a href="{% url 'administration:follow_ups' %}" {% if request.resolver_match.url_name == 'follow_ups' %}aria-current="page"{% endif %}>Follow-ups</a>
+  <a href="{% url 'administration:assets' %}" {% if request.resolver_match.url_name == 'assets' or request.resolver_match.url_name == 'asset_edit' %}aria-current="page"{% endif %}>Assets &amp; QR</a>
+  <a href="{% url 'accounts:password' %}">My account</a>
+  {% if is_platform_admin %}<a href="{% url 'platformadmin:dashboard' %}">System administration</a>{% endif %}
+{% endblock %}
+{% block workspace_header %}<div class="portal-context admin-context" data-portal="admin"><div class="container"><span>{% include 'core/_icon.html' with name='shield' %}COJ Administrator</span><p>Municipal service-delivery operations: reports, work allocation, field progress and follow-up.</p></div></div>{% endblock %}
+{% block mobile_navigation %}
+  <a href="{% url 'administration:dashboard' %}">{% include 'core/_icon.html' with name='reports' %}<span>Queue</span></a>
+  <a href="{% url 'administration:departments' %}">{% include 'core/_icon.html' with name='community' %}<span>Teams</span></a>
+  <a href="{% url 'administration:analytics' %}">{% include 'core/_icon.html' with name='chart' %}<span>Analytics</span></a>
+  <a href="{% url 'administration:assets' %}">{% include 'core/_icon.html' with name='pin' %}<span>Assets</span></a>
+  <a href="{% url 'accounts:password' %}">{% include 'core/_icon.html' with name='shield' %}<span>Account</span></a>
+  {% if is_platform_admin %}<a href="{% url 'platformadmin:dashboard' %}"><span>System</span></a>{% endif %}
+{% endblock %}

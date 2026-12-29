@@ -1,0 +1,6 @@
+{% extends 'platformadmin/base.html' %}
+{% block title %}Add user · People &amp; Access{% endblock %}
+{% block content %}<div class="sa-page">
+  <header class="sa-page-heading"><div><span class="sa-eyebrow">People &amp; Access / All users</span><h1>Add staff account</h1><p>Create a COJ Administrator or Worker account. Resident access remains phone-based; System Administrator membership uses the audited provisioning command.</p></div></header>
+  <section class="sa-card"><h2>Account details</h2><p class="sa-hint">The account holder will be asked to change the initial password at sign-in. Selecting COJ Administrator or Worker does not grant System Administrator access.</p><form method="post" class="stack-form">{% csrf_token %}{{ form.non_field_errors }}{% for field in form %}{% include 'core/_field.html' with field=field %}{% endfor %}<div class="sa-actions"><button class="button button-primary" type="submit">Create staff account</button><a class="button button-secondary" href="{% url 'platformadmin:accounts' %}">Cancel</a></div></form></section>
+</div>{% endblock %}

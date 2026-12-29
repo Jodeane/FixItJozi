@@ -1,0 +1,12 @@
+{% extends 'core/base.html' %}{% load i18n %}
+{% block primary_navigation %}
+  {% if is_system_admin %}<a href="{% url 'platformadmin:dashboard' %}">System administration</a>{% endif %}
+  <a href="{% url 'residents:home' %}" data-home-nav {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}>{% translate 'Home' %}</a>
+  <a href="{% url 'residents:home' %}#my-reports" data-personal-nav>{% translate 'My reports' %}</a>
+  <a href="{% url 'community' %}">{% translate 'Community' %}</a>
+  <a href="{% url 'pulse' %}">Jozi Pulse</a>
+{% endblock %}
+{% block mobile_navigation %}
+  {% if is_platform_admin %}<a href="{% url 'platformadmin:dashboard' %}"><span>Platform</span></a>{% endif %}
+{% endblock %}
+{% block workspace_header %}<div class="portal-context resident-context" data-portal="resident"><div class="container"><span>{% include 'core/_icon.html' with name='home' %}Resident portal</span><p>Report an issue. Follow the repair.</p></div></div>{% endblock %}

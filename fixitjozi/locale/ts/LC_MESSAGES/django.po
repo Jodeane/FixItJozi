@@ -1,0 +1,1248 @@
+# Draft translation: fluent-speaker review required.
+# Untranslated canonical messages are intentionally omitted.
+# Language nr identifies SOUTH AFRICAN isiNdebele; other codes follow ISO 639-1.
+msgid ""
+msgstr "Project-Id-Version: FixIt Jozi\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-10-24 00:00+0200\nPO-Revision-Date: 2026-10-24 00:00+0200\nLast-Translator: FixIt Jozi draft translation\nLanguage: ts\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-format
+msgid "%(count)s of 6 digits entered"
+msgstr "Ku nghenisiwile tidijiti ta %(count)s eka ta 6"
+
+msgid "(optional)"
+msgstr "(a swi bohi)"
+
+msgid "A few helpful details."
+msgstr "Vuxokoxoko byi nga ri byin'we byo pfuna."
+
+msgid "A few simple steps. A clearer picture."
+msgstr "Magoza ma nga ri mangani yo olova. Nhlamuselo leyi twalaka."
+
+msgid "A photo helps tell the story. You can add one now or continue without it."
+msgstr "Xifaniso xi pfuna ku hlamusela mhaka. U nga xi engetela sweswi kumbe u ya mahlweni handle ka xona."
+
+msgid "About this map"
+msgstr "Hi mepe lowu"
+
+msgid "About this project"
+msgstr "Hi phurojeke leyi"
+
+msgid "Account"
+msgstr "Akhawunti"
+
+msgid "Add a description, photo or voice note before continuing."
+msgstr "Engetela nhlamuselo, xifaniso kumbe rungula ra rito u nga si ya mahlweni."
+
+msgid "Add a description, photo or voice note so the issue can be understood."
+msgstr "Engetela nhlamuselo, xifaniso kumbe rungula ra rito leswaku xiphiqo xi twisiseka."
+
+msgid "Add a more specific issue"
+msgstr "Engetela xiphiqo xo kongoma"
+
+msgid "Add a photo"
+msgstr "Engetela xifaniso"
+
+msgid "Add a pin or choose a neighbourhood in Location to check for similar reports."
+msgstr "Engetela mfungho kumbe u hlawula ndhawu eka Ndhawu leswaku u kambela swiviko leswi fanaka."
+
+msgid "Add a voice note"
+msgstr "Engetela rungula ra rito"
+
+msgid "Add an address or place a pin at the issue. It does not have to be your current location."
+msgstr "Engetela adirese kumbe u veka mfungho laha ku nga na xiphiqo. A swi bohi leswaku ku va ndhawu leyi u nga eka yona sweswi."
+
+msgid "Add at least a description, a photo or a voice note."
+msgstr "Engetela kwalomu ka nhlamuselo, xifaniso kumbe rungula ra rito."
+
+msgid "Address"
+msgstr "Adirese"
+
+msgid "Address search is unavailable. Keep your typed address, use GPS or place a pin."
+msgstr "Ku lava adirese a ku kumeki. Hlayisa adirese leyi u yi tsaleke, tirhisa GPS kumbe u veka mfungho."
+
+msgid "Address search results"
+msgstr "Mivuyelo yo lava adirese"
+
+msgid "Administration"
+msgstr "Vufambisi"
+
+msgid "After photo"
+msgstr "Xifaniso endzhaku ko lunghisa"
+
+msgid "All Midrand areas"
+msgstr "Tindhawu hinkwato ta Midrand"
+
+msgid "All categories"
+msgstr "Swiyenge hinkwaswo"
+
+msgid "All reports"
+msgstr "Swiviko hinkwaswo"
+
+msgid "All statuses"
+msgstr "Swiyimo hinkwaswo"
+
+msgid "Already reported nearby?"
+msgstr "Se swi vikiwile ekusuhi?"
+
+msgid "Apply filters"
+msgstr "Tirhisa swisefo"
+
+msgid "Apply language"
+msgstr "Tirhisa ririmi"
+
+msgid "Around Midrand"
+msgstr "Etindhawini ta Midrand"
+
+msgid "Assign to me when work starts"
+msgstr "Nyikani mina loko ku sungula ku tirha"
+
+msgid "Assigned"
+msgstr "Xi averiwile"
+
+msgid "Awaiting resident confirmation"
+msgstr "Ku rindzeriwile ku tiyisisa ka mutshami"
+
+msgid "Awaiting resident confirmation."
+msgstr "Ku rindzeriwile ku tiyisisa ka mutshami."
+
+msgid "Awaiting resolution"
+msgstr "Ku rindzeriwile ku lulamisiwa"
+
+msgid "Back"
+msgstr "Endzhaku"
+
+msgid "Back online. Your report is ready when you are."
+msgstr "U hlanganisile nakambe. Xiviko xa wena xi lunghekile loko na wena u lunghekile."
+
+msgid "Back to home"
+msgstr "Tlhela eka pheji yo sungula"
+
+msgid "Before you get started"
+msgstr "Loko u nga si sungula"
+
+msgid "Before you report."
+msgstr "Loko u nga si vika."
+
+msgid "Better neighbourhoods."
+msgstr "Tindhawu to antswa."
+
+msgid "Category"
+msgstr "Xiyenge"
+
+msgid "Change phone number"
+msgstr "Cinca nomboro ya riqingho"
+
+msgid "Changing language reloads this page. Your text draft is kept; attach files again."
+msgstr "Ku cinca ririmi swi layicha pheji leyi nakambe. Mpfapfarhuto wa wena wa tsalwa wa hlayisiwa; namarheta tifayili nakambe."
+
+msgid "Check the sections above before submitting."
+msgstr "Kambela swiyenge leswi nga laha henhla u nga si rhumela."
+
+msgid "Check your report below. You can edit any section before sending."
+msgstr "Kambela xiviko xa wena laha hansi. U nga hlela xiyenge xin'wana ni xin'wana u nga si rhumela."
+
+msgid "Checking code…"
+msgstr "Ku kamberiwa khodi…"
+
+msgid "Checking for similar open reports…"
+msgstr "Ku kamberiwa swiviko leswi pfulekeke leswi fanaka…"
+
+msgid "Checking your code…"
+msgstr "Ku kamberiwa khodi ya wena…"
+
+msgid "Choose a JPEG, PNG or WebP photo."
+msgstr "Hlawula xifaniso xa JPEG, PNG kumbe WebP."
+
+msgid "Choose a category before continuing."
+msgstr "Hlawula xiyenge u nga si ya mahlweni."
+
+msgid "Choose a photo"
+msgstr "Hlawula xifaniso"
+
+msgid "Choose a photo smaller than 5 MB."
+msgstr "Hlawula xifaniso lexitsongo ku ri ni 5 MB."
+
+msgid "Choose a photo with fewer than 25 million pixels. Resize this image and try again."
+msgstr "Hlawula xifaniso lexi nga ni tiphikisele ta le hansi ka 25 wa timiliyoni. Hunguta xifaniso lexi u tlhela u ringeta."
+
+msgid "Choose a valid sign-in action."
+msgstr "Hlawula goza leri faneleke ro nghena."
+
+msgid "Choose a voice note smaller than 10 MB."
+msgstr "Hlawula rungula ra rito leritsongo ku ri ni 10 MB."
+
+msgid "Choose an address below to place the pin."
+msgstr "Hlawula adirese laha hansi leswaku u veka mfungho."
+
+msgid "Choose an audio file smaller than 10 MB."
+msgstr "Hlawula fayili ya mpfumawulo leyitsongo ku ri ni 10 MB."
+
+msgid "Choose an audio recording in WebM, Ogg, MP3, WAV or M4A format."
+msgstr "Hlawula mpfumawulo lowu rekhodiweke hi fomati ya WebM, Ogg, MP3, WAV kumbe M4A."
+
+msgid "Choose another file"
+msgstr "Hlawula fayili yin'wana"
+
+msgid "Choose one file for this field."
+msgstr "Hlawula fayili yin'we eka ndhawu leyi."
+
+msgid "Choose the category that best matches what you noticed."
+msgstr "Hlawula xiyenge lexi fambelanaka kahle ni leswi u swi voneke."
+
+msgid "Choose your language"
+msgstr "Hlawula ririmi ra wena"
+
+msgid "Clear filters"
+msgstr "Susa swisefo"
+
+msgid "Code delivery is unavailable. Please try again later or contact the app administrator."
+msgstr "Ku rhumela khodi a ku kumeki. Ringeta nakambe endzhaku kumbe u tihlanganisa ni mufambisi wa app."
+
+msgid "Code requested. It expires in 5 minutes."
+msgstr "Khodi yi komberiwile. Nkarhi wa yona wu hela hi timinete ta 5."
+
+msgid "Community"
+msgstr "Vaaki"
+
+msgid "Community overview"
+msgstr "Nkatsakanyo wa vaaki"
+
+msgid "Community report map"
+msgstr "Mepe wa swiviko swa vaaki"
+
+msgid "Community report totals"
+msgstr "Nhlayo ya swiviko swa vaaki"
+
+msgid "Community reports"
+msgstr "Swiviko swa vaaki"
+
+msgid "Community view"
+msgstr "Leswi voniwaka hi vaaki"
+
+msgid "Continue"
+msgstr "Yana mahlweni"
+
+msgid "Coordinates"
+msgstr "Tikhodineti"
+
+msgid "Copy link"
+msgstr "Kopa xihlanganisi"
+
+msgid "Create your first report"
+msgstr "Endla xiviko xa wena xo sungula"
+
+msgid "Current status"
+msgstr "Xiyimo xa sweswi"
+
+msgid "Describe the work completed. This explanation and photo will be public."
+msgstr "Hlamusela ntiro lowu hetiweke. Nhlamuselo leyi ni xifaniso swi ta voniwa hi mani na mani."
+
+msgid "Description"
+msgstr "Nhlamuselo"
+
+msgid "Details"
+msgstr "Vuxokoxoko"
+
+msgid "Discard draft"
+msgstr "Cukumeta mpfapfarhuto"
+
+msgid "Do I need a photo?"
+msgstr "Xana ndzi lava xifaniso?"
+
+msgid "Does it cost anything to report?"
+msgstr "Xana swa hakeriwa ku vika?"
+
+msgid "Download reference data"
+msgstr "Kopa datha ya rheferense"
+
+msgid "Download voice note"
+msgstr "Kopa rungula ra rito"
+
+msgid "Draft restored. Please reattach any photos or audio."
+msgstr "Mpfapfarhuto wu vuyisiwile. Namarheta swifaniso kumbe mpfumawulo nakambe."
+
+msgid "Draft storage is unavailable. Keep this page open."
+msgstr "Ku hlayisa mpfapfarhuto a ku kumeki. Tshika pheji leyi yi pfulekile."
+
+msgid "Drop your audio file here"
+msgstr "Veka fayili ya wena ya mpfumawulo laha"
+
+msgid "Drop your photo here"
+msgstr "Veka xifaniso xa wena laha"
+
+msgid "Edit"
+msgstr "Hlela"
+
+msgid "Edit your report"
+msgstr "Hlela xiviko xa wena"
+
+msgid "Electricity"
+msgstr "Gezi"
+
+msgid "Electricity team"
+msgstr "Ntlawa wa gezi"
+
+msgid "Enable motion"
+msgstr "Pfumelela ku famba"
+
+msgid "Enter a South African mobile number, for example 082 123 4567."
+msgstr "Nghenisa nomboro ya selifoni ya Afrika-Dzonga, ku fana na 082 123 4567."
+
+msgid "Enter a reference number"
+msgstr "Nghenisa nomboro ya rheferense"
+
+msgid "Enter all six digits before continuing."
+msgstr "Nghenisa tidijiti hinkwato ta tsevu u nga si ya mahlweni."
+
+msgid "Enter an address or add both location coordinates."
+msgstr "Nghenisa adirese kumbe tikhodineti hatimbirhi ta ndhawu."
+
+msgid "Enter an address or select the location coordinates."
+msgstr "Nghenisa adirese kumbe u hlawula tikhodineti ta ndhawu."
+
+msgid "Enter at least 3 characters of an address or landmark."
+msgstr "Nghenisa swihlawulekisi swa kwalomu ka 3 swa adirese kumbe mfungho wa ndhawu."
+
+msgid "Enter both coordinates, or leave both blank."
+msgstr "Nghenisa tikhodineti hatimbirhi, kumbe u tshika hatimbirhi ti nga ri na selo."
+
+msgid "Enter coordinates instead"
+msgstr "Nghenisa tikhodineti"
+
+msgid "Enter the six-digit code for"
+msgstr "Nghenisa khodi ya tidijiti ta tsevu ya"
+
+msgid "Enter the six-digit verification code."
+msgstr "Nghenisa khodi yo tiyisisa ya tidijiti ta tsevu."
+
+msgid "Enter your code"
+msgstr "Nghenisa khodi ya wena"
+
+msgid "Explore Jozi Pulse"
+msgstr "Kambela Jozi Pulse"
+
+msgid "Explore all reports"
+msgstr "Kambela swiviko hinkwaswo"
+
+msgid "Explore community reports"
+msgstr "Kambela swiviko swa vaaki"
+
+msgid "Explore the map"
+msgstr "Kambela mepe"
+
+msgid "FOLLOW"
+msgstr "LANDZELA"
+
+msgid "Files are sent when you submit the form."
+msgstr "Tifayili ti rhumeriwa loko u rhumela fomo."
+
+msgid "Filter your reports"
+msgstr "Sefa swiviko swa wena"
+
+msgid "Find a report"
+msgstr "Kuma xiviko"
+
+msgid "Find address on map"
+msgstr "Kuma adirese eka mepe"
+
+msgid "Find by reference"
+msgstr "Lava hi rheferense"
+
+msgid "Find report"
+msgstr "Kuma xiviko"
+
+msgid "Finding your location…"
+msgstr "Ku laviwa ndhawu leyi u nga eka yona…"
+
+msgid "Following up"
+msgstr "Ku landzelerisa"
+
+msgid "For the place we call home"
+msgstr "Eka ndhawu leyi hi yi vitanaka kaya"
+
+msgid "Gas"
+msgstr "Gasi"
+
+msgid "General services team"
+msgstr "Ntlawa wa vukorhokeri byo angarhela"
+
+msgid "Give your report a short title and tell us anything the photo does not show."
+msgstr "Nyika xiviko xa wena nhlokomhaka yo koma u hi hlamusela leswi xifaniso xi nga swi kombisiki."
+
+msgid "Give your report a title of at least 5 characters."
+msgstr "Nyika xiviko xa wena nhlokomhaka leyi nga ni swihlawulekisi swa kwalomu ka 5."
+
+msgid "Go to home"
+msgstr "Yana eka pheji yo sungula"
+
+msgid "Good neighbours."
+msgstr "Vaakelani lavanene."
+
+msgid "Has this issue been fixed?"
+msgstr "Xana xiphiqo lexi xi lulamisiwile?"
+
+msgid "Have a reference? Look up its latest progress here."
+msgstr "U na rheferense? Languta nhluvuko wa yona wa sweswinyana laha."
+
+msgid "Help"
+msgstr "Mpfuno"
+
+msgid "Help & privacy"
+msgstr "Mpfuno ni xihundla"
+
+msgid "Hide map"
+msgstr "Fihla mepe"
+
+msgid "High"
+msgstr "Ehenhla"
+
+msgid "Home"
+msgstr "Ekaya"
+
+msgid "How do I report an issue?"
+msgstr "Xana ndzi vika xiphiqo hi ndlela yihi?"
+
+msgid "How does sign-in work?"
+msgstr "Xana ku nghena swi tirha hi ndlela yihi?"
+
+msgid "How it works"
+msgstr "Ndlela leyi swi tirhaka ha yona"
+
+msgid "In progress"
+msgstr "Ku le ku tirhiweni"
+
+msgid "Is FixIt Jozi the municipality?"
+msgstr "Xana FixIt Jozi i masipala?"
+
+msgid "Issue categories"
+msgstr "Swiyenge swa swiphiqo"
+
+msgid "Issue details"
+msgstr "Vuxokoxoko bya xiphiqo"
+
+msgid "Issue, street or reference"
+msgstr "Xiphiqo, xitarata kumbe rheferense"
+
+msgid "Just browsing? Explore reports"
+msgstr "Wo tilangutela? Kambela swiviko"
+
+msgid "Keep faces, number plates and private information out of your photo."
+msgstr "U nga nghenisi swikandza, tinomboro ta timovha ni vuxokoxoko bya xihundla eka xifaniso xa wena."
+
+msgid "Keep the description under 5,000 characters."
+msgstr "Nhlamuselo yi fanele yi va ni swihlawulekisi swa le hansi ka 5,000."
+
+msgid "Keep track of your reports"
+msgstr "Landzelela swiviko swa wena"
+
+msgid "Know what happens next."
+msgstr "Tiva leswi landzelaka."
+
+msgid "Language"
+msgstr "Ririmi"
+
+msgid "Latitude"
+msgstr "Lathitudi"
+
+msgid "Latitude must be between -90 and 90."
+msgstr "Lathitudi yi fanele yi va exikarhini ka -90 na 90."
+
+msgid "Link copied"
+msgstr "Xihlanganisi xi kopiwile"
+
+msgid "Local testing: your code appears in the server terminal."
+msgstr "Ku kambela ka laha: khodi ya wena yi humelela eka theminali ya sevha."
+
+msgid "Location"
+msgstr "Ndhawu"
+
+msgid "Location is unavailable. Enter an address or coordinates instead."
+msgstr "Ndhawu a yi kumeki. Nghenisa adirese kumbe tikhodineti."
+
+msgid "Location pin added. You can adjust it on the map."
+msgstr "Mfungho wa ndhawu wu engeteriwile. U nga wu fambisa eka mepe."
+
+msgid "Logged"
+msgstr "Xi hlayisiwile"
+
+msgid "Logged: your report has been saved."
+msgstr "Xi hlayisiwile: xiviko xa wena xi hlayisiwile."
+
+msgid "Longitude"
+msgstr "Longitudi"
+
+msgid "Longitude must be between -180 and 180."
+msgstr "Longitudi yi fanele yi va exikarhini ka -180 na 180."
+
+msgid "Looking good. Ready to send?"
+msgstr "Swi languteka kahle. U lunghekele ku rhumela?"
+
+msgid "Low"
+msgstr "Ehansi"
+
+msgid "Low: routine maintenance. Medium: disrupting daily use. High: a serious hazard."
+msgstr "Ehansi: ku lunghisa ka ntolovelo. Exikarhini: swi kavanyeta ku tirhisiwa ka siku na siku. Ehenhla: khombo lerikulu."
+
+msgid "Map of Midrand reports"
+msgstr "Mepe wa swiviko swa Midrand"
+
+msgid "Marked resolved"
+msgstr "Xi funghiwile leswaku xi lulamisiwile"
+
+msgid "Medium"
+msgstr "Exikarhini"
+
+msgid "Meet Jozi Pulse"
+msgstr "Tiva Jozi Pulse"
+
+msgid "Midrand neighbourhood"
+msgstr "Ndhawu ya Midrand"
+
+msgid "Midrand neighbourhoods"
+msgstr "Tindhawu ta Midrand"
+
+msgid "Mobile number"
+msgstr "Nomboro ya selifoni"
+
+msgid "More questions, answered"
+msgstr "Tinhlamulo ta swivutiso swin'wana"
+
+msgid "More specific issue"
+msgstr "Xiphiqo xo kongoma"
+
+msgid "Most supported"
+msgstr "Lexi seketeriweke ngopfu"
+
+msgid "My reports"
+msgstr "Swiviko swa mina"
+
+msgid "Nearby reports could not load. You can continue reporting or browse Jozi Pulse."
+msgstr "Swiviko swa le kusuhi a swi pfulekanga. U nga ya mahlweni u vika kumbe u languta Jozi Pulse."
+
+msgid "Neighbourhood"
+msgstr "Ndhawu ya le kaya"
+
+msgid "New report"
+msgstr "Xiviko lexintshwa"
+
+msgid "Newest first"
+msgstr "Leswintshwa ku sungula"
+
+msgid "Next"
+msgstr "Lexi landzelaka"
+
+msgid "No matching open reports found. You can continue with yours."
+msgstr "Ku hava swiviko leswi pfulekeke leswi fanaka leswi kumiweke. U nga ya mahlweni ni xa wena."
+
+msgid "No matching options."
+msgstr "Ku hava leswi fambelanaka."
+
+msgid "No nearby matches. Keep your address or place a pin yourself."
+msgstr "Ku hava leswi fambelanaka ekusuhi. Hlayisa adirese ya wena kumbe u veka mfungho hi wexe."
+
+msgid "No original photo. See the report description above."
+msgstr "Ku hava xifaniso xo sungula. Vona nhlamuselo ya xiviko laha henhla."
+
+msgid "No reports in this area yet."
+msgstr "Ku hava swiviko endhawini leyi sweswi."
+
+msgid "No reports in this queue."
+msgstr "Ku hava swiviko eka nxaxamelo lowu."
+
+msgid "No reports in this view."
+msgstr "Ku hava swiviko eka leswi u swi langutaka."
+
+msgid "No reports match your filters."
+msgstr "Ku hava swiviko leswi fambelanaka ni swisefo swa wena."
+
+msgid "No reports yet."
+msgstr "Ku hava swiviko sweswi."
+
+msgid "Not added"
+msgstr "A swi engeteriwanga"
+
+msgid "Oldest first"
+msgstr "Swa khale ku sungula"
+
+msgid "One file"
+msgstr "Fayili yin'we"
+
+msgid "One simple place to report an issue and follow what happens next."
+msgstr "Ndhawu yin'we yo olova yo vika xiphiqo ni ku landzelela leswi humelelaka endzhaku."
+
+msgid "Open"
+msgstr "Xi pfulekile"
+
+msgid "Open map"
+msgstr "Pfula mepe"
+
+msgid "Original report evidence"
+msgstr "Vumbhoni bya xiviko xo sungula"
+
+msgid "Page"
+msgstr "Pheji"
+
+msgid "Parks"
+msgstr "Tiphaka"
+
+msgid "Parks team"
+msgstr "Ntlawa wa tiphaka"
+
+msgid "Pause motion"
+msgstr "Yimisa ku famba"
+
+msgid "Photo"
+msgstr "Xifaniso"
+
+msgid "Photo & voice note"
+msgstr "Xifaniso ni rungula ra rito"
+
+msgid "Photo attached"
+msgstr "Xifaniso xi namarhetiwile"
+
+msgid "Photos: JPEG, PNG or WebP, up to 5 MB."
+msgstr "Swifaniso: JPEG, PNG kumbe WebP, ku fika eka 5 MB."
+
+msgid "Please check the highlighted fields."
+msgstr "Kambela tindhawu leti kombisiweke."
+
+msgid "Please select any attachments again."
+msgstr "Hlawula swiengetelo nakambe."
+
+msgid "Please wait 60 seconds before requesting another code."
+msgstr "Yima tisekene ta 60 u nga si kombela khodi yin'wana."
+
+msgid "Post a status update"
+msgstr "Rhumela vuxokoxoko bya xiyimo"
+
+msgid "Prefer to leave a voice note?"
+msgstr "U tsakela ku siya rungula ra rito?"
+
+msgid "Previous"
+msgstr "Lexi hundzeke"
+
+msgid "Privacy information"
+msgstr "Vuxokoxoko bya xihundla"
+
+msgid "Project team"
+msgstr "Ntlawa wa phurojeke"
+
+msgid "Proof of Repair"
+msgstr "Vumbhoni bya ku lunghisa"
+
+msgid "Provide both latitude and longitude, or leave both blank."
+msgstr "Nghenisa lathitudi na longitudi, kumbe u tshika havumbirhi swi nga ri na selo."
+
+msgid "Public update note"
+msgstr "Rungula ra nhluvuko leri voniwaka hi mani na mani"
+
+msgid "Put it on the map."
+msgstr "Swi veke eka mepe."
+
+msgid "REPORT"
+msgstr "VIKA"
+
+msgid "Ready to send"
+msgstr "Swi lunghekele ku rhumeriwa"
+
+msgid "Record a voice note"
+msgstr "Rekhoda rungula ra rito"
+
+msgid "Record the completed repair"
+msgstr "Rekhoda ku lunghisa loku hetiweke"
+
+msgid "Recorded repair evidence"
+msgstr "Vumbhoni bya ku lunghisa byi rekhodiwile"
+
+msgid "Recorded repair evidence."
+msgstr "Vumbhoni bya ku lunghisa byi rekhodiwile."
+
+msgid "Recording is unavailable. Upload audio or type a description."
+msgstr "Ku rekhoda a ku kumeki. Nghenisa mpfumawulo kumbe tsala nhlamuselo."
+
+msgid "Recording… Tap Stop when you are done."
+msgstr "Ku le ku rekhodiweni… Khoma Yimisa loko u hetile."
+
+msgid "Reduced motion enabled"
+msgstr "Ku hunguta ku famba ku pfumeleriwile"
+
+msgid "Reference number"
+msgstr "Nomboro ya rheferense"
+
+msgid "Refresh reports"
+msgstr "Pfuxeta swiviko"
+
+msgid "Remove selected file"
+msgstr "Susa fayili leyi hlawuriweke"
+
+msgid "Reopened for further work"
+msgstr "Xi pfuriwile nakambe leswaku ku ya mahlweni ku tirhiwa"
+
+msgid "Repair evidence"
+msgstr "Vumbhoni bya ku lunghisa"
+
+msgid "Repair evidence recorded"
+msgstr "Vumbhoni bya ku lunghisa byi rekhodiwile"
+
+msgid "Repair photo recorded by project staff"
+msgstr "Xifaniso xa ku lunghisa lexi rekhodiweke hi vatirhi va phurojeke"
+
+msgid "Report"
+msgstr "Xiviko"
+
+msgid "Report an issue"
+msgstr "Vika xiphiqo"
+
+msgid "Report another issue"
+msgstr "Vika xiphiqo xin'wana"
+
+msgid "Report progress"
+msgstr "Nhluvuko wa xiviko"
+
+msgid "Report queue"
+msgstr "Nxaxamelo wa swiviko"
+
+msgid "Report received"
+msgstr "Xiviko xi amukeriwile"
+
+msgid "Report steps"
+msgstr "Magoza yo vika"
+
+msgid "Report what needs attention"
+msgstr "Vika leswi lavaka ku tekeriwa enhlokweni"
+
+msgid "Reporting"
+msgstr "Ku vika"
+
+msgid "Reports are saved in FixIt Jozi and are not automatically sent to the City."
+msgstr "Swiviko swi hlayisiwa eka FixIt Jozi naswona a swi rhumeriwi eDorobeni hi swoxe."
+
+msgid "Reports by category"
+msgstr "Swiviko hi swiyenge"
+
+msgid "Reports submitted"
+msgstr "Swiviko leswi rhumeriweke"
+
+msgid "Request a new code in this browser first."
+msgstr "Rhanga u kombela khodi leyintshwa eka burawuza leyi."
+
+msgid "Request another code"
+msgstr "Kombela khodi yin'wana"
+
+msgid "Requesting code…"
+msgstr "Ku komberiwa khodi…"
+
+msgid "Required unless you add a location pin or coordinates."
+msgstr "Swa boha handle ka loko u engetela mfungho wa ndhawu kumbe tikhodineti."
+
+msgid "Resident confirmed"
+msgstr "Mutshami u tiyisisile"
+
+msgid "Resident confirmed this repair."
+msgstr "Mutshami u tiyisisile ku lunghisiwa loku."
+
+msgid "Resident feedback"
+msgstr "Mavonelo ya mutshami"
+
+msgid "Resolved"
+msgstr "Xi lulamisiwile"
+
+msgid "Responsible project team"
+msgstr "Ntlawa wa phurojeke lowu nga na vutihlamuleri"
+
+msgid "Responsible staff"
+msgstr "Vatirhi lava nga na vutihlamuleri"
+
+msgid "Responsible staff member"
+msgstr "Mutirhi loyi a nga na vutihlamuleri"
+
+msgid "Restore saved draft"
+msgstr "Vuyisa mpfapfarhuto lowu hlayisiweke"
+
+msgid "Review"
+msgstr "Kambela"
+
+msgid "Roads"
+msgstr "Mapatu"
+
+msgid "Roads & traffic team"
+msgstr "Ntlawa wa mapatu ni swifambo"
+
+msgid "SPOT"
+msgstr "VONA"
+
+msgid "Save changes"
+msgstr "Hlayisa ku cinca"
+
+msgid "Save neighbourhood"
+msgstr "Hlayisa ndhawu ya le kaya"
+
+msgid "Save repair evidence"
+msgstr "Hlayisa vumbhoni bya ku lunghisa"
+
+msgid "Save text draft & exit"
+msgstr "Hlayisa mpfapfarhuto wa tsalwa kutani u huma"
+
+msgid "Save update"
+msgstr "Hlayisa vuxokoxoko byintshwa"
+
+msgid "Saved attachment"
+msgstr "Xiengetelo lexi hlayisiweke"
+
+msgid "Saved draft discarded."
+msgstr "Mpfapfarhuto lowu hlayisiweke wu cukumetiwile."
+
+msgid "Saved with your reference number."
+msgstr "Swi hlayisiwile ni nomboro ya wena ya rheferense."
+
+msgid "Saving your support…"
+msgstr "Ku hlayisiwa nseketelo wa wena…"
+
+msgid "Search"
+msgstr "Lava"
+
+msgid "Search by issue, place or reference"
+msgstr "Lava hi xiphiqo, ndhawu kumbe rheferense"
+
+msgid "Search community reports"
+msgstr "Lava swiviko swa vaaki"
+
+msgid "Search languages"
+msgstr "Lava tindzimi"
+
+msgid "Search reports"
+msgstr "Lava swiviko"
+
+msgid "Searching around Midrand…"
+msgstr "Ku laviwa etindhawini ta Midrand…"
+
+msgid "See a problem."
+msgstr "Vona xiphiqo."
+
+msgid "See what is happening nearby."
+msgstr "Vona leswi humelelaka ekusuhi."
+
+msgid "See your neighbourhood on the map."
+msgstr "Vona ndhawu ya le kaya eka mepe."
+
+msgid "Select a team"
+msgstr "Hlawula ntlawa"
+
+msgid "Select an option"
+msgstr "Hlawula xin'we"
+
+msgid "Select audio file"
+msgstr "Hlawula fayili ya mpfumawulo"
+
+msgid "Select photo"
+msgstr "Hlawula xifaniso"
+
+msgid "Select the issue location"
+msgstr "Hlawula ndhawu ya xiphiqo"
+
+msgid "Send report"
+msgstr "Rhumela xiviko"
+
+msgid "Sending your report…"
+msgstr "Ku rhumeriwa xiviko xa wena…"
+
+msgid "Share on WhatsApp"
+msgstr "Avelana eka WhatsApp"
+
+msgid "Show map"
+msgstr "Kombisa mepe"
+
+msgid "Show me how it works"
+msgstr "Ndzikombise ndlela leyi swi tirhaka ha yona"
+
+msgid "Show on map"
+msgstr "Kombisa eka mepe"
+
+msgid "Show us what you spotted."
+msgstr "Hi kombise leswi u swi voneke."
+
+msgid "Show what you see."
+msgstr "Kombisa leswi u swi vonaka."
+
+msgid "Sign in"
+msgstr "Nghena"
+
+msgid "Sign in to support"
+msgstr "Nghena leswaku u seketela"
+
+msgid "Sign in with a code"
+msgstr "Nghena hi khodi"
+
+msgid "Sign in with your mobile number. No password to remember."
+msgstr "Nghena hi nomboro ya wena ya selifoni. Ku hava phasiwedi yo yi tsundzuka."
+
+msgid "Sign out"
+msgstr "Huma"
+
+msgid "Similar category in your chosen neighbourhood; distance unknown."
+msgstr "Xiyenge lexi fanaka endhawini leyi u yi hlawuleke; mpfhuka a wu tiviwi."
+
+msgid "Six digits entered. Choose Verify to continue."
+msgstr "Tidijiti ta tsevu ti nghenisiwile. Hlawula Tiyisisa leswaku u ya mahlweni."
+
+msgid "Skip to content"
+msgstr "Tlulela eka leswi nga endzeni"
+
+msgid "Someone may have spotted it too."
+msgstr "Un'wana a nga ha va a swi vonile na yena."
+
+msgid "Something needs attention? Start here."
+msgstr "Ku na leswi lavaka ku tekeriwa enhlokweni? Sungula laha."
+
+msgid "Sort by"
+msgstr "Hlela hi"
+
+msgid "Staff sign in"
+msgstr "Ku nghena ka vatirhi"
+
+msgid "Staff workspace"
+msgstr "Ndhawu yo tirhela ya vatirhi"
+
+msgid "Start a new report and try again."
+msgstr "Sungula xiviko lexintshwa u tlhela u ringeta."
+
+msgid "Start a report"
+msgstr "Sungula xiviko"
+
+msgid "Status"
+msgstr "Xiyimo"
+
+msgid "Still a problem? Change your response"
+msgstr "Xa ha ri xiphiqo? Cinca nhlamulo ya wena"
+
+msgid "Still needs attention"
+msgstr "Swa ha lava ku tekeriwa enhlokweni"
+
+msgid "Stop recording"
+msgstr "Yimisa ku rekhoda"
+
+msgid "Stop your voice recording before continuing."
+msgstr "Yimisa ku rekhoda rito ra wena u nga si ya mahlweni."
+
+msgid "Street address or landmark"
+msgstr "Adirese ya xitarata kumbe mfungho wa ndhawu"
+
+msgid "Support & open this report"
+msgstr "Seketela u tlhela u pfula xiviko lexi"
+
+msgid "Support this report"
+msgstr "Seketela xiviko lexi"
+
+msgid "Support your community"
+msgstr "Seketela vaaki va le kaya"
+
+msgid "Supported"
+msgstr "Xi seketeriwile"
+
+msgid "Take a look"
+msgstr "Languta"
+
+msgid "Tap the map to place or move the pin."
+msgstr "Khoma mepe leswaku u veka kumbe u fambisa mfungho."
+
+msgid "Text draft saved. Attachments are not saved."
+msgstr "Mpfapfarhuto wa tsalwa wu hlayisiwile. Swiengetelo a swi hlayisiwanga."
+
+msgid "That code is incorrect. Check the code and try again."
+msgstr "Khodi yoleyo a yi lulamanga. Kambela khodi u tlhela u ringeta."
+
+msgid "The project team reviews the next steps."
+msgstr "Ntlawa wa phurojeke wu kambela magoza lama landzelaka."
+
+msgid "The report is already being reviewed."
+msgstr "Xiviko se xa kamberiwa."
+
+msgid "The reporting process"
+msgstr "Endlelo ro vika"
+
+msgid "The right place."
+msgstr "Ndhawu leyi faneleke."
+
+msgid "The useful details."
+msgstr "Vuxokoxoko byo pfuna."
+
+msgid "The whole process, explained"
+msgstr "Endlelo hinkwaro ri hlamuseriwile"
+
+msgid "These are suggestions. You can support an existing issue or continue if yours is different."
+msgstr "Leswi i swiringanyeto. U nga seketela xiphiqo lexi se xi vikiweke kumbe u ya mahlweni loko xa wena xi hambanile."
+
+msgid "This account is inactive. Contact the app administrator."
+msgstr "Akhawunti leyi a yi tirhi. Tihlanganise ni mufambisi wa app."
+
+msgid "This code has expired or is no longer valid. Request a new code."
+msgstr "Nkarhi wa khodi leyi wu herile kumbe a ya ha tirhi. Kombela khodi leyintshwa."
+
+msgid "This file cannot be used. Choose another file."
+msgstr "Fayili leyi a yi tirhisiwi. Hlawula fayili yin'wana."
+
+msgid "Title"
+msgstr "Nhlokomhaka"
+
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Ku komberiwile tikhodi to tala. Ringeta nakambe endzhaku ka awara yin'we."
+
+msgid "Traffic lights"
+msgstr "Tiroboto"
+
+msgid "Transport"
+msgstr "Vutleketli"
+
+msgid "Transport team"
+msgstr "Ntlawa wa vutleketli"
+
+msgid "Try the first step"
+msgstr "Ringeta goza ro sungula"
+
+msgid "Type or paste your six-digit code."
+msgstr "Tsala kumbe u namarheta khodi ya wena ya tidijiti ta tsevu."
+
+msgid "Up to 10 MB"
+msgstr "Ku fika eka 10 MB"
+
+msgid "Up to 5 MB"
+msgstr "Ku fika eka 5 MB"
+
+msgid "Update history"
+msgstr "Matimu ya vuxokoxoko byintshwa"
+
+msgid "Updates for you"
+msgstr "Vuxokoxoko byintshwa bya wena"
+
+msgid "Urgency"
+msgstr "Xihatla"
+
+msgid "Use a South African number, for example 082 123 4567."
+msgstr "Tirhisa nomboro ya Afrika-Dzonga, ku fana na 082 123 4567."
+
+msgid "Use at least 5 characters for the title."
+msgstr "Tirhisa swihlawulekisi swa kwalomu ka 5 eka nhlokomhaka."
+
+msgid "Use my location"
+msgstr "Tirhisa ndhawu leyi ndzi nga eka yona"
+
+msgid "Verification code"
+msgstr "Khodi yo tiyisisa"
+
+msgid "Verify & sign in"
+msgstr "Tiyisisa kutani u nghena"
+
+msgid "View My reports"
+msgstr "Vona Swiviko swa mina"
+
+msgid "View all reports"
+msgstr "Vona swiviko hinkwaswo"
+
+msgid "View progress"
+msgstr "Vona nhluvuko"
+
+msgid "View report"
+msgstr "Vona xiviko"
+
+msgid "View saved attachment"
+msgstr "Vona xiengetelo lexi hlayisiweke"
+
+msgid "Voice note"
+msgstr "Rungula ra rito"
+
+msgid "Voice note attached"
+msgstr "Rungula ra rito ri namarhetiwile"
+
+msgid "Voice note attached. Listen before sending."
+msgstr "Rungula ra rito ri namarhetiwile. Yingisela u nga si rhumela."
+
+msgid "Waiting for the first staff update."
+msgstr "Ku rindzeriwile vuxokoxoko byintshwa byo sungula bya vatirhi."
+
+msgid "Waste & refuse"
+msgstr "Mathyaka ni thyaka"
+
+msgid "Waste & refuse team"
+msgstr "Ntlawa wa mathyaka ni thyaka"
+
+msgid "Water & sanitation"
+msgstr "Mati ni nkululo"
+
+msgid "Water & sanitation team"
+msgstr "Ntlawa wa mati ni nkululo"
+
+msgid "We couldn’t find that report."
+msgstr "A hi xi kumanga xiviko xexo."
+
+msgid "Welcome back."
+msgstr "Ha ku amukela nakambe."
+
+msgid "Welcome to FixIt Jozi"
+msgstr "Ha ku amukela eka FixIt Jozi"
+
+msgid "Welcome to your neighbourhood."
+msgstr "Ha ku amukela endhawini ya le kaya."
+
+msgid "What happens to a draft?"
+msgstr "Ku humelela yini eka mpfapfarhuto?"
+
+msgid "What has changed?"
+msgstr "Ku cincile yini?"
+
+msgid "What have you spotted?"
+msgstr "U vone yini?"
+
+msgid "What if I lose my internet connection?"
+msgstr "Ku humelela yini loko ndzi lahlekeriwa hi vuhlanganisi bya inthanete?"
+
+msgid "What if someone has already reported it?"
+msgstr "Ku humelela yini loko un'wana se a swi vikile?"
+
+msgid "What information is public?"
+msgstr "Hi byihi vuxokoxoko byi voniwaka hi mani na mani?"
+
+msgid "What needs attention?"
+msgstr "I yini lexi lavaka ku tekeriwa enhlokweni?"
+
+msgid "What was repaired?"
+msgstr "Ku lunghisiwile yini?"
+
+msgid "Where can I see my reports?"
+msgstr "Xana ndzi nga swi vona kwihi swiviko swa mina?"
+
+msgid "Where did you spot it?"
+msgstr "U swi vone kwihi?"
+
+msgid "Who can see my information?"
+msgstr "I mani loyi a nga vonaka vuxokoxoko bya mina?"
+
+msgid "Yes, it’s fixed"
+msgstr "Ina, swi lulamisiwile"
+
+msgid "You are offline. Reconnect before sending your report."
+msgstr "A wu hlangananga ni inthanete. Hlanganisa nakambe u nga si rhumela xiviko xa wena."
+
+msgid "You are signed in. Welcome to FixIt Jozi."
+msgstr "U nghenile. Ha ku amukela eka FixIt Jozi."
+
+msgid "You can explain the specific problem in the next step."
+msgstr "U nga hlamusela xiphiqo xo kongoma eka goza leri landzelaka."
+
+msgid "You can move the pin if the problem is somewhere else."
+msgstr "U nga fambisa mfungho loko xiphiqo xi ri endhawini yin'wana."
+
+msgid "You confirmed this issue is fixed."
+msgstr "U tiyisisile leswaku xiphiqo lexi xi lulamisiwile."
+
+msgid "You have a saved text draft."
+msgstr "U na mpfapfarhuto wa tsalwa lowu hlayisiweke."
+
+msgid "You have been signed out."
+msgstr "U humesiwile."
+
+msgid "Your Midrand."
+msgstr "Midrand ya wena."
+
+msgid "Your code is valid for 5 minutes."
+msgstr "Khodi ya wena yi tirha timinete ta 5."
+
+msgid "Your development code is in the Django terminal. No SMS is sent."
+msgstr "Khodi ya wena yo kambela yi le ka theminali ya Django. Ku hava SMS leyi rhumeriwaka."
+
+msgid "Your feedback is saved in the update history."
+msgstr "Mavonelo ya wena ya hlayisiwile eka matimu ya vuxokoxoko byintshwa."
+
+msgid "Your neighbourhood"
+msgstr "Ndhawu ya le kaya"
+
+msgid "Your neighbourhood. Your voice."
+msgstr "Ndhawu ya le kaya. Rito ra wena."
+
+msgid "Your number stays private"
+msgstr "Nomboro ya wena yi tshamela ku va xihundla"
+
+msgid "Your phone number stays private."
+msgstr "Nomboro ya wena ya riqingho yi tshamela ku va xihundla."
+
+msgid "Your privacy"
+msgstr "Xihundla xa wena"
+
+msgid "Your reference is"
+msgstr "Rheferense ya wena i"
+
+msgid "Your report and attachments will be public. Your phone number stays private."
+msgstr "Xiviko xa wena ni swiengetelo swi ta voniwa hi mani na mani. Nomboro ya wena ya riqingho yi tshamela ku va xihundla."
+
+msgid "Your report changes were saved."
+msgstr "Ku cinca ka xiviko xa wena ku hlayisiwile."
+
+msgid "Your report has been reopened."
+msgstr "Xiviko xa wena xi pfuriwile nakambe."
+
+msgid "Your report is in. Thank you!"
+msgstr "Xiviko xa wena xi amukeriwile. Ha khensa!"
+
+msgid "Your reports, all together."
+msgstr "Swiviko swa wena, hinkwato swin'we."
+
+msgid "Your reports. Every update. One place."
+msgstr "Swiviko swa wena. Vuxokoxoko byintshwa hinkwabyo. Ndhawu yin'we."
+
+msgid "Your saved photo is kept unless you choose a replacement."
+msgstr "Xifaniso xa wena lexi hlayisiweke xa sala handle ka loko u hlawula xin'wana."
+
+msgid "Your saved voice note is kept unless you upload another."
+msgstr "Rungula ra wena ra rito leri hlayisiweke ra sala handle ka loko u nghenisa rin'wana."
+
+msgid "Your selected report photo"
+msgstr "Xifaniso xa xiviko lexi u xi hlawuleke"
+
+msgid "Your text draft saves on this device."
+msgstr "Mpfapfarhuto wa wena wa tsalwa wu hlayisiwa eka xitirhisiwa lexi."
+
+msgid "Your words work too."
+msgstr "Marito ya wena na wona ya tirha."
+
+msgid "awaiting resolution"
+msgstr "ku rindzeriwile ku lulamisiwa"
+
+msgid "community members supporting this report"
+msgstr "swirho swa vaaki leswi seketelaka xiviko lexi"
+
+msgid "for Midrand."
+msgstr "eka Midrand."
+
+msgid "matching reports"
+msgstr "swiviko leswi fambelanaka"
+
+msgid "metres away"
+msgstr "timitara ku suka laha"
+
+msgid "open across Midrand"
+msgstr "leswi pfulekeke eMidrand hinkwaro"
+
+msgid "open in your neighbourhood"
+msgstr "leswi pfulekeke endhawini ya le kaya"
+
+msgid "repairs for you to review"
+msgstr "ku lunghisa loku u faneleke u ku kambela"
+
+msgid "reports have a location pin."
+msgstr "swiviko swi na mfungho wa ndhawu."
+
+msgid "resident-confirmed repairs"
+msgstr "ku lunghisa loku tiyisisiweke hi vatshami"
+
+msgid "your open reports"
+msgstr "swiviko swa wena leswi pfulekeke"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Automatic"
+msgstr "Hi yoxe"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Light"
+msgstr "Ku vonakala"
+
+# Appearance label; draft pending fluent-speaker review.
+msgid "Dark"
+msgstr "Munyama"
